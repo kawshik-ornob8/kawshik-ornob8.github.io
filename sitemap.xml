@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+                            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- 1. Homepage / Main Portfolio -->
+  <url>
+    <loc>https://kawshik.dev/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- 2. Live Tools & Web Utilities Showcase -->
+  <url>
+    <loc>https://kawshik.dev/tools.html</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- 3. Tools Directory Hub -->
+  <url>
+    <loc>https://kawshik.dev/tools/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+
+  <!-- 4. Bangladesh Postal Code Finder -->
+  <url>
+    <loc>https://kawshik.dev/tools/bangladesh-postal-code/</loc>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://kawshik.dev/tools/bangladesh-postal-code/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kawshik.dev/tools/bangladesh-postal-code/?lang=en" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- 5. Bangladesh EIIN Number Finder -->
+  <url>
+    <loc>https://kawshik.dev/tools/bangladesh-eiin-number-finder/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- 6. IELTS 90-Day Study Roadmap -->
+  <url>
+    <loc>https://kawshik.dev/ielts-roadmap/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- 7. Euzaar Multi-Vendor Commerce Platform -->
+  <url>
+    <loc>https://kawshik.dev/euzaar/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <!-- 8. BanglaT5 News Title & Summarizer -->
+  <url>
+    <loc>https://kawshik.dev/BanglaNews-Tittle-and-Summarizer/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <!-- 9. IoT Environmental Telemetry System (EcoSense) -->
+  <url>
+    <loc>https://kawshik.dev/IoT-Environmental-Monitoring-System/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+</urlset>

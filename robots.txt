@@ -1,0 +1,19 @@
+# ========================================================
+# Robots.txt for Kawshik Ahmed Ornob (kawshik.dev)
+# ========================================================
+
+User-agent: *
+Allow: /
+
+# Allow crawling of CSS, JS, and Assets for rendering
+Allow: /style.css
+Allow: /script.js
+Allow: /assets/
+Allow: /favicon.webp
+
+# Host
+Host: https://kawshik.dev
+
+# Sitemaps
+Sitemap: https://kawshik.dev/sitemap.xml
+Sitemap: https://kawshik-ornob8.github.io/sitemap.xml
