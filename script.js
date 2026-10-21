@@ -1,6 +1,7 @@
 // Case studies data
 const caseStudies = {
   aio: {
+    screenshot: "assets/tools/aio.png",
     category: "Vibe Coding & Web Applications",
     scope: "Flagship Developer Platform",
     services: "Client-Side Engineering, WebAssembly, Security Tools, SEO Utilities",
@@ -14,6 +15,7 @@ const caseStudies = {
     approach: "Engineered completely isolated client-side execution loops using WebAssembly (in-browser Python engine) and native Web Crypto APIs. All conversions and parsing run strictly within local device memory."
   },
   blogaio: {
+    screenshot: "assets/tools/blogaio.png",
     category: "Vibe Coding & Community Platform",
     scope: "Knowledge Hub & Publication",
     services: "Full-Stack Web Architecture, Markdown Engine, Community Q&A, SEO",
@@ -27,6 +29,7 @@ const caseStudies = {
     approach: "Built a lightweight, responsive editorial architecture with personalized vanity subpaths, clean typography, client-side search indexing, and a transparent technical contribution point ledger."
   },
   klink: {
+    screenshot: "assets/tools/klink.png",
     category: "Web Application",
     scope: "Product Engineering",
     services: "Architecture, Frontend, Analytics, Google OAuth",
@@ -40,6 +43,7 @@ const caseStudies = {
     approach: "Leveraged serverless Firestore event triggers, cached URL resolver lookups, and implemented client-side analytics batching for high throughput."
   },
   newsgenai: {
+    screenshot: "assets/tools/banglanews.png",
     category: "AI & NLP",
     scope: "Research Prototype",
     services: "Transformers, BanglaT5, Flask, Deep Learning",
@@ -53,6 +57,7 @@ const caseStudies = {
     approach: "Constructed curated Bengali news corpora, fine-tuned BanglaT5 with customized cross-entropy loss, and exposed model inference via an optimized Flask service."
   },
   portscanner: {
+    screenshot: "assets/tools/portscanner.png",
     category: "Cybersecurity",
     scope: "Network Reconnaissance Tool",
     services: "Python, Socket API, Multi-Threading, Streamlit",
@@ -79,6 +84,7 @@ const caseStudies = {
     approach: "Built role-based access control (RBAC) schemas, encrypted medical file storage, responsive consultation dashboards, and instant appointment notification dispatchers."
   },
   ecosense: {
+    screenshot: "assets/tools/ecosense.png",
     category: "IoT & Hardware",
     scope: "Smart Environmental Telemetry",
     services: "ESP32, C++, ThingSpeak, MQTT Sensors",
@@ -92,6 +98,7 @@ const caseStudies = {
     approach: "Implemented Kalman filtering algorithms on ESP32 firmware, sleep-cycle power optimization, and resilient ThingSpeak MQTT payload retries."
   },
   euzaar: {
+    screenshot: "assets/tools/euzaar.png",
     category: "Full-Stack Web",
     scope: "Multi-Vendor E-Commerce",
     services: "PHP, MySQL, JavaScript, Payment Gateways",
@@ -105,6 +112,7 @@ const caseStudies = {
     approach: "Implemented ACID-compliant transactional database locking in MySQL, responsive customer portals, and a centralized admin analytics console."
   },
   kimg: {
+    screenshot: "assets/tools/kimg.png",
     category: "Vibe Coding & Media Tools",
     scope: "Client-Side Image Engine",
     services: "HTML5 Canvas, File System API, WebP/HEIC Transcoding",
@@ -118,6 +126,7 @@ const caseStudies = {
     approach: "Utilized HTML5 OffscreenCanvas, Web Workers, and WebAssembly decoders to perform multi-format transcoding directly inside the client's web browser."
   },
   spellstrike: {
+    screenshot: "assets/tools/spellstrike.png",
     category: "Vibe Coding & EdTech Game",
     scope: "Gamified IELTS Audio Trainer",
     services: "Web Audio API, Speech Synthesis, Realtime Leaderboard, CSS Animation",
@@ -131,6 +140,7 @@ const caseStudies = {
     approach: "Built an arcade-style auditory loop with progressive difficulty curves, streak multipliers, and instant phonetic error analysis."
   },
   spelldao: {
+    screenshot: "assets/tools/spelldao.png",
     category: "Vibe Coding & Web3 Experience",
     scope: "Developer Spelling Drill",
     services: "Web3 Aesthetic UI, Phonetics Engine, Audio Feedback",
@@ -144,6 +154,7 @@ const caseStudies = {
     approach: "Designed a keyboard-first navigation model with instant auditory cues, haptic-style micro-interactions, and high-frequency word frequency lists."
   },
   aioqr: {
+    screenshot: "assets/tools/aioqr.png",
     category: "Vibe Coding & Branding Utilities",
     scope: "Vector QR Code Studio",
     services: "SVG Vector Generator, Canvas Stenciling, Multi-Format Export",
@@ -575,6 +586,20 @@ function openCaseStudy(key) {
   document.getElementById("cs-visual-subtitle").textContent = data.visualSubtitle;
   document.getElementById("cs-challenge").textContent = data.challenge;
   document.getElementById("cs-approach").textContent = data.approach;
+
+  const imgEl = document.getElementById("cs-visual-img");
+  const overlayEl = document.getElementById("cs-visual-overlay");
+  if (imgEl) {
+    if (data.screenshot) {
+      imgEl.src = data.screenshot;
+      imgEl.classList.remove("hidden");
+      if (overlayEl) overlayEl.classList.remove("hidden");
+    } else {
+      imgEl.src = "";
+      imgEl.classList.add("hidden");
+      if (overlayEl) overlayEl.classList.add("hidden");
+    }
+  }
 
   const view = document.getElementById("case-study-view");
   view.classList.remove("hidden-view");
