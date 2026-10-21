@@ -1,0 +1,2410 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Kawshik Ahmed Ornob — Security, AI & Full-Stack Engineer</title>
+  <meta name="description" content="Portfolio of Kawshik Ahmed Ornob — Cybersecurity Specialist, AI Researcher, and Full-Stack Systems Engineer." />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/webp" href="assets/favicon.webp" />
+  <link rel="shortcut icon" type="image/webp" href="assets/favicon.webp" />
+  <link rel="apple-touch-icon" href="assets/favicon.webp" />
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="min-h-screen text-[#111827] antialiased">
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress-bar"></div>
+
+  <!-- Full-Screen Edge-to-Edge Canvas -->
+  <div id="main-canvas" class="w-full min-h-screen bg-white relative overflow-hidden">
+
+    <!-- ==================== MAIN VIEW ==================== -->
+    <div id="main-view">
+      
+      <!-- Top Navigation Bar (Full Width, Sticky Top, Zero Top Rounding) -->
+      <header id="site-header" class="w-full flex items-center justify-between px-6 sm:px-12 lg:px-20 xl:px-28 py-5 sm:py-6 border-b border-gray-100/90 sticky top-0 z-40 bg-white/95 backdrop-blur-md transition-all duration-300">
+        <!-- Brand Logo / Mark -->
+        <a href="#" class="flex items-center gap-2.5 text-gray-900 font-extrabold tracking-tight hover:opacity-80 transition-opacity">
+          <span class="w-8 h-8 rounded-full bg-gray-900 text-white flex items-center justify-center font-mono text-xs font-bold">K</span>
+          <span class="font-bold tracking-tight text-sm sm:text-base">KAWSHIK</span>
+        </a>
+
+        <!-- Center Nav Links (Desktop) with ScrollSpy data-section -->
+        <nav class="hidden lg:flex items-center gap-4 xl:gap-7 text-xs font-bold uppercase tracking-wider text-gray-600">
+          <a href="#work" data-section="work" class="hover:text-black transition-colors">Work <span class="text-gray-400 font-normal">[12]</span></a>
+          <a href="#security" data-section="security" class="hover:text-black transition-colors">Security</a>
+          <a href="tools.html" class="hover:text-black transition-colors text-emerald-600 font-extrabold flex items-center gap-1"><span>Tools</span><span class="text-[10px] bg-emerald-100 text-emerald-700 px-1.5 py-0.2 rounded-full font-mono">[18]</span></a>
+          <a href="#service" data-section="service" class="hover:text-black transition-colors">Service <span class="text-gray-400 font-normal">[4]</span></a>
+          <a href="#experience" data-section="experience" class="hover:text-black transition-colors">Experience <span class="text-gray-400 font-normal">[5+]</span></a>
+          <a href="#publications" data-section="publications" class="hover:text-black transition-colors">Publications <span class="text-gray-400 font-normal">[5]</span></a>
+          <a href="#education" data-section="education" class="hover:text-black transition-colors">Education <span class="text-gray-400 font-normal">[3]</span></a>
+          <a href="#credentials" data-section="credentials" class="hover:text-black transition-colors">Credentials <span class="text-gray-400 font-normal">[6]</span></a>
+          <a href="#contact" data-section="contact" class="hover:text-black transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right CTA & Mobile Menu Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="inline-flex items-center gap-1.5 sm:gap-2 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-gray-900 hover:bg-black text-white text-[11px] sm:text-xs font-semibold tracking-wide transition-all shadow-md hover:shadow-lg hover:-translate-y-0.5">
+            <span>Let's Talk</span>
+            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+          </a>
+
+          <!-- Mobile / Tablet Hamburger Toggle -->
+          <button 
+            type="button"
+            onclick="toggleMobileMenu()" 
+            class="lg:hidden w-9 h-9 rounded-full border border-gray-200 flex items-center justify-center text-gray-800 hover:bg-gray-100 transition-colors"
+            aria-label="Toggle Navigation Menu"
+          >
+            <i data-lucide="menu" id="menu-icon-bars" class="w-4 h-4"></i>
+            <i data-lucide="x" id="menu-icon-close" class="w-4 h-4 hidden"></i>
+          </button>
+        </div>
+      </header>
+
+      <!-- Mobile / Tablet Navigation Drawer -->
+      <nav id="mobile-menu" class="lg:hidden bg-white border-b border-gray-100 px-6 py-4 space-y-3 text-sm font-semibold text-gray-700">
+        <a href="#work" onclick="toggleMobileMenu()" class="block py-2 hover:text-black transition-colors border-b border-gray-50 flex items-center justify-between">
+          <span>Work [12]</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-gray-400"></i>
+        </a>
+        <a href="#security" onclick="toggleMobileMenu()" class="block py-2 hover:text-black transition-colors border-b border-gray-50 flex items-center justify-between">
+          <span>Security & Threat Lab</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-gray-400"></i>
+        </a>
+        <a href="tools.html" class="block py-2 text-emerald-600 font-bold hover:text-black transition-colors border-b border-gray-50 flex items-center justify-between">
+          <span class="flex items-center gap-1.5">
+            <i data-lucide="wrench" class="w-4 h-4 text-emerald-600"></i>
+            <span>Live Tools & Utilities [18]</span>
+          </span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4 text-emerald-600"></i>
+        </a>
+        <a href="#service" onclick="toggleMobileMenu()" class="block py-2 hover:text-black transition-colors border-b border-gray-50 flex items-center justify-between">
+          <span>Service [4]</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-gray-400"></i>
+        </a>
+        <a href="#experience" onclick="toggleMobileMenu()" class="block py-2 hover:text-black transition-colors border-b border-gray-50 flex items-center justify-between">
+          <span>Experience [5+]</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-gray-400"></i>
+        </a>
+        <a href="#publications" onclick="toggleMobileMenu()" class="block py-2 hover:text-black transition-colors border-b border-gray-50 flex items-center justify-between">
+          <span>Publications [5]</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-gray-400"></i>
+        </a>
+        <a href="#education" onclick="toggleMobileMenu()" class="block py-2 hover:text-black transition-colors border-b border-gray-50 flex items-center justify-between">
+          <span>Education [3]</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-gray-400"></i>
+        </a>
+        <a href="#credentials" onclick="toggleMobileMenu()" class="block py-2 hover:text-black transition-colors border-b border-gray-50 flex items-center justify-between">
+          <span>Credentials [6]</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-gray-400"></i>
+        </a>
+        <a href="#contact" onclick="toggleMobileMenu()" class="block py-2 hover:text-black transition-colors flex items-center justify-between">
+          <span>Contact</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-gray-400"></i>
+        </a>
+        <div class="pt-2 flex items-center gap-3">
+          <a href="https://github.com/kawshik-ornob8" target="_blank" rel="noopener" class="p-2 rounded-full bg-gray-100 text-gray-700 hover:text-black transition-colors" title="GitHub" aria-label="GitHub">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/kawshik-ornob8/" target="_blank" rel="noopener" class="p-2 rounded-full bg-gray-100 text-gray-700 hover:text-black transition-colors" title="LinkedIn" aria-label="LinkedIn">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+          </a>
+          <a href="https://t.me/kawshik_ornob" target="_blank" rel="noopener" class="p-2 rounded-full bg-gray-100 text-gray-700 hover:text-black transition-colors" title="Telegram" aria-label="Telegram">
+            <i data-lucide="send" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </nav>
+
+      <!-- ==================== HERO SECTION (Fluid Full-Screen Responsive) ==================== -->
+      <section id="hero-stage" class="relative pt-4 sm:pt-5 lg:pt-6 overflow-hidden select-none bg-white">
+        
+        <!-- Massive Typographic Headline -->
+        <div class="text-center z-10 px-3 sm:px-6 mb-1 sm:mb-2 lg:mb-2">
+          <h1 class="text-[clamp(2.1rem,6.4vw,7.8rem)] font-extrabold tracking-tight leading-none uppercase text-balance">
+            <span class="outline-text">KAWSHIK</span>
+            <span class="solid-text ml-1.5 sm:ml-2.5 md:ml-3">AHMED ORNOB</span>
+          </h1>
+        </div>
+
+        <!-- Desktop / Tablet Tri-Column Layout (Hidden on small mobile) -->
+        <div class="hidden md:flex relative w-full min-h-[440px] lg:min-h-[500px] xl:min-h-[560px] 2xl:min-h-[620px] items-end justify-between px-6 sm:px-12 lg:px-20 xl:px-28 pb-0 -mt-3 md:-mt-6 lg:-mt-10 xl:-mt-12">
+          
+          <!-- Left Column: Role & Bio & CTA -->
+          <div class="w-1/3 z-20 space-y-4 pb-10 lg:pb-14 xl:pb-16 text-left">
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-block text-[11px] lg:text-xs font-mono font-bold tracking-widest text-emerald-600 uppercase bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200/50">
+                Security · AI · Full-Stack
+              </div>
+              <a href="#security" class="inline-flex items-center gap-1.5 text-[10px] font-mono font-bold text-gray-600 hover:text-emerald-700 bg-gray-100 hover:bg-emerald-50 px-2.5 py-1 rounded-full transition-colors border border-gray-200/80">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span>SEC-OPS / LAB ↗</span>
+              </a>
+            </div>
+            <h2 class="text-2xl lg:text-3xl xl:text-4xl font-extrabold tracking-tight text-gray-900 leading-snug">
+              Security & AI Engineer
+            </h2>
+            <p class="text-xs sm:text-sm lg:text-base text-gray-500 leading-relaxed max-w-xs lg:max-w-sm">
+              Designing digital systems that are secure, clear, usable, and conversion focused.
+            </p>
+            <div class="pt-2">
+              <a href="#contact" class="inline-flex items-center gap-2 px-6 lg:px-7 py-3 rounded-full bg-[#121212] hover:bg-black text-white text-xs lg:text-sm font-semibold tracking-wide shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all">
+                <span>Let's collaborate</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Center Column: Direct Cutout Bust (Anchored at Bottom Center, Hover Reveal) -->
+          <div class="w-1/3 flex justify-center items-end relative z-10 hero-portrait-stage">
+            <div 
+              id="hero-portrait" 
+              class="hero-portrait-inner hero-portrait-rise relative w-[340px] lg:w-[440px] xl:w-[510px] 2xl:w-[560px] cursor-pointer group"
+              title="Hover to reveal color & interaction"
+            >
+              <!-- Monochrome B&W Cutout (Default state matching video) -->
+              <img 
+                src="assets/avatar_cutout_bw.png" 
+                alt="Kawshik Ahmed Ornob" 
+                class="w-full h-auto object-contain block transition-all duration-500 group-hover:scale-[1.015]"
+              />
+              <!-- Full Color Cutout (Smooth hover reveal transition) -->
+              <img 
+                src="assets/avatar_cutout.png" 
+                alt="Kawshik Ahmed Ornob (Color Reveal)" 
+                class="w-full h-auto object-contain block absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 group-hover:scale-[1.015]"
+              />
+            </div>
+          </div>
+
+          <!-- Right Column: Vertical Stack of Social Pill Buttons matching video -->
+          <div class="w-1/3 z-20 flex flex-col justify-end items-end gap-3 pb-10 lg:pb-14 xl:pb-16">
+            
+            <a 
+              href="https://github.com/kawshik-ornob8" 
+              target="_blank" 
+              rel="noopener" 
+              class="w-40 lg:w-48 flex items-center justify-between px-4 lg:px-5 py-2.5 rounded-full bg-white border border-gray-200 hover:border-gray-900 shadow-sm hover:shadow-md transition-all group"
+            >
+              <div class="flex items-center gap-2.5 text-xs lg:text-sm font-semibold text-gray-800">
+                <svg class="w-4 h-4 text-gray-600 group-hover:text-black fill-current transition-colors shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+                <span>GitHub</span>
+              </div>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-gray-400 group-hover:text-black group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+            </a>
+
+            <a 
+              href="https://www.linkedin.com/in/kawshik-ornob8/" 
+              target="_blank" 
+              rel="noopener" 
+              class="w-40 lg:w-48 flex items-center justify-between px-4 lg:px-5 py-2.5 rounded-full bg-white border border-gray-200 hover:border-gray-900 shadow-sm hover:shadow-md transition-all group"
+            >
+              <div class="flex items-center gap-2.5 text-xs lg:text-sm font-semibold text-gray-800">
+                <svg class="w-4 h-4 text-gray-600 group-hover:text-black fill-current transition-colors shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/>
+                </svg>
+                <span>LinkedIn</span>
+              </div>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-gray-400 group-hover:text-black group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+            </a>
+
+            <a 
+              href="https://scholar.google.com/citations?user=qiquvv0AAAAJ&hl=en&oi=ao" 
+              target="_blank" 
+              rel="noopener" 
+              class="w-40 lg:w-48 flex items-center justify-between px-4 lg:px-5 py-2.5 rounded-full bg-white border border-gray-200 hover:border-gray-900 shadow-sm hover:shadow-md transition-all group"
+            >
+              <div class="flex items-center gap-2.5 text-xs lg:text-sm font-semibold text-gray-800">
+                <i data-lucide="graduation-cap" class="w-4 h-4 text-gray-600 group-hover:text-black"></i>
+                <span>Scholar</span>
+              </div>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-gray-400 group-hover:text-black group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+            </a>
+
+            <a 
+              href="https://www.researchgate.net/profile/Kawshik-Ahmed-Ornob" 
+              target="_blank" 
+              rel="noopener" 
+              class="w-40 lg:w-48 flex items-center justify-between px-4 lg:px-5 py-2.5 rounded-full bg-white border border-gray-200 hover:border-gray-900 shadow-sm hover:shadow-md transition-all group"
+            >
+              <div class="flex items-center gap-2.5 text-xs lg:text-sm font-semibold text-gray-800">
+                <i data-lucide="book-open" class="w-4 h-4 text-gray-600 group-hover:text-black"></i>
+                <span>ResearchGate</span>
+              </div>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-gray-400 group-hover:text-black group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+            </a>
+
+            <a 
+              href="https://t.me/kawshik_ornob" 
+              target="_blank" 
+              rel="noopener" 
+              class="w-40 lg:w-48 flex items-center justify-between px-4 lg:px-5 py-2.5 rounded-full bg-white border border-gray-200 hover:border-gray-900 shadow-sm hover:shadow-md transition-all group"
+            >
+              <div class="flex items-center gap-2.5 text-xs lg:text-sm font-semibold text-gray-800">
+                <i data-lucide="send" class="w-4 h-4 text-gray-600 group-hover:text-black"></i>
+                <span>Telegram</span>
+              </div>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-gray-400 group-hover:text-black group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- Mobile Optimized Hero Layout (< 768px) -->
+        <div class="md:hidden flex flex-col items-center px-4 pt-2 pb-10 space-y-6">
+          
+          <!-- Center Portrait -->
+          <div class="w-full flex justify-center items-end relative hero-portrait-stage">
+            <div 
+              class="hero-portrait-inner hero-portrait-rise relative w-[260px] sm:w-[320px] cursor-pointer group"
+              onclick="toggleMobilePhotoColor(this)"
+            >
+              <img 
+                src="assets/avatar_cutout_bw.png" 
+                alt="Kawshik Ahmed Ornob" 
+                class="mobile-fade-bottom w-full h-auto object-contain block transition-all duration-300"
+              />
+              <img 
+                src="assets/avatar_cutout.png" 
+                alt="Kawshik Ahmed Ornob (Color)" 
+                class="mobile-fade-bottom mobile-color-img w-full h-auto object-contain block absolute inset-0 opacity-0 transition-opacity duration-300"
+              />
+              <div class="absolute bottom-2 right-2 bg-black/70 backdrop-blur-md text-white px-2.5 py-1 rounded-full text-[10px] font-mono">
+                Tap photo
+              </div>
+            </div>
+          </div>
+
+          <!-- Role & Bio & CTA -->
+          <div class="text-center space-y-3 max-w-sm mx-auto">
+            <div class="flex items-center justify-center gap-2">
+              <span class="inline-block text-[11px] font-mono font-bold tracking-widest text-emerald-600 uppercase bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200/50">
+                Security · AI · Full-Stack
+              </span>
+              <a href="#security" class="inline-flex items-center gap-1.5 text-[10px] font-mono font-bold text-gray-600 bg-gray-100 px-2.5 py-1 rounded-full border border-gray-200/80">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span>SEC-OPS</span>
+              </a>
+            </div>
+            <h2 class="text-2xl font-extrabold tracking-tight text-gray-900">
+              Security & AI Engineer
+            </h2>
+            <p class="text-xs text-gray-500 leading-relaxed">
+              Designing digital systems that are secure, clear, usable, and conversion focused.
+            </p>
+            <div class="pt-2">
+              <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#121212] text-white text-xs font-semibold shadow-md">
+                <span>Let's collaborate</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Social Buttons Grid on Mobile -->
+          <div class="grid grid-cols-2 gap-2.5 w-full max-w-xs pt-2">
+            <a href="https://github.com/kawshik-ornob8" target="_blank" rel="noopener" class="flex items-center justify-between px-3.5 py-2.5 rounded-full bg-white border border-gray-200 text-xs font-semibold text-gray-800 shadow-sm">
+              <span class="flex items-center gap-2">
+                <svg class="w-3.5 h-3.5 fill-current text-gray-700 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                <span>GitHub</span>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3 text-gray-400"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/kawshik-ornob8/" target="_blank" rel="noopener" class="flex items-center justify-between px-3.5 py-2.5 rounded-full bg-white border border-gray-200 text-xs font-semibold text-gray-800 shadow-sm">
+              <span class="flex items-center gap-2">
+                <svg class="w-3.5 h-3.5 fill-current text-[#0a66c2] shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                <span>LinkedIn</span>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3 text-gray-400"></i>
+            </a>
+            <a href="https://scholar.google.com/citations?user=qiquvv0AAAAJ&hl=en&oi=ao" target="_blank" class="flex items-center justify-between px-3.5 py-2.5 rounded-full bg-white border border-gray-200 text-xs font-semibold text-gray-800 shadow-sm">
+              <span class="flex items-center gap-2"><i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>Scholar</span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3 text-gray-400"></i>
+            </a>
+            <a href="https://www.researchgate.net/profile/Kawshik-Ahmed-Ornob" target="_blank" class="flex items-center justify-between px-3.5 py-2.5 rounded-full bg-white border border-gray-200 text-xs font-semibold text-gray-800 shadow-sm">
+              <span class="flex items-center gap-2"><i data-lucide="book-open" class="w-3.5 h-3.5 text-cyan-600"></i>ResearchGate</span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3 text-gray-400"></i>
+            </a>
+            <a href="https://t.me/kawshik_ornob" target="_blank" class="col-span-2 flex items-center justify-between px-3.5 py-2.5 rounded-full bg-white border border-gray-200 text-xs font-semibold text-gray-800 shadow-sm">
+              <span class="flex items-center gap-2"><i data-lucide="send" class="w-3.5 h-3.5 text-blue-500"></i>Telegram</span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3 text-gray-400"></i>
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      
+
+      <!-- ==================== SELECTED WORK SECTION ==================== -->
+      <section id="work" class="relative py-16 sm:py-24 px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24 border-t border-gray-100 bg-[#fafafa] reveal-on-scroll">
+        <!-- Watermark -->
+        <div class="watermark-text text-6xl sm:text-8xl lg:text-9xl top-6 left-6 sm:left-12">
+          PORTFOLIO
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto">
+          <!-- Section Title & Category Filters -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-10 sm:mb-14">
+            <div>
+              <span class="text-xs font-mono font-bold tracking-widest text-gray-400 uppercase">01 / DISCIPLINE</span>
+              <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-gray-900 mt-1">/SELECTED WORK</h2>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap items-center gap-2">
+              <button onclick="filterProjects('all')" class="filter-btn active px-4 py-1.5 rounded-full text-xs font-semibold bg-gray-900 text-white transition-all shadow-sm" data-filter="all">All [12]</button>
+              <button onclick="filterProjects('vibe')" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white border border-gray-200 text-gray-600 hover:text-black transition-all" data-filter="vibe">Vibe Coding [06]</button>
+              <button onclick="filterProjects('web')" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white border border-gray-200 text-gray-600 hover:text-black transition-all" data-filter="web">Full-Stack [05]</button>
+              <button onclick="filterProjects('ai')" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white border border-gray-200 text-gray-600 hover:text-black transition-all" data-filter="ai">AI & NLP [01]</button>
+              <button onclick="filterProjects('security')" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white border border-gray-200 text-gray-600 hover:text-black transition-all" data-filter="security">Security [01]</button>
+              <button onclick="filterProjects('iot')" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white border border-gray-200 text-gray-600 hover:text-black transition-all" data-filter="iot">IoT [01]</button>
+              
+              <a href="https://github.com/kawshik-ornob8" target="_blank" rel="noopener" class="ml-2 sm:ml-4 inline-flex items-center gap-1.5 text-xs font-bold text-gray-500 hover:text-black transition-colors">
+                <span>GitHub Repos</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Project Cards Grid (2 Columns matching editorial layout) -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-10" id="projects-grid">
+            
+            <!-- Project 1: AIO.BD (Vibe Coding Flagship) -->
+            <div 
+              class="project-card reveal-item group cursor-pointer bg-white rounded-3xl p-4 sm:p-6 border border-gray-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1.5 flex flex-col justify-between"
+              data-category="vibe web"
+              onclick="openCaseStudy('aio')"
+            >
+              <!-- Thumbnail Container -->
+              <div class="w-full h-56 sm:h-72 lg:h-80 rounded-2xl bg-gradient-to-br from-[#081717] via-[#051111] to-[#020707] p-5 sm:p-8 relative overflow-hidden flex flex-col justify-between border border-emerald-900/30">
+                <div class="flex justify-between items-center z-10">
+                  <div class="flex items-center gap-2">
+                    <span class="px-3 py-1 rounded-full bg-emerald-500/20 backdrop-blur-md text-[11px] font-mono font-bold text-emerald-400 border border-emerald-500/30">
+                      01 / VIBE CODING · FLAGSHIP
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-950/80 text-[10px] font-mono text-emerald-300 border border-emerald-800/60">
+                      <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Live
+                    </span>
+                  </div>
+                  <div class="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-all">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </div>
+                </div>
+
+                <!-- Graphic Preview -->
+                <div class="my-auto text-center transform group-hover:scale-105 transition-transform duration-500">
+                  <div class="inline-block p-4 sm:p-6 rounded-2xl bg-white/5 border border-emerald-500/20 backdrop-blur-sm shadow-inner">
+                    <div class="text-3xl sm:text-5xl font-black tracking-tighter text-white font-mono">
+                      AIO<span class="text-emerald-400">.BD</span>
+                    </div>
+                    <div class="text-[11px] sm:text-xs text-emerald-300/80 font-mono mt-1">
+                      Privacy-First Tools · Client-Side WASM
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bottom Badges -->
+                <div class="flex flex-wrap items-center gap-1.5 z-10 text-[11px] text-gray-300">
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">WebAssembly</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">JavaScript</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">Zero Uploads</span>
+                  <span class="px-2 py-0.5 rounded bg-emerald-900/60 text-emerald-300 font-mono">WASM Python</span>
+                </div>
+              </div>
+
+              <!-- Metadata & Actions -->
+              <div class="pt-5 pb-2">
+                <div class="flex items-center justify-between text-xs text-gray-500 font-medium mb-1.5">
+                  <span class="text-emerald-600 font-bold uppercase tracking-wider text-[11px]">Vibe Coding Web Application</span>
+                  <span>100% In-Browser Privacy</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-emerald-600 transition-colors">
+                  AIO.BD — Free Online Utilities & Developer Tools
+                </h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  Fast browser utilities with zero external server storage: in-browser Python compiler, JSON/SQL formatters, technical SEO analyzers, and ATS resume checkers.
+                </p>
+                <div class="flex items-center justify-between pt-4 mt-4 border-t border-gray-100">
+                  <a 
+                    href="https://aio.bd" 
+                    target="_blank" 
+                    rel="noopener" 
+                    onclick="event.stopPropagation();" 
+                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all"
+                  >
+                    <span>Launch aio.bd</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-gray-500 group-hover:text-black transition-colors">
+                    <span>Case notes</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 2: BLOG.AIO.BD (Vibe Coding Community) -->
+            <div 
+              class="project-card reveal-item group cursor-pointer bg-white rounded-3xl p-4 sm:p-6 border border-gray-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1.5 flex flex-col justify-between"
+              data-category="vibe web"
+              onclick="openCaseStudy('blogaio')"
+            >
+              <!-- Thumbnail Container -->
+              <div class="w-full h-56 sm:h-72 lg:h-80 rounded-2xl bg-gradient-to-br from-[#160d26] via-[#0f091c] to-[#08040f] p-5 sm:p-8 relative overflow-hidden flex flex-col justify-between border border-purple-900/30">
+                <div class="flex justify-between items-center z-10">
+                  <div class="flex items-center gap-2">
+                    <span class="px-3 py-1 rounded-full bg-purple-500/20 backdrop-blur-md text-[11px] font-mono font-bold text-purple-300 border border-purple-500/30">
+                      02 / VIBE CODING · COMMUNITY
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-purple-950/80 text-[10px] font-mono text-purple-300 border border-purple-800/60">
+                      <span class="w-1.5 h-1.5 rounded-full bg-purple-400 animate-pulse"></span> Live
+                    </span>
+                  </div>
+                  <div class="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-all">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </div>
+                </div>
+
+                <!-- Graphic Preview -->
+                <div class="my-auto text-center transform group-hover:scale-105 transition-transform duration-500">
+                  <div class="inline-block p-4 sm:p-6 rounded-2xl bg-white/5 border border-purple-500/20 backdrop-blur-sm shadow-inner">
+                    <div class="text-3xl sm:text-5xl font-black tracking-tighter text-white font-mono">
+                      BLOG<span class="text-purple-400">.AIO.BD</span>
+                    </div>
+                    <div class="text-[11px] sm:text-xs text-purple-300/80 font-mono mt-1">
+                      High-Signal Tech Hub & Q&A Community
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bottom Badges -->
+                <div class="flex flex-wrap items-center gap-1.5 z-10 text-[11px] text-gray-300">
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">Full-Stack</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">/@username</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">Markdown</span>
+                  <span class="px-2 py-0.5 rounded bg-purple-900/60 text-purple-200 font-mono">Verified Q&A</span>
+                </div>
+              </div>
+
+              <!-- Metadata & Actions -->
+              <div class="pt-5 pb-2">
+                <div class="flex items-center justify-between text-xs text-gray-500 font-medium mb-1.5">
+                  <span class="text-purple-600 font-bold uppercase tracking-wider text-[11px]">Vibe Coding Web Application</span>
+                  <span>Distraction-Free Engineering</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-purple-600 transition-colors">
+                  BLOG.AIO.BD — Developer Knowledge & Tech Forum
+                </h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  High-signal publishing and peer Q&A platform featuring custom author vanity handles, structured Markdown tutorials, and an open contribution rewards ledger.
+                </p>
+                <div class="flex items-center justify-between pt-4 mt-4 border-t border-gray-100">
+                  <a 
+                    href="https://blog.aio.bd" 
+                    target="_blank" 
+                    rel="noopener" 
+                    onclick="event.stopPropagation();" 
+                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all"
+                  >
+                    <span>Explore blog.aio.bd</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-gray-500 group-hover:text-black transition-colors">
+                    <span>Case notes</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 3: K-Link -->
+            <div 
+              class="project-card reveal-item group cursor-pointer bg-white rounded-3xl p-4 sm:p-6 border border-gray-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1.5 flex flex-col justify-between"
+              data-category="web"
+              onclick="openCaseStudy('klink')"
+            >
+              <!-- Thumbnail Container -->
+              <div class="w-full h-56 sm:h-72 lg:h-80 rounded-2xl bg-gradient-to-br from-[#121c26] to-[#0a1118] p-5 sm:p-8 relative overflow-hidden flex flex-col justify-between border border-cyan-900/30">
+                <div class="flex justify-between items-center z-10">
+                  <span class="px-3 py-1 rounded-full bg-white/10 backdrop-blur-md text-[11px] font-mono font-medium text-emerald-400 border border-white/10">03 / WEB APPLICATION</span>
+                  <div class="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-all">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </div>
+                </div>
+
+                <!-- Graphic Preview -->
+                <div class="my-auto text-center transform group-hover:scale-105 transition-transform duration-500">
+                  <div class="inline-block p-4 sm:p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm shadow-inner">
+                    <div class="text-3xl sm:text-5xl font-extrabold tracking-tighter text-white font-mono">K<span class="text-emerald-400">/</span>LINK</div>
+                    <div class="text-[11px] sm:text-xs text-gray-400 font-mono mt-1">Telemetry & Smart Routing</div>
+                  </div>
+                </div>
+
+                <!-- Bottom Badges -->
+                <div class="flex items-center gap-2 z-10 text-[11px] text-gray-400">
+                  <span class="px-2 py-0.5 rounded bg-white/10">Firebase</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">JavaScript</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">Analytics</span>
+                </div>
+              </div>
+
+              <!-- Metadata & Actions -->
+              <div class="pt-5 pb-2">
+                <div class="flex items-center justify-between text-xs text-gray-500 font-medium mb-1.5">
+                  <span class="text-emerald-600 font-bold uppercase tracking-wider text-[11px]">Product Engineering</span>
+                  <span>Real-Time Telemetry</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-emerald-600 transition-colors">
+                  K-Link — Intelligent Link Management & Analytics
+                </h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  High-performance short link redirection engine with live click telemetry, QR code generation, and secure Google OAuth integration.
+                </p>
+                <div class="flex items-center justify-between pt-4 mt-4 border-t border-gray-100">
+                  <a 
+                    href="https://klink.kawshik.dev/" 
+                    target="_blank" 
+                    rel="noopener" 
+                    onclick="event.stopPropagation();" 
+                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all"
+                  >
+                    <span>Live Product</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-gray-500 group-hover:text-black transition-colors">
+                    <span>Case notes</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 4: NewsGenAI -->
+            <div 
+              class="project-card reveal-item group cursor-pointer bg-white rounded-3xl p-4 sm:p-6 border border-gray-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1.5 flex flex-col justify-between"
+              data-category="ai"
+              onclick="openCaseStudy('newsgenai')"
+            >
+              <!-- Thumbnail Container -->
+              <div class="w-full h-56 sm:h-72 lg:h-80 rounded-2xl bg-gradient-to-br from-[#1b1e2e] to-[#0d0f17] p-5 sm:p-8 relative overflow-hidden flex flex-col justify-between border border-blue-900/30">
+                <div class="flex justify-between items-center z-10">
+                  <span class="px-3 py-1 rounded-full bg-white/10 backdrop-blur-md text-[11px] font-mono font-medium text-cyan-400 border border-white/10">04 / AI & NLP</span>
+                  <div class="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-all">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </div>
+                </div>
+
+                <!-- Graphic Preview -->
+                <div class="my-auto text-center transform group-hover:scale-105 transition-transform duration-500">
+                  <div class="inline-block p-4 sm:p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm shadow-inner">
+                    <div class="text-2xl sm:text-4xl font-bold tracking-tight text-white font-sans">NewsGen<span class="text-cyan-400">AI</span></div>
+                    <div class="text-[11px] sm:text-xs text-gray-400 font-mono mt-1">Bangla T5 & Low-Resource NLP</div>
+                  </div>
+                </div>
+
+                <!-- Bottom Badges -->
+                <div class="flex items-center gap-2 z-10 text-[11px] text-gray-400">
+                  <span class="px-2 py-0.5 rounded bg-white/10">Python</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">Transformers</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">BanglaT5</span>
+                </div>
+              </div>
+
+              <!-- Metadata & Actions -->
+              <div class="pt-5 pb-2">
+                <div class="flex items-center justify-between text-xs text-gray-500 font-medium mb-1.5">
+                  <span class="text-cyan-600 font-bold uppercase tracking-wider text-[11px]">Research Prototype</span>
+                  <span>Low-Resource Language</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-cyan-600 transition-colors">
+                  NewsGenAI — Bangla News Title & Summarizer
+                </h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  Privacy-conscious Bangla news title and abstractive summary generation powered by fine-tuned sequence-to-sequence transformer architectures.
+                </p>
+                <div class="flex items-center justify-between pt-4 mt-4 border-t border-gray-100">
+                  <a 
+                    href="https://kawshik.dev/BanglaNews-Tittle-and-Summarizer/" 
+                    target="_blank" 
+                    rel="noopener" 
+                    onclick="event.stopPropagation();" 
+                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all"
+                  >
+                    <span>Explore Research</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-gray-500 group-hover:text-black transition-colors">
+                    <span>Case notes</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 5: Web Port Scanner -->
+            <div 
+              class="project-card reveal-item group cursor-pointer bg-white rounded-3xl p-4 sm:p-6 border border-gray-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1.5 flex flex-col justify-between"
+              data-category="security"
+              onclick="openCaseStudy('portscanner')"
+            >
+              <!-- Thumbnail Container -->
+              <div class="w-full h-56 sm:h-72 lg:h-80 rounded-2xl bg-gradient-to-br from-[#0c1613] via-[#07100e] to-[#040807] p-5 sm:p-8 relative overflow-hidden flex flex-col justify-between border border-emerald-900/30">
+                <div class="flex justify-between items-center z-10">
+                  <span class="px-3 py-1 rounded-full bg-white/10 backdrop-blur-md text-[11px] font-mono font-medium text-emerald-400 border border-white/10">05 / CYBERSECURITY</span>
+                  <div class="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-all">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </div>
+                </div>
+
+                <!-- Graphic Preview: Terminal Look -->
+                <div class="my-auto text-left max-w-xs mx-auto w-full transform group-hover:scale-105 transition-transform duration-500">
+                  <div class="p-4 sm:p-5 rounded-2xl bg-black/60 border border-emerald-500/30 font-mono text-[11px] sm:text-xs text-gray-300 shadow-inner">
+                    <div class="flex items-center gap-1.5 mb-2.5 pb-2 border-b border-white/10 text-gray-500 text-[10px]">
+                      <span class="w-2 h-2 rounded-full bg-red-500/80"></span>
+                      <span class="w-2 h-2 rounded-full bg-yellow-500/80"></span>
+                      <span class="w-2 h-2 rounded-full bg-green-500/80"></span>
+                      <span class="ml-1 text-emerald-400 font-bold">socket://port-scan</span>
+                    </div>
+                    <p class="text-emerald-400"><span class="text-gray-500">$</span> scan target 192.168.1.1</p>
+                    <p class="mt-1 text-white">PORT 443 [HTTPS] <span class="text-emerald-400 font-bold">● OPEN</span></p>
+                    <p class="text-gray-400">PORT 8080 [PROXY] <span class="text-amber-400">FILTERED</span></p>
+                  </div>
+                </div>
+
+                <!-- Bottom Badges -->
+                <div class="flex items-center gap-2 z-10 text-[11px] text-gray-400">
+                  <span class="px-2 py-0.5 rounded bg-white/10">Python</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">Streamlit</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">Socket API</span>
+                </div>
+              </div>
+
+              <!-- Metadata & Actions -->
+              <div class="pt-5 pb-2">
+                <div class="flex items-center justify-between text-xs text-gray-500 font-medium mb-1.5">
+                  <span class="text-emerald-600 font-bold uppercase tracking-wider text-[11px]">Network Reconnaissance</span>
+                  <span>Multi-Threaded</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-emerald-600 transition-colors">
+                  Web Port Scanner — Real-Time Network Recon
+                </h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  High-concurrency port reconnaissance utility featuring automated URL/IP sanitization, banner identification, and live scan metrics.
+                </p>
+                <div class="flex items-center justify-between pt-4 mt-4 border-t border-gray-100">
+                  <a 
+                    href="https://port-scan.streamlit.app/" 
+                    target="_blank" 
+                    rel="noopener" 
+                    onclick="event.stopPropagation();" 
+                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all"
+                  >
+                    <span>Launch Scanner</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-gray-500 group-hover:text-black transition-colors">
+                    <span>Case notes</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 6: HelloDr -->
+            <div 
+              class="project-card reveal-item group cursor-pointer bg-white rounded-3xl p-4 sm:p-6 border border-gray-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1.5 flex flex-col justify-between"
+              data-category="web"
+              onclick="openCaseStudy('hellodr')"
+            >
+              <!-- Thumbnail Container -->
+              <div class="w-full h-56 sm:h-72 lg:h-80 rounded-2xl bg-gradient-to-br from-[#0c1f1c] via-[#071412] to-[#040a09] p-5 sm:p-8 relative overflow-hidden flex flex-col justify-between border border-teal-900/30">
+                <div class="flex justify-between items-center z-10">
+                  <span class="px-3 py-1 rounded-full bg-white/10 backdrop-blur-md text-[11px] font-mono font-medium text-teal-400 border border-white/10">06 / DIGITAL HEALTH</span>
+                  <div class="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-all">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </div>
+                </div>
+
+                <!-- Graphic Preview -->
+                <div class="my-auto text-center transform group-hover:scale-105 transition-transform duration-500">
+                  <div class="inline-block p-4 sm:p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm shadow-inner">
+                    <div class="text-3xl sm:text-5xl font-extrabold tracking-tighter text-white font-sans">
+                      Hello<span class="text-teal-400">Dr</span>
+                    </div>
+                    <div class="text-[11px] sm:text-xs text-teal-300/80 font-mono mt-1">
+                      Virtual Clinic & Patient Communication
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bottom Badges -->
+                <div class="flex items-center gap-2 z-10 text-[11px] text-gray-400">
+                  <span class="px-2 py-0.5 rounded bg-white/10">PHP</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">MySQL</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">JavaScript</span>
+                </div>
+              </div>
+
+              <!-- Metadata & Actions -->
+              <div class="pt-5 pb-2">
+                <div class="flex items-center justify-between text-xs text-gray-500 font-medium mb-1.5">
+                  <span class="text-teal-600 font-bold uppercase tracking-wider text-[11px]">Digital Healthcare</span>
+                  <span>Telemedicine & Appointments</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-teal-600 transition-colors">
+                  HelloDr — Virtual Healthcare & Clinical Telemedicine
+                </h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  Confidential patient-doctor telehealth portal supporting appointment scheduling, live consultations, and digital health history management.
+                </p>
+                <div class="flex items-center justify-between pt-4 mt-4 border-t border-gray-100">
+                  <a 
+                    href="https://kawshik.dev/HelloDr/" 
+                    target="_blank" 
+                    rel="noopener" 
+                    onclick="event.stopPropagation();" 
+                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all"
+                  >
+                    <span>Visit HelloDr</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-gray-500 group-hover:text-black transition-colors">
+                    <span>Case notes</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 7: EcoSense Monitor -->
+            <div 
+              class="project-card reveal-item group cursor-pointer bg-white rounded-3xl p-4 sm:p-6 border border-gray-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1.5 flex flex-col justify-between"
+              data-category="iot"
+              onclick="openCaseStudy('ecosense')"
+            >
+              <!-- Thumbnail Container -->
+              <div class="w-full h-56 sm:h-72 lg:h-80 rounded-2xl bg-gradient-to-br from-[#1f170c] via-[#140e06] to-[#0a0703] p-5 sm:p-8 relative overflow-hidden flex flex-col justify-between border border-amber-900/30">
+                <div class="flex justify-between items-center z-10">
+                  <span class="px-3 py-1 rounded-full bg-white/10 backdrop-blur-md text-[11px] font-mono font-medium text-amber-400 border border-white/10">07 / IOT & HARDWARE</span>
+                  <div class="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-all">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </div>
+                </div>
+
+                <!-- Graphic Preview -->
+                <div class="my-auto text-center transform group-hover:scale-105 transition-transform duration-500">
+                  <div class="inline-block p-4 sm:p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm shadow-inner">
+                    <div class="text-3xl sm:text-5xl font-extrabold tracking-tighter text-white font-mono">
+                      ECO<span class="text-amber-400">SENSE</span>
+                    </div>
+                    <div class="text-[11px] sm:text-xs text-amber-300/80 font-mono mt-1">
+                      ESP32 Multi-Sensor Telemetry & Alerts
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bottom Badges -->
+                <div class="flex items-center gap-2 z-10 text-[11px] text-gray-400">
+                  <span class="px-2 py-0.5 rounded bg-white/10">ESP32</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">ThingSpeak</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">C++</span>
+                </div>
+              </div>
+
+              <!-- Metadata & Actions -->
+              <div class="pt-5 pb-2">
+                <div class="flex items-center justify-between text-xs text-gray-500 font-medium mb-1.5">
+                  <span class="text-amber-600 font-bold uppercase tracking-wider text-[11px]">Connected Systems</span>
+                  <span>Edge Automation</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-amber-600 transition-colors">
+                  EcoSense Monitor — IoT Environmental Sensing Hub
+                </h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  ESP32 telemetry station tracking soil moisture, water level, hazardous gas, and motion with cloud sync to ThingSpeak and threshold alerts.
+                </p>
+                <div class="flex items-center justify-between pt-4 mt-4 border-t border-gray-100">
+                  <a 
+                    href="https://kawshik.dev/IoT-Environmental-Monitoring-System/" 
+                    target="_blank" 
+                    rel="noopener" 
+                    onclick="event.stopPropagation();" 
+                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all"
+                  >
+                    <span>View System</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-gray-500 group-hover:text-black transition-colors">
+                    <span>Case notes</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 8: Euzaar -->
+            <div 
+              class="project-card reveal-item group cursor-pointer bg-white rounded-3xl p-4 sm:p-6 border border-gray-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1.5 flex flex-col justify-between"
+              data-category="web"
+              onclick="openCaseStudy('euzaar')"
+            >
+              <!-- Thumbnail Container -->
+              <div class="w-full h-56 sm:h-72 lg:h-80 rounded-2xl bg-gradient-to-br from-[#1c1424] via-[#110c17] to-[#07050a] p-5 sm:p-8 relative overflow-hidden flex flex-col justify-between border border-purple-900/30">
+                <div class="flex justify-between items-center z-10">
+                  <span class="px-3 py-1 rounded-full bg-white/10 backdrop-blur-md text-[11px] font-mono font-medium text-purple-400 border border-white/10">08 / COMMERCE</span>
+                  <div class="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-all">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </div>
+                </div>
+
+                <!-- Graphic Preview -->
+                <div class="my-auto text-center transform group-hover:scale-105 transition-transform duration-500">
+                  <div class="inline-block p-4 sm:p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm shadow-inner">
+                    <div class="text-3xl sm:text-5xl font-black tracking-tighter text-white font-sans">
+                      EU<span class="text-purple-400">ZAAR</span>
+                    </div>
+                    <div class="text-[11px] sm:text-xs text-purple-300/80 font-mono mt-1">
+                      Multi-Vendor Marketplace Infrastructure
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bottom Badges -->
+                <div class="flex items-center gap-2 z-10 text-[11px] text-gray-400">
+                  <span class="px-2 py-0.5 rounded bg-white/10">PHP</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">MySQL</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">Checkout</span>
+                </div>
+              </div>
+
+              <!-- Metadata & Actions -->
+              <div class="pt-5 pb-2">
+                <div class="flex items-center justify-between text-xs text-gray-500 font-medium mb-1.5">
+                  <span class="text-purple-600 font-bold uppercase tracking-wider text-[11px]">E-Commerce</span>
+                  <span>Multi-Vendor Architecture</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-purple-600 transition-colors">
+                  Euzaar — Scalable Multi-Vendor Marketplace
+                </h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  Marketplace platform featuring multi-vendor storefronts, transaction flows, inventory sync, and a responsive merchant management console.
+                </p>
+                <div class="flex items-center justify-between pt-4 mt-4 border-t border-gray-100">
+                  <a 
+                    href="https://kawshik.dev/EUZAAR/" 
+                    target="_blank" 
+                    rel="noopener" 
+                    onclick="event.stopPropagation();" 
+                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all"
+                  >
+                    <span>Visit Euzaar</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-gray-500 group-hover:text-black transition-colors">
+                    <span>Case notes</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 9: K-Img Converter (Vibe Coding Media Tool) -->
+            <div 
+              class="project-card reveal-item group cursor-pointer bg-white rounded-3xl p-4 sm:p-6 border border-gray-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1.5 flex flex-col justify-between"
+              data-category="vibe web"
+              onclick="openCaseStudy('kimg')"
+            >
+              <!-- Thumbnail Container -->
+              <div class="w-full h-56 sm:h-72 lg:h-80 rounded-2xl bg-gradient-to-br from-[#07131b] via-[#040c12] to-[#020609] p-5 sm:p-8 relative overflow-hidden flex flex-col justify-between border border-cyan-900/40">
+                <div class="flex justify-between items-center z-10">
+                  <div class="flex items-center gap-2">
+                    <span class="px-3 py-1 rounded-full bg-cyan-500/20 backdrop-blur-md text-[11px] font-mono font-bold text-cyan-300 border border-cyan-500/30">
+                      09 / VIBE CODING · MEDIA TOOL
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-cyan-950/80 text-[10px] font-mono text-cyan-300 border border-cyan-800/60">
+                      <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span> Live
+                    </span>
+                  </div>
+                  <div class="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-all">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </div>
+                </div>
+
+                <!-- Graphic Preview -->
+                <div class="my-auto text-center transform group-hover:scale-105 transition-transform duration-500">
+                  <div class="inline-block p-4 sm:p-6 rounded-2xl bg-white/5 border border-cyan-500/20 backdrop-blur-sm shadow-inner">
+                    <div class="text-3xl sm:text-5xl font-black tracking-tighter text-white font-mono">
+                      K<span class="text-cyan-400">-IMG</span>
+                    </div>
+                    <div class="text-[11px] sm:text-xs text-cyan-300/80 font-mono mt-1">
+                      WEBP · JPG · PNG · HEIC Transcoder
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bottom Badges -->
+                <div class="flex flex-wrap items-center gap-1.5 z-10 text-[11px] text-gray-300">
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">Canvas API</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">OffscreenCanvas</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">No Uploads</span>
+                  <span class="px-2 py-0.5 rounded bg-cyan-900/60 text-cyan-300 font-mono">Lossless</span>
+                </div>
+              </div>
+
+              <!-- Metadata & Actions -->
+              <div class="pt-5 pb-2">
+                <div class="flex items-center justify-between text-xs text-gray-500 font-medium mb-1.5">
+                  <span class="text-cyan-600 font-bold uppercase tracking-wider text-[11px]">Vibe Coding Web Application</span>
+                  <span>100% Client-Side Engine</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-cyan-600 transition-colors">
+                  K-Img Converter — Ultimate Image Tool & Transcoder
+                </h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  Fast in-browser image optimization and conversion suite. Convert WEBP, JPG, PNG, HEIC and vector formats instantly with zero file uploads and complete client privacy.
+                </p>
+                <div class="flex items-center justify-between pt-4 mt-4 border-t border-gray-100">
+                  <a 
+                    href="https://kimg.kawshik.dev/" 
+                    target="_blank" 
+                    rel="noopener" 
+                    onclick="event.stopPropagation();" 
+                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all"
+                  >
+                    <span>Launch K-Img</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-gray-500 group-hover:text-black transition-colors">
+                    <span>Case notes</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 10: SpellStrike (Vibe Coding EdTech) -->
+            <div 
+              class="project-card reveal-item group cursor-pointer bg-white rounded-3xl p-4 sm:p-6 border border-gray-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1.5 flex flex-col justify-between"
+              data-category="vibe"
+              onclick="openCaseStudy('spellstrike')"
+            >
+              <!-- Thumbnail Container -->
+              <div class="w-full h-56 sm:h-72 lg:h-80 rounded-2xl bg-gradient-to-br from-[#140c26] via-[#0e071c] to-[#07030e] p-5 sm:p-8 relative overflow-hidden flex flex-col justify-between border border-indigo-900/40">
+                <div class="flex justify-between items-center z-10">
+                  <div class="flex items-center gap-2">
+                    <span class="px-3 py-1 rounded-full bg-indigo-500/20 backdrop-blur-md text-[11px] font-mono font-bold text-indigo-300 border border-indigo-500/30">
+                      10 / VIBE CODING · EDTECH
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-indigo-950/80 text-[10px] font-mono text-indigo-300 border border-indigo-800/60">
+                      <span class="w-1.5 h-1.5 rounded-full bg-indigo-400 animate-pulse"></span> Live
+                    </span>
+                  </div>
+                  <div class="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-all">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </div>
+                </div>
+
+                <!-- Graphic Preview -->
+                <div class="my-auto text-center transform group-hover:scale-105 transition-transform duration-500">
+                  <div class="inline-block p-4 sm:p-6 rounded-2xl bg-white/5 border border-indigo-500/20 backdrop-blur-sm shadow-inner">
+                    <div class="text-3xl sm:text-5xl font-black tracking-tighter text-white font-mono">
+                      SPELL<span class="text-indigo-400">STRIKE</span>
+                    </div>
+                    <div class="text-[11px] sm:text-xs text-indigo-300/80 font-mono mt-1">
+                      Audio Battle · Master IELTS Spelling
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bottom Badges -->
+                <div class="flex flex-wrap items-center gap-1.5 z-10 text-[11px] text-gray-300">
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">Web Audio API</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">Speech Synth</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">Leaderboard</span>
+                  <span class="px-2 py-0.5 rounded bg-indigo-900/60 text-indigo-200 font-mono">Arcade UI</span>
+                </div>
+              </div>
+
+              <!-- Metadata & Actions -->
+              <div class="pt-5 pb-2">
+                <div class="flex items-center justify-between text-xs text-gray-500 font-medium mb-1.5">
+                  <span class="text-indigo-600 font-bold uppercase tracking-wider text-[11px]">Vibe Coding Web Application</span>
+                  <span>Gamified Audio Battle</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-indigo-600 transition-colors">
+                  SpellStrike — Interactive IELTS Spelling Audio Game
+                </h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  Real-time auditory spelling training game for IELTS learners. Listen to pronunciations, type under countdown pressure, and compete on global leaderboards.
+                </p>
+                <div class="flex items-center justify-between pt-4 mt-4 border-t border-gray-100">
+                  <a 
+                    href="https://spellstrike.kawshik.dev/" 
+                    target="_blank" 
+                    rel="noopener" 
+                    onclick="event.stopPropagation();" 
+                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all"
+                  >
+                    <span>Play SpellStrike</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-gray-500 group-hover:text-black transition-colors">
+                    <span>Case notes</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 11: SPELLDAO (Vibe Coding Web3 Drill) -->
+            <div 
+              class="project-card reveal-item group cursor-pointer bg-white rounded-3xl p-4 sm:p-6 border border-gray-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1.5 flex flex-col justify-between"
+              data-category="vibe"
+              onclick="openCaseStudy('spelldao')"
+            >
+              <!-- Thumbnail Container -->
+              <div class="w-full h-56 sm:h-72 lg:h-80 rounded-2xl bg-gradient-to-br from-[#081813] via-[#05110d] to-[#020806] p-5 sm:p-8 relative overflow-hidden flex flex-col justify-between border border-emerald-900/40">
+                <div class="flex justify-between items-center z-10">
+                  <div class="flex items-center gap-2">
+                    <span class="px-3 py-1 rounded-full bg-emerald-500/20 backdrop-blur-md text-[11px] font-mono font-bold text-emerald-300 border border-emerald-500/30">
+                      11 / VIBE CODING · WEB3 DRILL
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-950/80 text-[10px] font-mono text-emerald-300 border border-emerald-800/60">
+                      <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Live
+                    </span>
+                  </div>
+                  <div class="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-all">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </div>
+                </div>
+
+                <!-- Graphic Preview -->
+                <div class="my-auto text-center transform group-hover:scale-105 transition-transform duration-500">
+                  <div class="inline-block p-4 sm:p-6 rounded-2xl bg-white/5 border border-emerald-500/20 backdrop-blur-sm shadow-inner">
+                    <div class="text-3xl sm:text-5xl font-black tracking-tighter text-white font-mono">
+                      SPELL<span class="text-emerald-400">DAO</span>
+                    </div>
+                    <div class="text-[11px] sm:text-xs text-emerald-300/80 font-mono mt-1">
+                      Spelling Mastery v1.0.1 · Web3 Styled
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bottom Badges -->
+                <div class="flex flex-wrap items-center gap-1.5 z-10 text-[11px] text-gray-300">
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">Web3 Aesthetic</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">Lexical Drills</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">Audio Cues</span>
+                  <span class="px-2 py-0.5 rounded bg-emerald-900/60 text-emerald-200 font-mono">Keyboard First</span>
+                </div>
+              </div>
+
+              <!-- Metadata & Actions -->
+              <div class="pt-5 pb-2">
+                <div class="flex items-center justify-between text-xs text-gray-500 font-medium mb-1.5">
+                  <span class="text-emerald-600 font-bold uppercase tracking-wider text-[11px]">Vibe Coding Web Application</span>
+                  <span>Lexical Precision Platform</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-emerald-600 transition-colors">
+                  SPELLDAO — Web3-Styled English Spelling Mastery
+                </h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  Keyboard-first English spelling drill application with decentralized aesthetic, tactile audio feedback, and high-yield vocabulary lists for developers and students.
+                </p>
+                <div class="flex items-center justify-between pt-4 mt-4 border-t border-gray-100">
+                  <a 
+                    href="https://spelldao.kawshik.dev/" 
+                    target="_blank" 
+                    rel="noopener" 
+                    onclick="event.stopPropagation();" 
+                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all"
+                  >
+                    <span>Launch SPELLDAO</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-gray-500 group-hover:text-black transition-colors">
+                    <span>Case notes</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 12: Premium QR Generator (Vibe Coding Utility) -->
+            <div 
+              class="project-card reveal-item group cursor-pointer bg-white rounded-3xl p-4 sm:p-6 border border-gray-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1.5 flex flex-col justify-between"
+              data-category="vibe web"
+              onclick="openCaseStudy('aioqr')"
+            >
+              <!-- Thumbnail Container -->
+              <div class="w-full h-56 sm:h-72 lg:h-80 rounded-2xl bg-gradient-to-br from-[#1c1308] via-[#130c05] to-[#080502] p-5 sm:p-8 relative overflow-hidden flex flex-col justify-between border border-amber-900/40">
+                <div class="flex justify-between items-center z-10">
+                  <div class="flex items-center gap-2">
+                    <span class="px-3 py-1 rounded-full bg-amber-500/20 backdrop-blur-md text-[11px] font-mono font-bold text-amber-300 border border-amber-500/30">
+                      12 / VIBE CODING · UTILITY
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-950/80 text-[10px] font-mono text-amber-300 border border-amber-800/60">
+                      <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span> Live
+                    </span>
+                  </div>
+                  <div class="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-all">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </div>
+                </div>
+
+                <!-- Graphic Preview -->
+                <div class="my-auto text-center transform group-hover:scale-105 transition-transform duration-500">
+                  <div class="inline-block p-4 sm:p-6 rounded-2xl bg-white/5 border border-amber-500/20 backdrop-blur-sm shadow-inner">
+                    <div class="text-3xl sm:text-5xl font-black tracking-tighter text-white font-mono">
+                      QR<span class="text-amber-400">.AIO.BD</span>
+                    </div>
+                    <div class="text-[11px] sm:text-xs text-amber-300/80 font-mono mt-1">
+                      Dynamic Studio · SVG & Logo Branding
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bottom Badges -->
+                <div class="flex flex-wrap items-center gap-1.5 z-10 text-[11px] text-gray-300">
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">Vector SVG</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">Logo Overlay</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 font-mono">WiFi / vCard</span>
+                  <span class="px-2 py-0.5 rounded bg-amber-900/60 text-amber-200 font-mono">Error Level H</span>
+                </div>
+              </div>
+
+              <!-- Metadata & Actions -->
+              <div class="pt-5 pb-2">
+                <div class="flex items-center justify-between text-xs text-gray-500 font-medium mb-1.5">
+                  <span class="text-amber-600 font-bold uppercase tracking-wider text-[11px]">Vibe Coding Web Application</span>
+                  <span>Vector QR Studio</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-amber-600 transition-colors">
+                  Premium QR Generator — Dynamic QR Studio (AIO.BD)
+                </h3>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  High-resolution scannable QR studio supporting custom brand colors, logo overlays, WiFi configs, and crisp vector SVG/PNG multi-format export.
+                </p>
+                <div class="flex items-center justify-between pt-4 mt-4 border-t border-gray-100">
+                  <a 
+                    href="https://qr.aio.bd/" 
+                    target="_blank" 
+                    rel="noopener" 
+                    onclick="event.stopPropagation();" 
+                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all"
+                  >
+                    <span>Open QR Studio</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-gray-500 group-hover:text-black transition-colors">
+                    <span>Case notes</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Bottom Status Banner -->
+          <div class="mt-12 p-6 rounded-3xl bg-white border border-gray-200/90 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0">
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-gray-900">All 12 Live Builds & Vibe Coding Applications Online</h4>
+                <p class="text-xs text-gray-500 mt-0.5">Explore open-source repositories and experimental repositories on GitHub.</p>
+              </div>
+            </div>
+            <a 
+              href="https://github.com/kawshik-ornob8" 
+              target="_blank" 
+              rel="noopener" 
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm"
+            >
+              <svg class="w-4 h-4 fill-current text-white shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              <span>Browse GitHub (38+ Repos)</span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================== SECURITY & THREAT LAB SECTION ==================== -->
+      <section id="security" class="relative py-20 sm:py-28 px-4 sm:px-8 md:px-12 lg:px-20 xl:px-28 bg-[#090d12] text-white border-t border-emerald-950/60 overflow-hidden reveal-on-scroll">
+        <!-- Watermark -->
+        <div class="watermark-text text-6xl sm:text-8xl lg:text-9xl top-6 left-6 sm:left-12 opacity-5 select-none pointer-events-none font-mono tracking-widest text-emerald-500">
+          SECURITY
+        </div>
+
+        <!-- Ambient glow effects behind terminal for luxury cyber vibe -->
+        <div class="absolute -top-32 -left-32 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-32 -right-32 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-6xl mx-auto">
+          <!-- Header -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-16">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/30 text-emerald-400 text-xs font-mono font-bold tracking-wider mb-3">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>02 / CYBER INTELLIGENCE</span>
+              </div>
+              <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mt-1">
+                /SECURITY & THREAT LAB
+              </h2>
+              <p class="text-gray-400 text-sm sm:text-base max-w-2xl mt-3 font-normal leading-relaxed">
+                Offensive application security auditing, threat modeling, and defensive engineering. Bridging modern AI pipelines with zero-trust architectural hardening.
+              </p>
+            </div>
+
+            <!-- Quick Live Tool Pill -->
+            <div class="flex flex-wrap items-center gap-3">
+              <a 
+                href="https://kawshik.dev/tools/network-port-scanner.html" 
+                target="_blank" 
+                rel="noopener"
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-xs font-mono font-semibold transition-all shadow-sm group"
+              >
+                <i data-lucide="radar" class="w-4 h-4 text-emerald-400 group-hover:rotate-45 transition-transform"></i>
+                <span>Live Port Scanner Tool</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+              <a 
+                href="tools.html" 
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-gray-300 border border-white/10 text-xs font-mono font-semibold transition-all shadow-sm group"
+              >
+                <i data-lucide="wrench" class="w-4 h-4 text-cyan-400 group-hover:rotate-12 transition-transform"></i>
+                <span>All Live Tools Suite</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Main Grid: Interactive Console (Left) + Specializations & Notes (Right) -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            
+            <!-- Left Column: Interactive Cyber Console (7 cols) -->
+            <div class="lg:col-span-7 space-y-6">
+              
+              <!-- Console Container -->
+              <div class="rounded-2xl bg-[#05080c] border border-emerald-500/30 shadow-2xl overflow-hidden font-mono text-xs sm:text-sm reveal-item">
+                <!-- Mac-style / Terminal Window Titlebar -->
+                <div class="flex items-center justify-between px-4 py-3 bg-[#0c1219] border-b border-emerald-950/80">
+                  <div class="flex items-center gap-2">
+                    <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
+                    <span class="w-3 h-3 rounded-full bg-yellow-500/80"></span>
+                    <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
+                    <span class="text-xs text-gray-400 font-mono ml-2 tracking-wide">sec-console // kawshik@soc-node-01</span>
+                  </div>
+                  <div class="flex items-center gap-2 text-[10px] text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-500/20">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                    <span>ACTIVE INTERCEPT</span>
+                  </div>
+                </div>
+
+                <!-- Command Switcher Tabs -->
+                <div class="p-3 bg-[#070b0f] border-b border-white/5 flex flex-wrap gap-2">
+                  <button 
+                    type="button" 
+                    onclick="switchSecurityTab('appsec', this)"
+                    class="sec-tab-btn px-3 py-1.5 rounded-lg text-xs font-mono transition-all border bg-emerald-500/20 text-emerald-400 border-emerald-500/40"
+                  >
+                    audit --appsec
+                  </button>
+                  <button 
+                    type="button" 
+                    onclick="switchSecurityTab('recon', this)"
+                    class="sec-tab-btn px-3 py-1.5 rounded-lg text-xs font-mono transition-all border bg-white/5 text-gray-400 border-white/10 hover:text-white"
+                  >
+                    scan --recon
+                  </button>
+                  <button 
+                    type="button" 
+                    onclick="switchSecurityTab('ai', this)"
+                    class="sec-tab-btn px-3 py-1.5 rounded-lg text-xs font-mono transition-all border bg-white/5 text-gray-400 border-white/10 hover:text-white"
+                  >
+                    ai --threats
+                  </button>
+                  <button 
+                    type="button" 
+                    onclick="switchSecurityTab('zerotrust', this)"
+                    class="sec-tab-btn px-3 py-1.5 rounded-lg text-xs font-mono transition-all border bg-white/5 text-gray-400 border-white/10 hover:text-white"
+                  >
+                    zero-trust
+                  </button>
+                </div>
+
+                <!-- Terminal Body -->
+                <div class="p-5 sm:p-6 space-y-4 min-h-[260px] bg-[#05080c]">
+                  <!-- Active Command Prompt -->
+                  <div class="flex items-center gap-2 text-gray-300">
+                    <span class="text-emerald-400 font-bold">$</span>
+                    <span id="sec-cmd-text" class="text-emerald-300 font-bold tracking-wide">pentest --target webapp --standards OWASP-Top10</span>
+                  </div>
+
+                  <!-- Terminal Output Lines -->
+                  <div id="sec-output-lines" class="space-y-2 pt-2 border-t border-white/5">
+                    <p class="text-cyan-300 leading-relaxed">[✓] Attack Surface Mapped: 42 routes, 14 API endpoints</p>
+                    <p class="text-cyan-300 leading-relaxed">[✓] Auth Token Validation: Secure HttpOnly + SameSite=Strict</p>
+                    <p class="text-cyan-300 leading-relaxed">[✓] Injection Audit: SQLi (PASS), XSS (CSP Level 3 PASS)</p>
+                    <p class="text-cyan-300 leading-relaxed">[✓] Access Controls: IDOR protected via UUID + RBAC verification</p>
+                    <p class="text-emerald-300 font-bold leading-relaxed">&gt;&gt; RESULT: 0 Critical Vulnerabilities · System Hardened</p>
+                  </div>
+                </div>
+
+                <!-- Console Footer Stats -->
+                <div class="px-5 py-3 bg-[#0a0f16] border-t border-emerald-950/60 flex flex-wrap items-center justify-between gap-3 text-[11px] text-gray-400">
+                  <div class="flex items-center gap-4">
+                    <span>Cipher: <strong class="text-gray-200">ChaCha20-Poly1305</strong></span>
+                    <span>Audit Mode: <strong class="text-emerald-400">OWASP Top 10</strong></span>
+                  </div>
+                  <span class="text-emerald-500 font-semibold">Zero Critical Findings</span>
+                </div>
+              </div>
+
+              <!-- Threat Model Highlights Cards -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="reveal-item p-4 rounded-xl bg-white/[0.03] border border-white/10 hover:border-emerald-500/40 transition-colors">
+                  <div class="flex items-center gap-3 mb-2">
+                    <div class="w-8 h-8 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400">
+                      <i data-lucide="shield-check" class="w-4 h-4"></i>
+                    </div>
+                    <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-white">Full-Spectrum Pentesting</h4>
+                  </div>
+                  <p class="text-xs text-gray-400 leading-relaxed">
+                    Systematic vulnerability exploitation spanning authorization bypasses, SQL injection, SSRF, broken object-level auth, and cryptographic flaws.
+                  </p>
+                </div>
+
+                <div class="reveal-item p-4 rounded-xl bg-white/[0.03] border border-white/10 hover:border-cyan-500/40 transition-colors">
+                  <div class="flex items-center gap-3 mb-2">
+                    <div class="w-8 h-8 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-400">
+                      <i data-lucide="cpu" class="w-4 h-4"></i>
+                    </div>
+                    <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-white">AI Agent Threat Hardening</h4>
+                  </div>
+                  <p class="text-xs text-gray-400 leading-relaxed">
+                    Protecting LLM/RAG deployments against indirect prompt injections, poisoned embeddings, multi-tenant vector data leaks, and supply chain threats.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Right Column: Specialization Metrics & Published Security Notes (5 cols) -->
+            <div class="lg:col-span-5 space-y-6">
+              
+              <!-- Metrics & Benchmarks Card -->
+              <div class="reveal-item p-6 rounded-2xl bg-[#0c1219] border border-emerald-950/80 shadow-lg">
+                <div class="flex items-center justify-between mb-5">
+                  <h3 class="text-xs font-mono font-bold tracking-widest text-emerald-400 uppercase">OFFENSIVE & DEFENSIVE PROFICIENCY</h3>
+                  <span class="text-[10px] font-mono text-gray-400">VERIFIED METRICS</span>
+                </div>
+
+                <div class="space-y-4">
+                  <!-- Meter 1 -->
+                  <div>
+                    <div class="flex justify-between text-xs font-mono mb-1.5">
+                      <span class="text-gray-300">Offensive Security & Pentesting</span>
+                      <span class="text-emerald-400 font-bold">90%</span>
+                    </div>
+                    <div class="w-full h-2 rounded-full bg-white/5 overflow-hidden">
+                      <div class="h-full bg-gradient-to-r from-emerald-500 to-teal-400 rounded-full" style="width: 90%;"></div>
+                    </div>
+                  </div>
+
+                  <!-- Meter 2 -->
+                  <div>
+                    <div class="flex justify-between text-xs font-mono mb-1.5">
+                      <span class="text-gray-300">Application Security (AppSec)</span>
+                      <span class="text-cyan-400 font-bold">88%</span>
+                    </div>
+                    <div class="w-full h-2 rounded-full bg-white/5 overflow-hidden">
+                      <div class="h-full bg-gradient-to-r from-cyan-500 to-blue-400 rounded-full" style="width: 88%;"></div>
+                    </div>
+                  </div>
+
+                  <!-- Meter 3 -->
+                  <div>
+                    <div class="flex justify-between text-xs font-mono mb-1.5">
+                      <span class="text-gray-300">Secure Architecture & Threat Modeling</span>
+                      <span class="text-indigo-400 font-bold">86%</span>
+                    </div>
+                    <div class="w-full h-2 rounded-full bg-white/5 overflow-hidden">
+                      <div class="h-full bg-gradient-to-r from-indigo-500 to-purple-400 rounded-full" style="width: 86%;"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-5 pt-4 border-t border-white/5 grid grid-cols-2 gap-3 text-center">
+                  <div class="p-2.5 rounded-lg bg-white/[0.02] border border-white/5">
+                    <span class="text-lg font-bold font-mono text-white block">OWASP</span>
+                    <span class="text-[10px] text-gray-400 uppercase tracking-wide">Top 10 Compliant</span>
+                  </div>
+                  <div class="p-2.5 rounded-lg bg-white/[0.02] border border-white/5">
+                    <span class="text-lg font-bold font-mono text-emerald-400 block">ZERO-DAY</span>
+                    <span class="text-[10px] text-gray-400 uppercase tracking-wide">Defense Mindset</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Defensive Arsenal & Security Architecture -->
+              <div class="reveal-item p-6 rounded-2xl bg-[#0c1219] border border-emerald-950/80 shadow-lg">
+                <div class="flex items-center justify-between mb-4">
+                  <h3 class="text-xs font-mono font-bold tracking-widest text-cyan-400 uppercase">DEFENSIVE ARSENAL & PROTOCOLS</h3>
+                  <span class="text-[10px] font-mono text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-500/20">SOC VERIFIED</span>
+                </div>
+
+                <div class="space-y-3">
+                  <!-- Protocol 1 -->
+                  <div class="p-3 rounded-xl bg-white/[0.02] border border-white/5">
+                    <div class="flex items-center justify-between text-xs font-semibold text-gray-200 mb-1">
+                      <span class="flex items-center gap-2 text-emerald-300">
+                        <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i>
+                        <span>Zero-Trust Architecture</span>
+                      </span>
+                      <span class="text-[10px] font-mono text-gray-400">Strict-Transport</span>
+                    </div>
+                    <p class="text-[11px] text-gray-400 leading-relaxed">
+                      Continuous identity validation, mutual TLS handshakes, client token binding, and hardware WebAuthn FIDO2 keys.
+                    </p>
+                  </div>
+
+                  <!-- Protocol 2 -->
+                  <div class="p-3 rounded-xl bg-white/[0.02] border border-white/5">
+                    <div class="flex items-center justify-between text-xs font-semibold text-gray-200 mb-1">
+                      <span class="flex items-center gap-2 text-cyan-300">
+                        <i data-lucide="lock" class="w-3.5 h-3.5 text-cyan-400"></i>
+                        <span>Hardened Modern Cryptography</span>
+                      </span>
+                      <span class="text-[10px] font-mono text-gray-400">ChaCha20-Poly1305</span>
+                    </div>
+                    <p class="text-[11px] text-gray-400 leading-relaxed">
+                      Post-quantum ready cipher suites, Ed25519 signatures, Argon2id key derivation, and ephemeral session rotation.
+                    </p>
+                  </div>
+
+                  <!-- Protocol 3 -->
+                  <div class="p-3 rounded-xl bg-white/[0.02] border border-white/5">
+                    <div class="flex items-center justify-between text-xs font-semibold text-gray-200 mb-1">
+                      <span class="flex items-center gap-2 text-indigo-300">
+                        <i data-lucide="cpu" class="w-3.5 h-3.5 text-indigo-400"></i>
+                        <span>AI & LLM Pipeline Shielding</span>
+                      </span>
+                      <span class="text-[10px] font-mono text-gray-400">pgvector RLS</span>
+                    </div>
+                    <p class="text-[11px] text-gray-400 leading-relaxed">
+                      Indirect prompt injection defense, multi-tenant vector embedding isolation, and strict hallucination mitigation.
+                    </p>
+                  </div>
+
+                  <!-- Quick Tool Launcher Link -->
+                  <div class="pt-2">
+                    <a 
+                      href="tools.html" 
+                      class="flex items-center justify-between p-3.5 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 font-mono text-xs font-semibold transition-all group"
+                    >
+                      <div class="flex items-center gap-2.5">
+                        <i data-lucide="wrench" class="w-4 h-4 text-emerald-400"></i>
+                        <span>Explore All Live Tools Suite</span>
+                      </div>
+                      <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SERVICES SECTION ==================== -->
+      <section id="service" class="relative py-16 sm:py-24 px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24 bg-white border-t border-gray-100 reveal-on-scroll">
+        <!-- Watermark -->
+        <div class="watermark-text text-6xl sm:text-8xl lg:text-9xl top-6 left-6 sm:left-12">
+          SERVICE
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto">
+          <div class="mb-10 sm:mb-12">
+            <span class="text-xs font-mono font-bold tracking-widest text-gray-400 uppercase">03 / EXPERTISE</span>
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-gray-900 mt-1">/SERVICE</h2>
+          </div>
+
+          <!-- Accordion List -->
+          <div class="space-y-3 sm:space-y-4" id="services-accordion">
+            
+            <!-- Service 1 -->
+            <div class="service-item reveal-item border border-gray-200/90 rounded-2xl sm:rounded-3xl p-5 sm:p-7 transition-all duration-300 cursor-pointer" onclick="toggleService(this)">
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="service-title text-base sm:text-xl font-bold tracking-tight text-gray-900 transition-colors">
+                  CYBERSECURITY & THREAT AUDIT
+                </h3>
+                <div class="service-icon w-8 h-8 rounded-full border border-gray-300 flex-shrink-0 flex items-center justify-center text-gray-700 transition-all">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </div>
+              </div>
+              <div class="service-content mt-0 text-sm">
+                <p class="text-gray-300 mt-4 leading-relaxed max-w-3xl">
+                  Comprehensive attack-surface mapping, web application penetration testing, vulnerability assessment, and threat-aware system hardening to secure critical digital assets.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4 pt-4 border-t border-white/10 text-xs">
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-emerald-300 font-medium">Penetration Testing</span>
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-emerald-300 font-medium">Threat Modeling</span>
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-emerald-300 font-medium">Network Security</span>
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-emerald-300 font-medium">Code Hardening</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-item reveal-item border border-gray-200/90 rounded-2xl sm:rounded-3xl p-5 sm:p-7 transition-all duration-300 cursor-pointer" onclick="toggleService(this)">
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="service-title text-base sm:text-xl font-bold tracking-tight text-gray-900 transition-colors">
+                  AI & BANGLA NLP SYSTEMS
+                </h3>
+                <div class="service-icon w-8 h-8 rounded-full border border-gray-300 flex-shrink-0 flex items-center justify-center text-gray-700 transition-all">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </div>
+              </div>
+              <div class="service-content mt-0 text-sm">
+                <p class="text-gray-300 mt-4 leading-relaxed max-w-3xl">
+                  Research-backed machine learning, fine-tuned transformer architectures (BanglaT5, mT5, BERT), and low-resource language summarizers built for production utility.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4 pt-4 border-t border-white/10 text-xs">
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-cyan-300 font-medium">Transformers</span>
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-cyan-300 font-medium">Bangla NLP</span>
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-cyan-300 font-medium">Medical Imaging</span>
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-cyan-300 font-medium">Research Prototypes</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-item reveal-item border border-gray-200/90 rounded-2xl sm:rounded-3xl p-5 sm:p-7 transition-all duration-300 cursor-pointer" onclick="toggleService(this)">
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="service-title text-base sm:text-xl font-bold tracking-tight text-gray-900 transition-colors">
+                  FULL-STACK WEB ARCHITECTURE
+                </h3>
+                <div class="service-icon w-8 h-8 rounded-full border border-gray-300 flex-shrink-0 flex items-center justify-center text-gray-700 transition-all">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </div>
+              </div>
+              <div class="service-content mt-0 text-sm">
+                <p class="text-gray-300 mt-4 leading-relaxed max-w-3xl">
+                  Architecting resilient web applications from scratch, featuring robust database schemas, REST APIs, streamlined buyer-seller flows, and responsive client interfaces.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4 pt-4 border-t border-white/10 text-xs">
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-indigo-300 font-medium">Python & Flask/Django</span>
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-indigo-300 font-medium">JavaScript</span>
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-indigo-300 font-medium">PHP & Laravel</span>
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-indigo-300 font-medium">MySQL & Firebase</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="service-item reveal-item border border-gray-200/90 rounded-2xl sm:rounded-3xl p-5 sm:p-7 transition-all duration-300 cursor-pointer" onclick="toggleService(this)">
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="service-title text-base sm:text-xl font-bold tracking-tight text-gray-900 transition-colors">
+                  IOT SYSTEMS & EMBEDDED AUTOMATION
+                </h3>
+                <div class="service-icon w-8 h-8 rounded-full border border-gray-300 flex-shrink-0 flex items-center justify-center text-gray-700 transition-all">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </div>
+              </div>
+              <div class="service-content mt-0 text-sm">
+                <p class="text-gray-300 mt-4 leading-relaxed max-w-3xl">
+                  Connecting physical sensors and microcontrollers with cloud telemetry, MQTT pipelines, automated threshold alerts, and real-time environmental dashboards.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4 pt-4 border-t border-white/10 text-xs">
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-amber-300 font-medium">ESP32 & Arduino</span>
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-amber-300 font-medium">MQTT Protocols</span>
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-amber-300 font-medium">ThingSpeak</span>
+                  <span class="px-3 py-1 rounded-full bg-white/10 text-amber-300 font-medium">Hardware Automation</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      
+
+      <!-- ==================== EXPERIENCE SECTION (Dark Obsidian Theme) ==================== -->
+      <section id="experience" class="relative py-16 sm:py-24 px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24 bg-[#161719] text-white border-t border-neutral-800 reveal-on-scroll">
+        <!-- Watermark -->
+        <div class="watermark-text watermark-dark text-6xl sm:text-8xl lg:text-9xl top-6 left-6 sm:left-12">
+          EXPERIENCE
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto">
+          <!-- Section Heading -->
+          <div class="flex items-center justify-between mb-10 sm:mb-14">
+            <div>
+              <span class="text-xs font-mono font-bold tracking-widest text-gray-500 uppercase">04 / JOURNEY</span>
+              <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white mt-1">/EXPERIENCE</h2>
+            </div>
+            <div class="text-xs font-mono font-semibold text-gray-400 bg-white/5 border border-white/10 px-3.5 py-1.5 rounded-full">
+              5+ years journey
+            </div>
+          </div>
+
+          <!-- Interactive Timeline List with Hover Previews -->
+          <div class="divide-y divide-white/10">
+            
+            <!-- Row 1 -->
+            <div 
+              class="exp-row reveal-item group py-5 sm:py-7 flex flex-col sm:flex-row sm:items-center justify-between gap-2 cursor-pointer transition-colors hover:text-emerald-400"
+              data-preview-title="Daffodil International University"
+              data-preview-desc="Research in low-resource Bangla summarization, computer vision, and medical imaging across IEEE."
+              data-preview-badge="NLP · Computer Vision · IEEE"
+            >
+              <div>
+                <h4 class="text-base sm:text-lg font-bold text-white group-hover:text-emerald-400 transition-colors">
+                  Daffodil International University
+                </h4>
+                <p class="text-xs sm:text-sm text-gray-400">AI & NLP Researcher</p>
+              </div>
+              <div class="text-xs font-mono text-gray-400 group-hover:text-white transition-colors">
+                2023 — 2025
+              </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div 
+              class="exp-row reveal-item group py-5 sm:py-7 flex flex-col sm:flex-row sm:items-center justify-between gap-2 cursor-pointer transition-colors hover:text-emerald-400"
+              data-preview-title="Security & Systems Practice"
+              data-preview-desc="Web application testing, threat-aware architecture, secure coding, and attack mitigation."
+              data-preview-badge="Ethical Hacking · Web Security"
+            >
+              <div>
+                <h4 class="text-base sm:text-lg font-bold text-white group-hover:text-emerald-400 transition-colors">
+                  Security Researcher
+                </h4>
+                <p class="text-xs sm:text-sm text-gray-400">Independent & Academic Practice</p>
+              </div>
+              <div class="text-xs font-mono text-gray-400 group-hover:text-white transition-colors">
+                2022 — Present
+              </div>
+            </div>
+
+            <!-- Row 3 -->
+            <div 
+              class="exp-row reveal-item group py-5 sm:py-7 flex flex-col sm:flex-row sm:items-center justify-between gap-2 cursor-pointer transition-colors hover:text-emerald-400"
+              data-preview-title="Full-Stack Engineering"
+              data-preview-desc="Engineering applications across healthcare, telemetry, productivity, and multi-vendor marketplaces."
+              data-preview-badge="Python · PHP · JS · SQL"
+            >
+              <div>
+                <h4 class="text-base sm:text-lg font-bold text-white group-hover:text-emerald-400 transition-colors">
+                  Full-Stack Developer
+                </h4>
+                <p class="text-xs sm:text-sm text-gray-400">Independent & Academic Products</p>
+              </div>
+              <div class="text-xs font-mono text-gray-400 group-hover:text-white transition-colors">
+                2021 — Present
+              </div>
+            </div>
+
+            <!-- Row 4 -->
+            <div 
+              class="exp-row reveal-item group py-5 sm:py-7 flex flex-col sm:flex-row sm:items-center justify-between gap-2 cursor-pointer transition-colors hover:text-emerald-400"
+              data-preview-title="Smart Systems & Automation"
+              data-preview-desc="ESP32 and Arduino environmental sensors, telemetry pipelines, and safety automation."
+              data-preview-badge="ESP32 · MQTT · Hardware"
+            >
+              <div>
+                <h4 class="text-base sm:text-lg font-bold text-white group-hover:text-emerald-400 transition-colors">
+                  IoT Developer
+                </h4>
+                <p class="text-xs sm:text-sm text-gray-400">Connected Systems & Hardware</p>
+              </div>
+              <div class="text-xs font-mono text-gray-400 group-hover:text-white transition-colors">
+                2022 — Present
+              </div>
+            </div>
+
+            <!-- Row 5 -->
+            <div 
+              class="exp-row reveal-item group py-5 sm:py-7 flex flex-col sm:flex-row sm:items-center justify-between gap-2 cursor-pointer transition-colors hover:text-emerald-400"
+              data-preview-title="National Data Competitions"
+              data-preview-desc="Coordinated technical evaluation, participant tracks, and judging workflows for CD-2024 & NDAC-2025."
+              data-preview-badge="Leadership · Data Science"
+            >
+              <div>
+                <h4 class="text-base sm:text-lg font-bold text-white group-hover:text-emerald-400 transition-colors">
+                  Competition Organizer
+                </h4>
+                <p class="text-xs sm:text-sm text-gray-400">CD-2024 & NDAC-2025</p>
+              </div>
+              <div class="text-xs font-mono text-gray-400 group-hover:text-white transition-colors">
+                2024 — 2025
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      
+
+      <!-- ==================== PUBLICATIONS SECTION (Scholarly Research) ==================== -->
+      <section id="publications" class="relative py-20 sm:py-28 px-4 sm:px-8 md:px-12 lg:px-20 xl:px-28 bg-[#fafafa] border-t border-gray-100 reveal-on-scroll">
+        <!-- Watermark -->
+        <div class="watermark-text text-6xl sm:text-8xl lg:text-9xl top-6 left-6 sm:left-12">
+          RESEARCH
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto">
+          <!-- Section Title & Scholar Profile Link -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-12 sm:mb-16">
+            <div>
+              <span class="text-xs font-mono font-bold tracking-widest text-gray-400 uppercase">05 / SCHOLARLY ARCHIVE</span>
+              <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-gray-900 mt-1">/PUBLICATIONS</h2>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2.5">
+              <a 
+                href="https://scholar.google.com/citations?user=qiquvv0AAAAJ&hl=en&oi=ao" 
+                target="_blank" 
+                rel="noopener" 
+                class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-white border border-gray-200 hover:border-gray-900 text-xs font-bold text-gray-800 shadow-sm hover:shadow transition-all group"
+              >
+                <i data-lucide="graduation-cap" class="w-4 h-4 text-emerald-600"></i>
+                <span>Google Scholar</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-gray-400 group-hover:text-black group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </a>
+
+              <a 
+                href="https://www.researchgate.net/profile/Kawshik-Ahmed-Ornob" 
+                target="_blank" 
+                rel="noopener" 
+                class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-white border border-gray-200 hover:border-gray-900 text-xs font-bold text-gray-800 shadow-sm hover:shadow transition-all group"
+              >
+                <i data-lucide="book-open" class="w-4 h-4 text-cyan-600"></i>
+                <span>ResearchGate</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-gray-400 group-hover:text-black group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Featured Paper Lead Card -->
+          <div class="bg-white reveal-item rounded-3xl p-6 sm:p-10 border border-gray-200/90 shadow-sm hover:shadow-xl transition-all duration-300 mb-8 group">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+              <span class="px-3.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-mono text-xs font-bold border border-emerald-200/60">
+                ● Published · IEEE ECCE 2025
+              </span>
+              <span class="text-xs font-mono text-gray-400">P/01 · Featured Paper</span>
+            </div>
+
+            <h3 class="text-xl sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-gray-900 leading-snug group-hover:text-emerald-700 transition-colors">
+              Low-Resource Language Summarization: A Study of Bangla Using T5 Architecture
+            </h3>
+
+            <p class="text-xs sm:text-sm text-gray-600 mt-3 leading-relaxed max-w-4xl">
+              Published in the <em>4th International Conference on Electrical, Computer and Communication Engineering (ECCE 2025)</em>. An empirical investigation into fine-tuning sequence-to-sequence transformer architectures for abstractive Bangla news summarization in resource-constrained environments.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-between gap-4 mt-6 pt-6 border-t border-gray-100">
+              <div class="flex flex-wrap gap-2 text-xs">
+                <span class="px-3 py-1 rounded-full bg-gray-100 text-gray-700 font-medium">Bangla NLP</span>
+                <span class="px-3 py-1 rounded-full bg-gray-100 text-gray-700 font-medium">T5 Architecture</span>
+                <span class="px-3 py-1 rounded-full bg-gray-100 text-gray-700 font-medium">Low-Resource AI</span>
+                <span class="px-3 py-1 rounded-full bg-gray-100 text-gray-700 font-medium">Transformers</span>
+              </div>
+
+              <a 
+                href="https://doi.org/10.1109/ECCE64574.2025.11013501" 
+                target="_blank" 
+                rel="noopener" 
+                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all"
+              >
+                <span>DOI: 10.1109/ECCE64574.2025.11013501</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Publication Grid (4 Papers) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+            
+            <!-- Paper 2 -->
+            <div class="bg-white reveal-item rounded-3xl p-6 sm:p-8 border border-gray-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+              <div>
+                <div class="flex items-center justify-between text-xs font-mono mb-3">
+                  <span class="px-3 py-0.5 rounded-full bg-blue-50 text-blue-700 font-semibold border border-blue-200/60">Published · Computer Vision</span>
+                  <span class="text-gray-400">P/02</span>
+                </div>
+                <h4 class="text-base sm:text-lg font-bold text-gray-900 group-hover:text-blue-600 transition-colors">
+                  DVMNet: Detection of Sugarcane Leaf Disease Using Ensemble of CNN Classifiers
+                </h4>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  CODE-AI 2024 · Automated plant pathology detection combining deep convolutional feature extractors for robust field diagnostics.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-xs">
+                <span class="font-mono text-gray-400">Taylor & Francis</span>
+                <a href="https://doi.org/10.1201/9781003587392-51" target="_blank" rel="noopener" class="font-bold text-gray-900 hover:text-blue-600 inline-flex items-center gap-1">
+                  <span>View DOI</span>
+                  <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Paper 3 -->
+            <div class="bg-white reveal-item rounded-3xl p-6 sm:p-8 border border-gray-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+              <div>
+                <div class="flex items-center justify-between text-xs font-mono mb-3">
+                  <span class="px-3 py-0.5 rounded-full bg-amber-50 text-amber-700 font-semibold border border-amber-200/60">Accepted · Medical Imaging</span>
+                  <span class="text-gray-400">P/03</span>
+                </div>
+                <h4 class="text-base sm:text-lg font-bold text-gray-900 group-hover:text-amber-600 transition-colors">
+                  Comparative Analysis of YOLOv10 and YOLOv11 for Brain Tumor Detection
+                </h4>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  16th IEEE ICCCNT · Benchmarking modern real-time object detection backbones on MRI scans for accurate tumor localization.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-xs">
+                <span class="font-mono text-gray-400">IEEE ICCCNT</span>
+                <span class="font-semibold text-gray-600">Deep Learning</span>
+              </div>
+            </div>
+
+            <!-- Paper 4 -->
+            <div class="bg-white reveal-item rounded-3xl p-6 sm:p-8 border border-gray-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+              <div>
+                <div class="flex items-center justify-between text-xs font-mono mb-3">
+                  <span class="px-3 py-0.5 rounded-full bg-purple-50 text-purple-700 font-semibold border border-purple-200/60">Accepted · Security & NLP</span>
+                  <span class="text-gray-400">P/04</span>
+                </div>
+                <h4 class="text-base sm:text-lg font-bold text-gray-900 group-hover:text-purple-600 transition-colors">
+                  Bangla SMS Spam Classification Using BanglaBERT and XLM-RoBERTa
+                </h4>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  16th IEEE ICCCNT · Threat classification in telecommunications using transformer language models fine-tuned on localized mobile spam datasets.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-xs">
+                <span class="font-mono text-gray-400">IEEE ICCCNT</span>
+                <span class="font-semibold text-gray-600">Cybersecurity</span>
+              </div>
+            </div>
+
+            <!-- Paper 5 -->
+            <div class="bg-white reveal-item rounded-3xl p-6 sm:p-8 border border-gray-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+              <div>
+                <div class="flex items-center justify-between text-xs font-mono mb-3">
+                  <span class="px-3 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-semibold border border-emerald-200/60">Accepted · LLMs & NLP</span>
+                  <span class="text-gray-400">P/05</span>
+                </div>
+                <h4 class="text-base sm:text-lg font-bold text-gray-900 group-hover:text-emerald-600 transition-colors">
+                  Breaking Language Barriers with Large Language Models: A Bengali Case Study
+                </h4>
+                <p class="text-xs text-gray-500 mt-2 leading-relaxed">
+                  16th IEEE ICCCNT · Exploring reasoning bounds, prompt engineering, and cross-lingual transfer capabilities of frontier LLMs in Bengali contexts.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-xs">
+                <span class="font-mono text-gray-400">IEEE ICCCNT</span>
+                <span class="font-semibold text-gray-600">Language Models</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      
+
+      <!-- ==================== EDUCATION SECTION (Academic Foundation) ==================== -->
+      <section id="education" class="relative py-20 sm:py-28 px-4 sm:px-8 md:px-12 lg:px-20 xl:px-28 bg-white border-t border-gray-100 reveal-on-scroll">
+        <!-- Watermark -->
+        <div class="watermark-text text-6xl sm:text-8xl lg:text-9xl top-6 left-6 sm:left-12">
+          EDUCATION
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto">
+          <!-- Section Heading -->
+          <div class="mb-12 sm:mb-16">
+            <span class="text-xs font-mono font-bold tracking-widest text-gray-400 uppercase">06 / ACADEMIC FOUNDATION</span>
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-gray-900 mt-1">/EDUCATION</h2>
+            <p class="text-xs sm:text-sm text-gray-500 mt-2 max-w-xl">
+              Scientific education, research training, and specialized technical certifications.
+            </p>
+          </div>
+
+          <!-- Degree Cards (3 Formal Educations) -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+            
+            <!-- Degree 1: B.Sc. -->
+            <div class="p-6 sm:p-8 rounded-3xl bg-gray-50 reveal-item border border-gray-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+              <div>
+                <div class="flex items-center justify-between text-xs font-mono text-gray-400 mb-4">
+                  <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold border border-emerald-200/60">Undergraduate</span>
+                  <span>2021 — 2025</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-extrabold text-gray-900 group-hover:text-emerald-600 transition-colors leading-snug">
+                  B.Sc. in Computer Science & Engineering
+                </h3>
+                <h4 class="text-xs sm:text-sm font-semibold text-gray-600 mt-1">
+                  Daffodil International University
+                </h4>
+                <p class="text-xs text-gray-500 mt-4 leading-relaxed">
+                  Focus on Network Security, Artificial Intelligence, and Bangla NLP Research. Contributed as lab fellow and organizer of national data competitions.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-200/60 flex items-center justify-between text-xs text-gray-500 font-medium">
+                <span>Dhaka, Bangladesh</span>
+                <span class="font-bold text-gray-900">Graduated</span>
+              </div>
+            </div>
+
+            <!-- Degree 2: HSC -->
+            <div class="p-6 sm:p-8 rounded-3xl bg-gray-50 reveal-item border border-gray-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+              <div>
+                <div class="flex items-center justify-between text-xs font-mono text-gray-400 mb-4">
+                  <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-700 font-semibold border border-blue-200/60">Higher Secondary</span>
+                  <span>2018 — 2020</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-extrabold text-gray-900 group-hover:text-blue-600 transition-colors leading-snug">
+                  Higher Secondary Certificate (HSC)
+                </h3>
+                <h4 class="text-xs sm:text-sm font-semibold text-gray-600 mt-1">
+                  Rajbari Government College
+                </h4>
+                <p class="text-xs text-gray-500 mt-4 leading-relaxed">
+                  Science discipline with emphasis on Higher Mathematics, Physics, Chemistry, and Information & Communication Technology.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-200/60 flex items-center justify-between text-xs text-gray-500 font-medium">
+                <span>Rajbari, Bangladesh</span>
+                <span class="font-bold text-gray-900">Science</span>
+              </div>
+            </div>
+
+            <!-- Degree 3: SSC -->
+            <div class="p-6 sm:p-8 rounded-3xl bg-gray-50 reveal-item border border-gray-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+              <div>
+                <div class="flex items-center justify-between text-xs font-mono text-gray-400 mb-4">
+                  <span class="px-3 py-1 rounded-full bg-purple-50 text-purple-700 font-semibold border border-purple-200/60">Secondary School</span>
+                  <span>2012 — 2018</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-extrabold text-gray-900 group-hover:text-purple-600 transition-colors leading-snug">
+                  Secondary School Certificate (SSC)
+                </h3>
+                <h4 class="text-xs sm:text-sm font-semibold text-gray-600 mt-1">
+                  Talma Nazimuddin High School
+                </h4>
+                <p class="text-xs text-gray-500 mt-4 leading-relaxed">
+                  Foundational studies in General Science, Analytical Mathematics, Physics, and Biology.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-200/60 flex items-center justify-between text-xs text-gray-500 font-medium">
+                <span>Faridpur, Bangladesh</span>
+                <span class="font-bold text-gray-900">Science</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      
+
+      <!-- ==================== CREDENTIALS & HONORS SECTION ==================== -->
+      <section id="credentials" class="relative py-20 sm:py-28 px-4 sm:px-8 md:px-12 lg:px-20 xl:px-28 bg-[#fafafa] border-t border-gray-100 reveal-on-scroll">
+        <!-- Watermark -->
+        <div class="watermark-text text-6xl sm:text-8xl lg:text-9xl top-6 left-6 sm:left-12">
+          CREDENTIALS
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto">
+          <!-- Section Heading -->
+          <div class="mb-12 sm:mb-16">
+            <span class="text-xs font-mono font-bold tracking-widest text-gray-400 uppercase">07 / VERIFIED CREDENTIALS</span>
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-gray-900 mt-1">/CREDENTIALS</h2>
+            <p class="text-xs sm:text-sm text-gray-500 mt-2 max-w-xl">
+              Learning, validated. Momentum, visible. Verified government certifications and competition milestones.
+            </p>
+          </div>
+
+          <!-- Main Layout: 2 Verified Certificates + Recognition Log -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            
+            <!-- Left Column: Verified Certificates (7 cols) -->
+            <div class="lg:col-span-7 space-y-6">
+              
+              <!-- Certificate Card 1: Machine Learning -->
+              <div class="bg-white reveal-item rounded-3xl p-6 sm:p-8 border border-gray-200/90 shadow-sm hover:shadow-xl transition-all duration-300 group">
+                <div class="flex items-start justify-between gap-4">
+                  <div class="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-200/70 text-emerald-700 flex items-center justify-center font-mono font-extrabold text-sm flex-shrink-0 group-hover:bg-emerald-600 group-hover:text-white transition-all">
+                    ML
+                  </div>
+                  <div class="flex-1">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                      <span class="text-xs font-mono font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200/60">
+                        Government Verified · EDGE
+                      </span>
+                      <time class="text-xs font-mono text-gray-400">May 2024 — Feb 2025</time>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-emerald-600 transition-colors">
+                      Python with Machine Learning
+                    </h3>
+                    <h4 class="text-xs sm:text-sm font-semibold text-gray-600 mt-0.5">
+                      Jagannath University · EDGE Project, Bangladesh Computer Council
+                    </h4>
+                    <p class="text-xs text-gray-500 mt-3 leading-relaxed">
+                      Comprehensive national advanced computing training covering deep learning pipelines, transformer architectures, computer vision diagnostics, and production model serving.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between">
+                  <span class="text-xs font-mono text-gray-400">ID: EDGE-JU-ML-2025</span>
+                  <button 
+                    type="button" 
+                    onclick="openCertificateModal('assets/cert_ml.jpg', 'Python with Machine Learning — EDGE Project, BCC & Jagannath University')"
+                    class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all group-hover:bg-emerald-600"
+                  >
+                    <span>View Certificate</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Certificate Card 2: Cyber Hygiene -->
+              <div class="bg-white reveal-item rounded-3xl p-6 sm:p-8 border border-gray-200/90 shadow-sm hover:shadow-xl transition-all duration-300 group">
+                <div class="flex items-start justify-between gap-4">
+                  <div class="w-12 h-12 rounded-2xl bg-cyan-50 border border-cyan-200/70 text-cyan-700 flex items-center justify-center font-mono font-extrabold text-sm flex-shrink-0 group-hover:bg-cyan-600 group-hover:text-white transition-all">
+                    CH
+                  </div>
+                  <div class="flex-1">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                      <span class="text-xs font-mono font-semibold text-cyan-700 bg-cyan-50 px-2.5 py-0.5 rounded-full border border-cyan-200/60">
+                        International Training
+                      </span>
+                      <time class="text-xs font-mono text-gray-400">20 May 2025</time>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-cyan-600 transition-colors">
+                      Cyber Hygiene Training
+                    </h3>
+                    <h4 class="text-xs sm:text-sm font-semibold text-gray-600 mt-0.5">
+                      The Asia Foundation · SAJIDA Foundation
+                    </h4>
+                    <p class="text-xs text-gray-500 mt-3 leading-relaxed">
+                      Specialized organizational cybersecurity program focusing on threat surface awareness, secure credential management, incident response workflows, and social engineering mitigation.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between">
+                  <span class="text-xs font-mono text-gray-400">ID: TAF-SF-CH-2025</span>
+                  <button 
+                    type="button" 
+                    onclick="openCertificateModal('assets/cert_cyberhygiene.jpg', 'Cyber Hygiene Training — The Asia Foundation & SAJIDA Foundation')"
+                    class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm transition-all group-hover:bg-cyan-600"
+                  >
+                    <span>View Certificate</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </button>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Right Column: Recognition Log & Honors (5 cols) -->
+            <div class="lg:col-span-5 bg-white reveal-item rounded-3xl p-6 sm:p-8 border border-gray-200/90 shadow-sm">
+              <div class="flex items-center justify-between pb-4 mb-6 border-b border-gray-100">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="award" class="w-5 h-5 text-amber-500"></i>
+                  <h3 class="text-base font-bold text-gray-900">Recognition Log</h3>
+                </div>
+                <span class="text-xs font-mono text-gray-400">4 Milestones</span>
+              </div>
+
+              <div class="space-y-6">
+                
+                <!-- Honor 01 -->
+                <div class="flex items-start gap-4">
+                  <span class="w-7 h-7 rounded-full bg-amber-50 text-amber-700 font-mono text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">
+                    01
+                  </span>
+                  <div>
+                    <h4 class="text-sm font-bold text-gray-900">Top Performer</h4>
+                    <p class="text-xs font-semibold text-emerald-600">Big Data & IoT Lab</p>
+                    <p class="text-xs text-gray-500 mt-1 leading-relaxed">
+                      Awarded for research velocity, technical contribution to microcontroller telemetry builds, and Bangla NLP datasets.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Honor 02 -->
+                <div class="flex items-start gap-4">
+                  <span class="w-7 h-7 rounded-full bg-blue-50 text-blue-700 font-mono text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">
+                    02
+                  </span>
+                  <div>
+                    <h4 class="text-sm font-bold text-gray-900">Contestant</h4>
+                    <p class="text-xs font-semibold text-blue-600">DIU Take Off Programming Contest</p>
+                    <p class="text-xs text-gray-500 mt-1 leading-relaxed">
+                      Competitive algorithmic programming tackling data structures, graph traversals, and dynamic programming.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Honor 03 -->
+                <div class="flex items-start gap-4">
+                  <span class="w-7 h-7 rounded-full bg-purple-50 text-purple-700 font-mono text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">
+                    03
+                  </span>
+                  <div>
+                    <h4 class="text-sm font-bold text-gray-900">Contestant</h4>
+                    <p class="text-xs font-semibold text-purple-600">Unlock The Algorithm</p>
+                    <p class="text-xs text-gray-500 mt-1 leading-relaxed">
+                      High-intensity national algorithmic hackathon solving constrained computation and optimization challenges.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Honor 04 -->
+                <div class="flex items-start gap-4">
+                  <span class="w-7 h-7 rounded-full bg-emerald-50 text-emerald-700 font-mono text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">
+                    04
+                  </span>
+                  <div>
+                    <h4 class="text-sm font-bold text-gray-900">National Competition Organizer</h4>
+                    <p class="text-xs font-semibold text-emerald-600">NDAC-2025 & CD-2024</p>
+                    <p class="text-xs text-gray-500 mt-1 leading-relaxed">
+                      Coordinated problem curation, judge evaluation portals, and participant workflows for national data championships.
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      
+
+      <!-- ==================== CALL TO ACTION / CONTACT ==================== -->
+      <section id="contact" class="py-20 sm:py-28 px-4 sm:px-8 md:px-12 lg:px-16 text-center relative overflow-hidden bg-gradient-to-b from-white to-gray-50 border-t border-gray-100 reveal-on-scroll">
+        <h2 class="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-gray-900 max-w-4xl mx-auto leading-tight">
+          HAVE A PROJECT IN MIND?
+        </h2>
+
+        <p class="text-sm sm:text-base lg:text-lg text-gray-500 max-w-xl mx-auto mt-5 leading-relaxed">
+          Together, we can create something secure, clear, and impactful. Let's collaborate to bring our ideas to life in a way that resonates with everyone.
+        </p>
+
+        <div class="mt-8 flex flex-wrap justify-center items-center gap-3 sm:gap-4">
+          <a href="mailto:kawshik@aio.bd" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs sm:text-sm font-semibold tracking-wide shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all">
+            <i data-lucide="mail" class="w-4 h-4 text-emerald-400"></i>
+            <span>kawshik@aio.bd</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 text-gray-400"></i>
+          </a>
+          <button onclick="copyEmail('kawshik@aio.bd')" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-full bg-white hover:bg-gray-50 text-gray-800 text-xs sm:text-sm font-semibold tracking-wide border border-gray-200 shadow-sm hover:shadow transition-all">
+            <i data-lucide="copy" class="w-4 h-4 text-emerald-600"></i>
+            <span>Copy kawshik@aio.bd</span>
+          </button>
+          <a href="mailto:contact@kawshik.dev" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-full bg-white hover:bg-gray-50 text-gray-700 text-xs sm:text-sm font-medium tracking-wide border border-gray-200 shadow-sm hover:shadow transition-all">
+            <i data-lucide="send" class="w-3.5 h-3.5 text-gray-400"></i>
+            <span>contact@kawshik.dev</span>
+          </a>
+        </div>
+
+        <!-- Footer divider & sub-links -->
+        <div class="mt-20 pt-8 border-t border-gray-200/60 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-400 gap-4 max-w-6xl mx-auto">
+          <div>© <span id="current-year"></span> Kawshik Ahmed Ornob. Built with precision.</div>
+          <div class="flex flex-wrap items-center justify-center gap-6 text-gray-500 font-medium">
+            <a href="#work" class="hover:text-gray-900 transition-colors">Work</a>
+            <a href="#security" class="hover:text-gray-900 transition-colors">Security</a>
+            <a href="tools.html" class="hover:text-gray-900 transition-colors text-emerald-600 font-semibold">Tools</a>
+            <a href="#service" class="hover:text-gray-900 transition-colors">Service</a>
+            <a href="#experience" class="hover:text-gray-900 transition-colors">Experience</a>
+            <a href="#publications" class="hover:text-gray-900 transition-colors">Publications</a>
+            <a href="#education" class="hover:text-gray-900 transition-colors">Education</a>
+            <a href="#credentials" class="hover:text-gray-900 transition-colors">Credentials</a>
+            <a href="https://github.com/kawshik-ornob8" target="_blank" class="hover:text-gray-900 transition-colors">GitHub</a>
+            <a href="https://www.linkedin.com/in/kawshik-ornob8/" target="_blank" class="hover:text-gray-900 transition-colors">LinkedIn</a>
+            <a href="https://www.researchgate.net/profile/Kawshik-Ahmed-Ornob" target="_blank" class="hover:text-gray-900 transition-colors">ResearchGate</a>
+          </div>
+        </div>
+      </section>
+
+      
+
+    </div>
+
+    <!-- ==================== CASE STUDY / DETAIL VIEW (Responsive Modal) ==================== -->
+    <div id="case-study-view" class="hidden-view fixed inset-0 z-50 bg-[#eaecef]/95 backdrop-blur-xl overflow-y-auto py-2 sm:py-6 px-2 sm:px-6 md:px-12 lg:px-20">
+      
+      <div class="max-w-6xl mx-auto bg-white rounded-2xl sm:rounded-3xl md:rounded-[40px] shadow-2xl border border-gray-200/80 overflow-hidden min-h-[90vh]">
+        
+        <!-- Case Study Header Bar -->
+        <header class="flex items-center justify-between px-4 sm:px-10 py-5 sm:py-7 border-b border-gray-100 bg-white sticky top-0 z-20">
+          <button onclick="closeCaseStudy()" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-800 text-xs font-bold transition-all">
+            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+            <span>Back to all works</span>
+          </button>
+
+          <span class="text-xs font-mono font-semibold text-gray-400">Project Case Study</span>
+        </header>
+
+        <!-- Case Study Content Container -->
+        <div class="px-4 sm:px-12 py-8 sm:py-12 max-w-4xl mx-auto space-y-10 sm:space-y-12">
+          
+          <!-- Top Meta Row -->
+          <div class="flex flex-wrap items-center justify-between gap-4 text-xs font-semibold text-gray-500 pb-4 border-b border-gray-100">
+            <div class="flex items-center gap-3">
+              <span id="cs-category" class="px-3 py-1 rounded-full bg-gray-100 text-gray-800 font-mono">Web Application</span>
+              <span id="cs-scope" class="text-gray-400">Product Engineering</span>
+            </div>
+            <div class="flex items-center gap-6 sm:gap-8">
+              <div>
+                <span class="text-gray-400 block text-[10px] uppercase font-mono">Scope</span>
+                <span id="cs-services" class="text-gray-800 font-bold">Architecture, Frontend</span>
+              </div>
+              <div>
+                <span class="text-gray-400 block text-[10px] uppercase font-mono">Timeline</span>
+                <span id="cs-duration" class="text-gray-800 font-bold">4 Weeks</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Title & Subtitle -->
+          <div class="space-y-4">
+            <h1 id="cs-title" class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-gray-900">
+              Project Title
+            </h1>
+            <p id="cs-description" class="text-sm sm:text-base lg:text-lg text-gray-600 leading-relaxed max-w-2xl">
+              Project description goes here.
+            </p>
+
+            <div class="flex items-center gap-4 pt-4">
+              <a id="cs-live-btn" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-bold transition-all shadow-md">
+                <span>Live Preview</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+              <a href="#contact" onclick="closeCaseStudy()" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-gray-100 text-gray-800 border border-gray-200 text-xs font-bold transition-all">
+                <span>Contact Me</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Featured Showcase Hero Visual -->
+          <div id="cs-visual" class="w-full h-64 sm:h-80 lg:h-96 rounded-3xl bg-neutral-900 p-6 sm:p-8 flex flex-col justify-center items-center text-center text-white relative overflow-hidden shadow-xl">
+            <div class="relative z-10 space-y-3">
+              <span class="text-xs font-mono text-emerald-400 uppercase tracking-widest">Case Study Breakdown</span>
+              <h3 id="cs-visual-title" class="text-xl sm:text-3xl font-bold">High Performance Architecture</h3>
+              <p id="cs-visual-subtitle" class="text-xs sm:text-sm text-gray-400 max-w-md mx-auto">
+                Clean visual storytelling, hardened data flows, and responsive presentation built for seamless experience.
+              </p>
+            </div>
+          </div>
+
+          <!-- Editorial Content Cards (Challenge & Solution) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+            <div class="p-6 sm:p-8 rounded-3xl bg-gray-50 border border-gray-200/80 space-y-3">
+              <span class="text-xs font-mono font-bold text-gray-400 uppercase">01 / The Challenge</span>
+              <h4 class="text-base sm:text-lg font-bold text-gray-900">Identifying Core Constraints</h4>
+              <p id="cs-challenge" class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                Detailing the technical obstacles, user experience friction, and security considerations addressed during engineering.
+              </p>
+            </div>
+            <div class="p-8 rounded-3xl bg-gray-50 border border-gray-200/80 space-y-3">
+              <span class="text-xs font-mono font-bold text-gray-400 uppercase">02 / The Approach</span>
+              <h4 class="text-base sm:text-lg font-bold text-gray-900">Engineering the Solution</h4>
+              <p id="cs-approach" class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                Implementing hardened protocols, optimized queries, clean responsive design, and intuitive user workflows.
+              </p>
+            </div>
+          </div>
+
+          <!-- Next Project Footer Bar inside Case Study -->
+          <div class="pt-8 sm:pt-10 border-t border-gray-100 flex items-center justify-between">
+            <button onclick="closeCaseStudy()" class="text-xs font-bold text-gray-500 hover:text-black flex items-center gap-2">
+              <i data-lucide="arrow-left" class="w-4 h-4"></i>
+              <span>Back to all works</span>
+            </button>
+            <button onclick="switchCaseStudy()" class="text-xs font-bold text-gray-900 hover:text-emerald-600 flex items-center gap-2">
+              <span>Next project</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ==================== FLOATING EXPERIENCE HOVER PREVIEW (Desktop Only) ==================== -->
+  <div id="exp-preview-card" class="exp-preview-card p-4 rounded-2xl bg-white text-gray-900 shadow-2xl border border-gray-200/80 w-64 backdrop-blur-md hidden sm:block">
+    <div class="flex items-center gap-2 mb-2">
+      <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+      <h5 id="exp-preview-title" class="text-xs font-bold text-gray-900 truncate">Title</h5>
+    </div>
+    <p id="exp-preview-desc" class="text-[11px] text-gray-500 leading-snug line-clamp-3 mb-2">Description</p>
+    <div id="exp-preview-badge" class="inline-block text-[10px] font-mono font-medium px-2 py-0.5 rounded bg-gray-100 text-gray-700">Badge</div>
+  </div>
+
+  <!-- ==================== CERTIFICATE LIGHTBOX MODAL ==================== -->
+  <div id="cert-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md items-center justify-center p-3 sm:p-6" onclick="closeCertificateModal()">
+    <div class="relative max-w-4xl w-full bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-6 shadow-2xl overflow-hidden" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between pb-3 sm:pb-4 border-b border-gray-100 mb-3 sm:mb-4">
+        <div class="flex items-center gap-2">
+          <i data-lucide="award" class="w-5 h-5 text-emerald-600"></i>
+          <h3 id="cert-modal-title" class="text-xs sm:text-sm md:text-base font-bold text-gray-900 truncate max-w-xs sm:max-w-lg">Verified Certificate</h3>
+        </div>
+        <button onclick="closeCertificateModal()" class="w-8 h-8 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-gray-700 transition-colors">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="w-full max-h-[72vh] overflow-auto rounded-xl sm:rounded-2xl bg-[#0f172a] flex items-center justify-center p-2 sm:p-4">
+        <img id="cert-modal-img" src="" alt="Certificate" class="max-w-full max-h-[68vh] object-contain rounded-lg shadow-lg" />
+      </div>
+      <div class="mt-3 sm:mt-4 flex items-center justify-between text-xs text-gray-500 pt-2 border-t border-gray-100">
+        <span class="font-mono text-emerald-600 font-semibold text-[11px] sm:text-xs">● Official Verified Document</span>
+        <a id="cert-modal-download" href="" target="_blank" download class="inline-flex items-center gap-1.5 font-bold text-gray-900 hover:text-emerald-600 transition-colors">
+          <span>Open Full Resolution</span>
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 px-5 py-3 rounded-2xl bg-gray-900 text-white text-xs font-semibold shadow-2xl border border-white/10 opacity-0 pointer-events-none transition-all duration-300 transform translate-y-3">
+    Email copied to clipboard!
+  </div>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>

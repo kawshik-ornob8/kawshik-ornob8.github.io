@@ -1,0 +1,8 @@
+# Video and media scratch files
+*.mp4
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

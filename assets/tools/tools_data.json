@@ -1,0 +1,146 @@
+[
+  {
+    "id": "kimg",
+    "name": "K-Img Converter",
+    "url": "https://kimg.kawshik.dev/",
+    "category": "Media & Image",
+    "isLive": true,
+    "screenshot": "assets/tools/kimg.png"
+  },
+  {
+    "id": "spellstrike",
+    "name": "SpellStrike",
+    "url": "https://spellstrike.kawshik.dev/",
+    "category": "EdTech & Game",
+    "isLive": true,
+    "screenshot": "assets/tools/spellstrike.png"
+  },
+  {
+    "id": "spelldao",
+    "name": "SPELLDAO",
+    "url": "https://spelldao.kawshik.dev/",
+    "category": "Web3 & Drill",
+    "isLive": true,
+    "screenshot": "assets/tools/spelldao.png"
+  },
+  {
+    "id": "aioqr",
+    "name": "Premium Vector QR Studio",
+    "url": "https://qr.aio.bd/",
+    "category": "Utility & Branding",
+    "isLive": true,
+    "screenshot": "assets/tools/aioqr.png"
+  },
+  {
+    "id": "aio",
+    "name": "AIO.BD Ecosystem",
+    "url": "https://aio.bd",
+    "category": "Flagship Platform",
+    "isLive": true,
+    "screenshot": "assets/tools/aio.png"
+  },
+  {
+    "id": "klink",
+    "name": "KLink URL Shortener",
+    "url": "https://klink.kawshik.dev/",
+    "category": "Link Management",
+    "isLive": true,
+    "screenshot": "assets/tools/klink.png"
+  },
+  {
+    "id": "portscanner",
+    "name": "Network Port Scanner",
+    "url": "https://kawshik.dev/tools/network-port-scanner.html",
+    "category": "Cybersecurity",
+    "isLive": false,
+    "screenshot": null
+  },
+  {
+    "id": "postal_code",
+    "name": "Bangladesh Postal Code Finder",
+    "url": "https://kawshik.dev/tools/bangladesh-postal-code/",
+    "category": "Civic Data",
+    "isLive": true,
+    "screenshot": "assets/tools/postal_code.png"
+  },
+  {
+    "id": "eiin_finder",
+    "name": "Bangladesh EIIN Finder",
+    "url": "https://kawshik.dev/tools/bangladesh-eiin-number-finder/",
+    "category": "Education Data",
+    "isLive": true,
+    "screenshot": "assets/tools/eiin_finder.png"
+  },
+  {
+    "id": "photo_resizer",
+    "name": "BD Job Photo & Signature Resizer",
+    "url": "https://kawshik.dev/tools/bd-job-photo-resizer/",
+    "category": "Media Utility",
+    "isLive": true,
+    "screenshot": "assets/tools/photo_resizer.png"
+  },
+  {
+    "id": "webcraft",
+    "name": "WebCraft Tools Suite",
+    "url": "https://kawshik.dev/webcraft/",
+    "category": "Legal & SEO",
+    "isLive": true,
+    "screenshot": "assets/tools/webcraft.png"
+  },
+  {
+    "id": "chronocalc",
+    "name": "ChronoCalc Date Math",
+    "url": "https://kawshik.dev/tools/ChronoCalc/",
+    "category": "Productivity",
+    "isLive": true,
+    "screenshot": "assets/tools/chronocalc.png"
+  },
+  {
+    "id": "invoicecraft",
+    "name": "InvoiceCraft PDF Generator",
+    "url": "https://kawshik.dev/tools/invoicecraft/",
+    "category": "Business & Finance",
+    "isLive": true,
+    "screenshot": "assets/tools/invoicecraft.png"
+  },
+  {
+    "id": "gpa_calc",
+    "name": "K-GPA Calculator",
+    "url": "https://kawshik.dev/tools/K-GPA-Calc/",
+    "category": "Education",
+    "isLive": true,
+    "screenshot": "assets/tools/gpa_calc.png"
+  },
+  {
+    "id": "seo_meta",
+    "name": "K-SEO Meta Tag Generator",
+    "url": "https://kawshik.dev/tools/K-SEO-Meta-Tag-Generator/",
+    "category": "SEO Utility",
+    "isLive": true,
+    "screenshot": "assets/tools/seo_meta.png"
+  },
+  {
+    "id": "shuddho",
+    "name": "Shuddho Unicode Repair",
+    "url": "https://kawshik.dev/tools/Shuddho/",
+    "category": "Bangla NLP",
+    "isLive": true,
+    "screenshot": "assets/tools/shuddho.png"
+  },
+  {
+    "id": "qr_scanner",
+    "name": "QR Code Scanner & Generator",
+    "url": "https://kawshik.dev/qr-code/",
+    "category": "Utility",
+    "isLive": true,
+    "screenshot": "assets/tools/qr_scanner.png"
+  },
+  {
+    "id": "ielts_roadmap",
+    "name": "IELTS 90-Day Roadmap",
+    "url": "https://kawshik.dev/ielts-roadmap/",
+    "category": "Study Tracker",
+    "isLive": true,
+    "screenshot": "assets/tools/ielts_roadmap.png"
+  }
+]
