@@ -71,13 +71,14 @@ const caseStudies = {
     approach: "Implemented non-blocking concurrent worker pools using Python's socket interface with auto-rate-limiting, robust IP sanitization, and an interactive Streamlit UI."
   },
   hellodr: {
-    category: "Full-Stack Web",
-    scope: "Digital Healthcare & Telemedicine",
+    screenshot: "assets/tools/hellodr.png",
+    category: "Full-Stack Web & Telehealth",
+    scope: "Digital Healthcare Platform",
     services: "PHP, MySQL, JavaScript, Role-Based Access Control",
-    duration: "5 Weeks",
+    duration: "Completed · Live",
     title: "HelloDr",
     description: "A secure virtual healthcare platform bridging patient-physician interactions, appointment scheduling, digital prescriptions, and health record management.",
-    liveUrl: "https://kawshik.dev/HelloDr/",
+    liveUrl: "https://kawshik-ornob8.github.io/Hello-Dr/",
     visualTitle: "Patient-Centric Telemedicine Portal",
     visualSubtitle: "Ensuring confidential, responsive, and seamless virtual doctor appointments.",
     challenge: "Designing intuitive flows for users with varying technical literacy while securing sensitive medical records and prescription documents.",
@@ -166,6 +167,34 @@ const caseStudies = {
     visualSubtitle: "Sub-millisecond matrix calculation with custom logo stencils and lossless SVG output.",
     challenge: "Generating scannable QR codes that maintain strict Reed-Solomon error correction even after custom logos and gradients are placed over data modules.",
     approach: "Implemented high-level error correction level H (30% redundancy) with automatic contrast validation to guarantee instant scannability on all mobile camera sensors."
+  },
+  deadhead: {
+    screenshot: "assets/tools/deadhead-ecommerce.png",
+    category: "Full-Stack Web & Django",
+    scope: "Production E-Commerce Platform",
+    services: "Django, Python, Bootstrap, SQLite, JavaScript, HTML5/CSS3",
+    duration: "Completed · Open Source",
+    title: "DeadHead's E-Commerce",
+    description: "A full-stack responsive e-commerce web application engineered with Django framework and SQLite. Features user authentication, complete CRUD product catalog, shopping cart, order checkout, and mobile-friendly responsive layout.",
+    liveUrl: "https://github.com/kawshik-ornob8/DeadHead-s-Ecommerce-Website",
+    visualTitle: "Django MVC E-Commerce Architecture",
+    visualSubtitle: "Clean full-stack separation of models, views, templates, and persistent SQLite database state.",
+    challenge: "Building a cohesive e-commerce workflow with reliable product CRUD operations, relational schema modeling, and responsive layout across diverse screen resolutions.",
+    approach: "Leveraged Django's robust ORM and authentication system, integrated Bootstrap grid layouts for mobile responsiveness, and implemented structured CRUD views with secure session state."
+  },
+  kmcash: {
+    screenshot: "assets/tools/kmcash.png",
+    category: "Fintech & Mobile UI/UX",
+    scope: "Digital Wallet & Money Transfer App",
+    services: "Adobe XD, Mobile UI/UX Design, FinTech Architecture, User Journey Mapping",
+    duration: "Completed · Prototype",
+    title: "KMCash",
+    description: "A user-friendly online money transfer and digital wallet application designed for instant peer-to-peer transfers, utility bill payments (electricity, gas, transit, tickets), multi-card management, and transaction ledgers.",
+    liveUrl: "https://xd.adobe.com/view/704c264d-87e8-4fcc-975d-05479ea881e9-251f/",
+    visualTitle: "High-Fidelity FinTech Design Architecture",
+    visualSubtitle: "Streamlined financial transactions, security-first authentication flows, and multi-service utility management.",
+    challenge: "Designing a frictionless mobile wallet experience that clearly separates personal accounts, card management, and high-frequency bill payments without visual clutter.",
+    approach: "Constructed comprehensive high-fidelity design systems and interactive prototypes in Adobe XD, featuring PIN reset recovery workflows, recent transaction summaries, and contactless card toggles."
   }
 };
 
