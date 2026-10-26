@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" class="scroll-smooth dark" style="background-color: #0a0708;">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>Tools & Web Utilities — Kawshik Ahmed Ornob</title>
-  <meta name="description" content="Explore 14 verified live web tools, productivity utilities, civic search engines, and vibe coding applications created by Kawshik Ahmed Ornob." />
+  <title>Tools &amp; Web Utilities — Kawshik Ahmed Ornob</title>
+  <meta name="description" content="Explore 14 verified live web tools, productivity utilities, civic search engines, and security applications created by Kawshik Ahmed Ornob." /><meta name="theme-color" content="#0A0708" /><meta property="og:type" content="website" /><meta property="og:url" content="https://kawshik.dev/tools.html" /><meta property="og:title" content="Tools &amp; Web Utilities — Kawshik Ahmed Ornob" /><meta property="og:description" content="Explore 14 verified live web tools, productivity utilities, civic search engines, and security applications created by Kawshik Ahmed Ornob." /><meta property="og:image" content="https://kawshik.dev/assets/kawshik.jpg" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="Tools &amp; Web Utilities — Kawshik Ahmed Ornob" /><meta name="twitter:description" content="Explore 14 verified live web tools, productivity utilities, civic search engines, and security applications created by Kawshik Ahmed Ornob." /><meta name="twitter:image" content="https://kawshik.dev/assets/kawshik.jpg" />
   <link rel="canonical" href="https://kawshik.dev/tools.html" />
   <link rel="sitemap" type="application/xml" title="Sitemap" href="https://kawshik.dev/sitemap.xml" />
   
@@ -13,1066 +13,760 @@
   <link rel="shortcut icon" type="image/webp" href="assets/favicon.webp" />
   <link rel="apple-touch-icon" href="assets/favicon.webp" />
   
+  <!-- Google Fonts: Luxury Editorial Trinity -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   
-  <!-- Custom CSS -->
+  <!-- Bespoke Luxury Editorial Stylesheet -->
   <link rel="stylesheet" href="style.css" />
 
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
-
-  <style>
-    /* Browser frame mockup style */
-    .browser-mockup {
-      border: 1px solid rgba(229, 231, 235, 0.9);
-      border-radius: 1rem;
-      overflow: hidden;
-      background: #f8fafc;
-      box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
-      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .browser-mockup:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.12);
-      border-color: rgba(16, 185, 129, 0.4);
-    }
-    .browser-header {
-      background: #f1f5f9;
-      padding: 0.625rem 0.875rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      border-bottom: 1px solid rgba(226, 232, 240, 0.9);
-    }
-    .browser-dots {
-      display: flex;
-      gap: 0.35rem;
-    }
-    .browser-dot {
-      width: 0.55rem;
-      height: 0.55rem;
-      border-radius: 9999px;
-    }
-    .browser-url {
-      flex: 1;
-      background: #ffffff;
-      padding: 0.2rem 0.6rem;
-      border-radius: 0.375rem;
-      font-size: 0.6875rem;
-      font-family: monospace;
-      color: #64748b;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-      border: 1px solid #e2e8f0;
-    }
-    .tool-shot-container {
-      position: relative;
-      height: 220px;
-      overflow: hidden;
-      background: #0f172a;
-    }
-    .tool-shot-img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: top center;
-      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .browser-mockup:hover .tool-shot-img {
-      transform: scale(1.04);
-    }
-    .filter-btn.active {
-      background-color: #111827;
-      color: #ffffff;
-      border-color: #111827;
-    }
-  </style>
 </head>
-<body class="min-h-screen text-[#111827] bg-[#fcfcfc] antialiased">
+<body class="bg-[#0a0708] text-[#e4ccaf] antialiased selection:bg-[#501615] selection:text-[#f6ebd9]">
+  <div class="portfolio-shell" id="page-top">
+    <div class="portfolio-shell__atmosphere" aria-hidden="true"></div>
+    <div class="portfolio-shell__texture" aria-hidden="true"></div>
 
-  <!-- Top Sticky Navigation Bar -->
-  <header class="w-full border-b border-gray-100/90 bg-white/95 backdrop-blur-md sticky top-0 z-40 transition-all duration-300">
-    <div class="w-full flex items-center justify-between px-4 sm:px-8 md:px-12 lg:px-20 xl:px-28 py-3.5 sm:py-4 lg:py-4.5">
-      <!-- Left: Brand Logo & Executive Status -->
-      <div class="flex items-center gap-3 sm:gap-5">
-        <a href="index.html" class="flex items-center gap-2 sm:gap-2.5 text-gray-900 font-extrabold tracking-tight hover:opacity-85 transition-opacity group">
-          <span class="w-8 h-8 rounded-full bg-gray-900 text-white flex items-center justify-center font-mono text-xs font-bold ring-2 ring-emerald-500/20 group-hover:ring-emerald-500 transition-all shadow-sm">K</span>
-          <div class="flex flex-col">
-            <span class="font-extrabold tracking-tight text-sm sm:text-base text-gray-900 leading-tight">KAWSHIK</span>
-            <span class="text-[9px] font-mono font-bold tracking-wider text-emerald-600 sm:hidden">TOOLS · 14 LIVE</span>
-          </div>
-        </a>
-        <div class="hidden sm:flex items-center gap-2 pl-3 sm:pl-4 border-l border-gray-200">
-          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200/80 text-[10px] font-mono font-bold text-emerald-700">
-            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-            <span>14 VERIFIED PRODUCTION APPS</span>
-          </span>
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress-bar"></div>
+
+  <!-- ==================== SITE HEADER ==================== -->
+  <header id="site-header" class="site-header">
+    <div aria-hidden="true" class="site-header__topline"></div>
+    <div class="site-header__inner">
+      <!-- Brand Logo -->
+      <a href="index.html" class="site-logo" aria-label="Kawshik Ahmed Ornob, back to home">
+        <div class="site-logo__mark"><img src="assets/favicon.webp" alt="Kawshik Logo" class="w-6 h-6 object-contain" width="24" height="24" /></div>
+        <div>
+          <span class="site-logo__caption">KAWSHIK AHMED ORNOB</span>
+          <span class="site-logo__sub">SECURITY &amp; AI SYSTEMS ENGINEER</span>
         </div>
+      </a>
+
+      <!-- Desktop Folio Tag -->
+      <div class="site-header__folio">
+        <span>UTILITIES ARCHIVE</span>
+        <span class="text-[var(--coral)]">✦</span>
+        <span>14 ACTIVE TOOLS</span>
       </div>
 
-      <!-- Center Desktop Navigation Links -->
-      <nav class="hidden lg:flex items-center gap-6 xl:gap-8 text-xs font-bold uppercase tracking-wider text-gray-600">
-        <a href="index.html" class="hover:text-black transition-colors flex items-center gap-1.5">
-          <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-gray-400"></i>
-          <span>Portfolio Home</span>
+      <!-- Desktop Navigation Links -->
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html#work" class="site-nav__link">
+          <span>PORTFOLIO</span>
+          <span class="arrow">↗</span>
         </a>
-        <a href="index.html#work" class="hover:text-black transition-colors">Work</a>
-        <a href="index.html#security" class="hover:text-black transition-colors">Security</a>
-        <a href="index.html#service" class="hover:text-black transition-colors">Service</a>
-        <a href="index.html#experience" class="hover:text-black transition-colors">Experience</a>
-        <a href="index.html#contact" class="hover:text-black transition-colors">Contact</a>
+        <a href="index.html#capabilities" class="site-nav__link">
+          <span>CAPABILITIES</span>
+          <span class="arrow">↗</span>
+        </a>
+        <a href="tools.html" class="site-nav__link text-[var(--coral-bright)] active">
+          <span>TOOLS [14]</span>
+          <span class="arrow">↗</span>
+        </a>
+        <a href="index.html#publications" class="site-nav__link">
+          <span>RESEARCH</span>
+          <span class="arrow">↗</span>
+        </a>
+        <a href="index.html#experience" class="site-nav__link">
+          <span>EXPERIENCE</span>
+          <span class="arrow">↗</span>
+        </a>
+        <!-- Prominent CV / Resume Link -->
+        <a href="https://cv.kawshik.dev/" target="_blank" rel="noopener noreferrer" class="site-nav__cv" title="Open Kawshik's Verified CV & Resume">
+          <span>CV / RESUME</span>
+          <span class="font-mono text-xs">↗</span>
+        </a>
       </nav>
 
-      <!-- Right Controls: Desktop CTAs + Responsive Mobile Actions -->
-      <div class="flex items-center gap-2 sm:gap-3">
-        <!-- Compact Back Home Link (Mobile & Desktop) -->
-        <a href="index.html" class="inline-flex items-center gap-1 sm:gap-1.5 px-3 py-1.5 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-800 text-xs font-semibold transition-all">
-          <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-gray-600"></i>
-          <span class="text-[11px] sm:text-xs">Home</span>
+      <!-- Right Header Actions -->
+      <div class="flex items-center gap-3">
+        <a href="index.html#contact" class="site-header__cta hidden sm:inline-flex">
+          <span>LET'S TALK</span>
+          <span>↗</span>
         </a>
 
-        <!-- Desktop Contact CTA -->
-        <a href="index.html#contact" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold shadow-sm hover:shadow transition-all">
-          <span>Let's Talk</span>
-          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-        </a>
-
-        <!-- Mobile / Tablet Hamburger Menu Button -->
-        <button 
-          type="button" 
-          onclick="toggleToolsMobileMenu()" 
-          class="lg:hidden w-8 h-8 rounded-full border border-gray-200 flex items-center justify-center text-gray-800 hover:bg-gray-100 transition-colors" 
-          aria-label="Toggle Navigation Menu"
-        >
-          <i data-lucide="menu" id="tools-menu-icon-bars" class="w-4 h-4"></i>
-          <i data-lucide="x" id="tools-menu-icon-close" class="w-4 h-4 hidden"></i>
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-toggle" onclick="toggleMobileMenu()" class="mobile-menu-btn" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
         </button>
       </div>
     </div>
-
-    <!-- Mobile Navigation Drawer -->
-    <nav id="tools-mobile-menu" class="hidden lg:hidden bg-white/98 backdrop-blur-xl border-t border-gray-100 px-5 py-4 space-y-2 text-xs font-bold uppercase tracking-wider text-gray-700 shadow-xl transition-all">
-      <a href="index.html" onclick="toggleToolsMobileMenu()" class="py-2.5 px-3 rounded-xl hover:bg-gray-50 flex items-center justify-between border-b border-gray-50 text-gray-900">
-        <span class="flex items-center gap-2.5">
-          <i data-lucide="home" class="w-4 h-4 text-gray-500"></i>
-          <span>Portfolio Home</span>
-        </span>
-        <i data-lucide="chevron-right" class="w-4 h-4 text-gray-400"></i>
-      </a>
-      <a href="index.html#work" onclick="toggleToolsMobileMenu()" class="py-2.5 px-3 rounded-xl hover:bg-gray-50 flex items-center justify-between border-b border-gray-50 text-gray-700">
-        <span class="flex items-center gap-2.5">
-          <i data-lucide="briefcase" class="w-4 h-4 text-gray-500"></i>
-          <span>Featured Work [14]</span>
-        </span>
-        <i data-lucide="chevron-right" class="w-4 h-4 text-gray-400"></i>
-      </a>
-      <a href="index.html#security" onclick="toggleToolsMobileMenu()" class="py-2.5 px-3 rounded-xl hover:bg-gray-50 flex items-center justify-between border-b border-gray-50 text-gray-700">
-        <span class="flex items-center gap-2.5">
-          <i data-lucide="shield" class="w-4 h-4 text-gray-500"></i>
-          <span>Cybersecurity Lab</span>
-        </span>
-        <i data-lucide="chevron-right" class="w-4 h-4 text-gray-400"></i>
-      </a>
-      <a href="index.html#service" onclick="toggleToolsMobileMenu()" class="py-2.5 px-3 rounded-xl hover:bg-gray-50 flex items-center justify-between border-b border-gray-50 text-gray-700">
-        <span class="flex items-center gap-2.5">
-          <i data-lucide="layers" class="w-4 h-4 text-gray-500"></i>
-          <span>Services & Skills [4]</span>
-        </span>
-        <i data-lucide="chevron-right" class="w-4 h-4 text-gray-400"></i>
-      </a>
-      <a href="index.html#contact" onclick="toggleToolsMobileMenu()" class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 flex items-center justify-between font-extrabold mt-1">
-        <span class="flex items-center gap-2.5">
-          <i data-lucide="send" class="w-4 h-4 text-emerald-600"></i>
-          <span>Hire / Get In Touch</span>
-        </span>
-        <i data-lucide="arrow-up-right" class="w-4 h-4 text-emerald-600"></i>
-      </a>
-    </nav>
   </header>
 
-  <!-- Hero Banner -->
-  <section class="relative pt-8 pb-8 sm:pt-14 sm:pb-12 px-4 sm:px-8 md:px-12 lg:px-20 xl:px-28 border-b border-gray-100 bg-white">
-    <div class="max-w-6xl mx-auto">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50/90 border border-emerald-200/80 text-emerald-700 text-[10px] sm:text-xs font-mono font-bold tracking-wider mb-3 sm:mb-4 shadow-xs">
-        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-        <span>14 VERIFIED PRODUCTION APPS · 100% LIVE</span>
-      </div>
-      
-      <h1 class="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight text-gray-900 leading-[1.15]">
-        <span class="text-gray-400 font-mono text-xs sm:text-sm md:text-base block mb-1 uppercase tracking-widest font-bold">/ENGINEERED PRODUCTION SUITE</span>
-        Live Tools <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600">& Web Apps</span>
-      </h1>
-      
-      <p class="text-xs sm:text-base lg:text-lg text-gray-600 max-w-3xl mt-3 sm:mt-4 leading-relaxed">
-        A curated suite of client-side web tools, civic search engines, media processing utilities, and developer web apps engineered by <strong class="text-gray-900 font-bold">Kawshik Ahmed Ornob</strong>. Every listed tool is 100% active, verified live with HTTP 200 uptime, and runs with zero external telemetry leaks.
-      </p>
-
-      <!-- Quick Metrics Strip (Responsive 2x2 on mobile, 4-col on desktop) -->
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-4 mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-gray-100">
-        <div class="p-3 sm:p-3.5 rounded-xl sm:rounded-2xl bg-gray-50/90 border border-gray-100">
-          <span class="text-xl sm:text-2xl font-mono font-extrabold text-gray-900 block" id="tools-count-badge">14</span>
-          <span class="text-[10px] sm:text-[11px] font-mono text-gray-500 uppercase tracking-wide">Live Deployments</span>
-        </div>
-        <div class="p-3 sm:p-3.5 rounded-xl sm:rounded-2xl bg-emerald-50/50 border border-emerald-100/70">
-          <span class="text-xl sm:text-2xl font-mono font-extrabold text-emerald-600 block">100%</span>
-          <span class="text-[10px] sm:text-[11px] font-mono text-gray-500 uppercase tracking-wide">Verified 200 OK</span>
-        </div>
-        <div class="p-3 sm:p-3.5 rounded-xl sm:rounded-2xl bg-cyan-50/50 border border-cyan-100/70">
-          <span class="text-xl sm:text-2xl font-mono font-extrabold text-cyan-600 block">0</span>
-          <span class="text-[10px] sm:text-[11px] font-mono text-gray-500 uppercase tracking-wide">Broken / 404 Links</span>
-        </div>
-        <div class="p-3 sm:p-3.5 rounded-xl sm:rounded-2xl bg-purple-50/50 border border-purple-100/70">
-          <span class="text-xl sm:text-2xl font-mono font-extrabold text-purple-600 block">Sub-ms</span>
-          <span class="text-[10px] sm:text-[11px] font-mono text-gray-500 uppercase tracking-wide">Client Execution</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Filter & Search Controls Strip -->
-  <section class="sticky top-[56px] sm:top-[63px] lg:top-[69px] z-30 bg-white/95 backdrop-blur-md border-b border-gray-200/80 px-4 sm:px-8 md:px-12 lg:px-20 xl:px-28 py-3 sm:py-3.5 shadow-sm">
-    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
-      
-      <!-- Live Search Box -->
-      <div class="relative flex-1 max-w-md">
-        <i data-lucide="search" class="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
-        <input 
-          type="text" 
-          id="tools-search-input" 
-          placeholder="Search tools by name, function, or technology..." 
-          class="w-full pl-10 pr-4 py-2.5 rounded-full bg-gray-50 border border-gray-200 text-xs sm:text-sm font-medium text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500 transition-all"
-          oninput="handleToolSearch(this.value)"
-        />
-      </div>
-
-      <!-- Category Filter Pills -->
-      <div class="flex items-center gap-1.5 overflow-x-auto pb-1 md:pb-0 scrollbar-none" id="category-pills">
-        <button onclick="filterCategory('all', this)" class="filter-btn active shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold border border-gray-200 transition-all">All Tools (14)</button>
-        <button onclick="filterCategory('vibe', this)" class="filter-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-600 border border-gray-200 hover:border-gray-900 transition-all">Vibe Coding (6)</button>
-        <button onclick="filterCategory('civic', this)" class="filter-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-600 border border-gray-200 hover:border-gray-900 transition-all">Civic Data (2)</button>
-        <button onclick="filterCategory('edtech', this)" class="filter-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-600 border border-gray-200 hover:border-gray-900 transition-all">EdTech & AI (5)</button>
-        <button onclick="filterCategory('webmaster', this)" class="filter-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-600 border border-gray-200 hover:border-gray-900 transition-all">Web & Commerce (3)</button>
-        <button onclick="filterCategory('security', this)" class="filter-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-600 border border-gray-200 hover:border-gray-900 transition-all">Security & Privacy (3)</button>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Tools Grid Section -->
-  <main class="py-12 sm:py-16 px-4 sm:px-8 md:px-12 lg:px-20 xl:px-28">
-    <div class="max-w-6xl mx-auto">
-      
-      <!-- Grid of Tool Cards (All 100% verified 200 OK) -->
-      <div id="tools-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-        
-        <!-- Tool 1: K-Img Converter -->
-        <div class="tool-card browser-mockup flex flex-col justify-between" data-category="vibe media" data-title="k-img converter image webp heic client-side canvas offline">
-          <div>
-            <div class="browser-header">
-              <div class="browser-dots">
-                <span class="browser-dot bg-red-400"></span>
-                <span class="browser-dot bg-amber-400"></span>
-                <span class="browser-dot bg-emerald-400"></span>
-              </div>
-              <div class="browser-url">https://kimg.kawshik.dev</div>
-              <span class="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-100/80 px-2 py-0.5 rounded-full">● LIVE 200</span>
-            </div>
-            
-            <div class="tool-shot-container group cursor-pointer" onclick="openToolLightbox('assets/tools/kimg.png', 'K-Img Converter', 'https://kimg.kawshik.dev/')">
-              <img src="assets/tools/kimg.png" alt="K-Img Converter Screenshot" class="tool-shot-img" loading="lazy" />
-              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-semibold">
-                <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                <span>Click for Full View</span>
-              </div>
-            </div>
-
-            <div class="p-5 sm:p-6 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-purple-600 bg-purple-50 px-2.5 py-1 rounded-full border border-purple-200/50">Vibe Coding · Media</span>
-                <span class="text-xs text-gray-400 font-mono">01</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 tracking-tight">K-Img Converter</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">
-                In-browser client-side image transcoding supporting JPG, PNG, WebP, HEIC, and vector files. 100% private with zero file uploads to any cloud server.
-              </p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5 sm:px-6 sm:pb-6 pt-2 border-t border-gray-100 flex items-center justify-between gap-3">
-            <button onclick="openToolLightbox('assets/tools/kimg.png', 'K-Img Converter', 'https://kimg.kawshik.dev/')" class="text-xs font-semibold text-gray-500 hover:text-black flex items-center gap-1.5 transition-colors">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              <span>Inspect View</span>
-            </button>
-            <a href="https://kimg.kawshik.dev/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm">
-              <span>Launch Tool</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Tool 2: SpellStrike -->
-        <div class="tool-card browser-mockup flex flex-col justify-between" data-category="vibe edtech" data-title="spellstrike ielts spelling battle game voice audio speech synthesis">
-          <div>
-            <div class="browser-header">
-              <div class="browser-dots">
-                <span class="browser-dot bg-red-400"></span>
-                <span class="browser-dot bg-amber-400"></span>
-                <span class="browser-dot bg-emerald-400"></span>
-              </div>
-              <div class="browser-url">https://spellstrike.kawshik.dev</div>
-              <span class="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-100/80 px-2 py-0.5 rounded-full">● LIVE 200</span>
-            </div>
-            
-            <div class="tool-shot-container group cursor-pointer" onclick="openToolLightbox('assets/tools/spellstrike.png', 'SpellStrike Game', 'https://spellstrike.kawshik.dev/')">
-              <img src="assets/tools/spellstrike.png" alt="SpellStrike Screenshot" class="tool-shot-img" loading="lazy" />
-              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-semibold">
-                <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                <span>Click for Full View</span>
-              </div>
-            </div>
-
-            <div class="p-5 sm:p-6 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200/50">Vibe Coding · EdTech</span>
-                <span class="text-xs text-gray-400 font-mono">02</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 tracking-tight">SpellStrike</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">
-                Fast-paced IELTS spelling battle game. Players listen to authentic pronunciations, type under countdown timer pressure, and rank on global leaderboards.
-              </p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5 sm:px-6 sm:pb-6 pt-2 border-t border-gray-100 flex items-center justify-between gap-3">
-            <button onclick="openToolLightbox('assets/tools/spellstrike.png', 'SpellStrike Game', 'https://spellstrike.kawshik.dev/')" class="text-xs font-semibold text-gray-500 hover:text-black flex items-center gap-1.5 transition-colors">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              <span>Inspect View</span>
-            </button>
-            <a href="https://spellstrike.kawshik.dev/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm">
-              <span>Launch Tool</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Tool 3: SPELLDAO -->
-        <div class="tool-card browser-mockup flex flex-col justify-between" data-category="vibe edtech" data-title="spelldao web3 spelling drill terminal phonetic english competitive">
-          <div>
-            <div class="browser-header">
-              <div class="browser-dots">
-                <span class="browser-dot bg-red-400"></span>
-                <span class="browser-dot bg-amber-400"></span>
-                <span class="browser-dot bg-emerald-400"></span>
-              </div>
-              <div class="browser-url">https://spelldao.kawshik.dev</div>
-              <span class="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-100/80 px-2 py-0.5 rounded-full">● LIVE 200</span>
-            </div>
-            
-            <div class="tool-shot-container group cursor-pointer" onclick="openToolLightbox('assets/tools/spelldao.png', 'SPELLDAO Drill', 'https://spelldao.kawshik.dev/')">
-              <img src="assets/tools/spelldao.png" alt="SPELLDAO Screenshot" class="tool-shot-img" loading="lazy" />
-              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-semibold">
-                <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                <span>Click for Full View</span>
-              </div>
-            </div>
-
-            <div class="p-5 sm:p-6 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-cyan-700 bg-cyan-50 px-2.5 py-1 rounded-full border border-cyan-200/50">Vibe Coding · Web3 Drill</span>
-                <span class="text-xs text-gray-400 font-mono">03</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 tracking-tight">SPELLDAO</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">
-                Cyberpunk, keyboard-first spelling precision application. Built for developers and competitive spellers to achieve phonetic mastery with audio synthesis.
-              </p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5 sm:px-6 sm:pb-6 pt-2 border-t border-gray-100 flex items-center justify-between gap-3">
-            <button onclick="openToolLightbox('assets/tools/spelldao.png', 'SPELLDAO Drill', 'https://spelldao.kawshik.dev/')" class="text-xs font-semibold text-gray-500 hover:text-black flex items-center gap-1.5 transition-colors">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              <span>Inspect View</span>
-            </button>
-            <a href="https://spelldao.kawshik.dev/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm">
-              <span>Launch Tool</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Tool 4: Premium Vector QR Studio -->
-        <div class="tool-card browser-mockup flex flex-col justify-between" data-category="vibe media" data-title="qr code studio vector svg wifi vcard url branding qr.aio.bd">
-          <div>
-            <div class="browser-header">
-              <div class="browser-dots">
-                <span class="browser-dot bg-red-400"></span>
-                <span class="browser-dot bg-amber-400"></span>
-                <span class="browser-dot bg-emerald-400"></span>
-              </div>
-              <div class="browser-url">https://qr.aio.bd</div>
-              <span class="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-100/80 px-2 py-0.5 rounded-full">● LIVE 200</span>
-            </div>
-            
-            <div class="tool-shot-container group cursor-pointer" onclick="openToolLightbox('assets/tools/aioqr.png', 'Premium QR Studio', 'https://qr.aio.bd/')">
-              <img src="assets/tools/aioqr.png" alt="AIO QR Studio Screenshot" class="tool-shot-img" loading="lazy" />
-              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-semibold">
-                <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                <span>Click for Full View</span>
-              </div>
-            </div>
-
-            <div class="p-5 sm:p-6 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-amber-700 bg-amber-50 px-2.5 py-1 rounded-full border border-amber-200/50">Vibe Coding · Vector Studio</span>
-                <span class="text-xs text-gray-400 font-mono">04</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 tracking-tight">Premium Vector QR Studio</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">
-                Generate vector QR codes for URLs, WiFi credentials, vCards, and SMS with real-time gradient styling, logo embedding, and lossless SVG/PNG export.
-              </p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5 sm:px-6 sm:pb-6 pt-2 border-t border-gray-100 flex items-center justify-between gap-3">
-            <button onclick="openToolLightbox('assets/tools/aioqr.png', 'Premium QR Studio', 'https://qr.aio.bd/')" class="text-xs font-semibold text-gray-500 hover:text-black flex items-center gap-1.5 transition-colors">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              <span>Inspect View</span>
-            </button>
-            <a href="https://qr.aio.bd/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm">
-              <span>Launch Tool</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Tool 5: AIO.BD Digital Platform -->
-        <div class="tool-card browser-mockup flex flex-col justify-between" data-category="vibe webmaster" data-title="aio.bd all in one ecosystem tech platform bangladesh digital">
-          <div>
-            <div class="browser-header">
-              <div class="browser-dots">
-                <span class="browser-dot bg-red-400"></span>
-                <span class="browser-dot bg-amber-400"></span>
-                <span class="browser-dot bg-emerald-400"></span>
-              </div>
-              <div class="browser-url">https://aio.bd</div>
-              <span class="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-100/80 px-2 py-0.5 rounded-full">● LIVE 200</span>
-            </div>
-            
-            <div class="tool-shot-container group cursor-pointer" onclick="openToolLightbox('assets/tools/aio.png', 'AIO.BD Ecosystem', 'https://aio.bd')">
-              <img src="assets/tools/aio.png" alt="AIO.BD Screenshot" class="tool-shot-img" loading="lazy" />
-              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-semibold">
-                <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                <span>Click for Full View</span>
-              </div>
-            </div>
-
-            <div class="p-5 sm:p-6 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200/50">Flagship Web Platform</span>
-                <span class="text-xs text-gray-400 font-mono">05</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 tracking-tight">AIO.BD Digital Platform</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">
-                Unified digital ecosystem connecting tech enthusiasts, students, and engineers across Bangladesh with centralized tools and services.
-              </p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5 sm:px-6 sm:pb-6 pt-2 border-t border-gray-100 flex items-center justify-between gap-3">
-            <button onclick="openToolLightbox('assets/tools/aio.png', 'AIO.BD Ecosystem', 'https://aio.bd')" class="text-xs font-semibold text-gray-500 hover:text-black flex items-center gap-1.5 transition-colors">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              <span>Inspect View</span>
-            </button>
-            <a href="https://aio.bd" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm">
-              <span>Launch Tool</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Tool 6: KLink URL Shortener -->
-        <div class="tool-card browser-mockup flex flex-col justify-between" data-category="webmaster" data-title="klink url shortener link routing analytics tracking redirect">
-          <div>
-            <div class="browser-header">
-              <div class="browser-dots">
-                <span class="browser-dot bg-red-400"></span>
-                <span class="browser-dot bg-amber-400"></span>
-                <span class="browser-dot bg-emerald-400"></span>
-              </div>
-              <div class="browser-url">https://klink.kawshik.dev</div>
-              <span class="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-100/80 px-2 py-0.5 rounded-full">● LIVE 200</span>
-            </div>
-            
-            <div class="tool-shot-container group cursor-pointer" onclick="openToolLightbox('assets/tools/klink.png', 'KLink Shortener', 'https://klink.kawshik.dev/')">
-              <img src="assets/tools/klink.png" alt="KLink Screenshot" class="tool-shot-img" loading="lazy" />
-              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-semibold">
-                <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                <span>Click for Full View</span>
-              </div>
-            </div>
-
-            <div class="p-5 sm:p-6 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-blue-700 bg-blue-50 px-2.5 py-1 rounded-full border border-blue-200/50">Link Infrastructure</span>
-                <span class="text-xs text-gray-400 font-mono">06</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 tracking-tight">KLink URL Shortener</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">
-                Lightweight link management and dynamic URL redirect engine with clean routing, analytics, and instant link forwarding.
-              </p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5 sm:px-6 sm:pb-6 pt-2 border-t border-gray-100 flex items-center justify-between gap-3">
-            <button onclick="openToolLightbox('assets/tools/klink.png', 'KLink Shortener', 'https://klink.kawshik.dev/')" class="text-xs font-semibold text-gray-500 hover:text-black flex items-center gap-1.5 transition-colors">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              <span>Inspect View</span>
-            </button>
-            <a href="https://klink.kawshik.dev/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm">
-              <span>Launch Tool</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Tool 7: Bangladesh Postal Code Finder -->
-        <div class="tool-card browser-mockup flex flex-col justify-between" data-category="civic" data-title="bangladesh postal code finder district upazila post office zip code search bangla english">
-          <div>
-            <div class="browser-header">
-              <div class="browser-dots">
-                <span class="browser-dot bg-red-400"></span>
-                <span class="browser-dot bg-amber-400"></span>
-                <span class="browser-dot bg-emerald-400"></span>
-              </div>
-              <div class="browser-url">https://kawshik.dev/tools/bangladesh-postal-code/</div>
-              <span class="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-100/80 px-2 py-0.5 rounded-full">● LIVE 200</span>
-            </div>
-            
-            <div class="tool-shot-container group cursor-pointer" onclick="openToolLightbox('assets/tools/postal_code.png', 'Bangladesh Postal Code Finder', 'https://kawshik.dev/tools/bangladesh-postal-code/')">
-              <img src="assets/tools/postal_code.png" alt="Bangladesh Postal Code Finder Screenshot" class="tool-shot-img" loading="lazy" />
-              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-semibold">
-                <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                <span>Click for Full View</span>
-              </div>
-            </div>
-
-            <div class="p-5 sm:p-6 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-teal-700 bg-teal-50 px-2.5 py-1 rounded-full border border-teal-200/50">Location Data · Civic</span>
-                <span class="text-xs text-gray-400 font-mono">07</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 tracking-tight">Bangladesh Postal Code Finder</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">
-                Instant bilingual search for postal codes across all 64 districts, upazilas, and post offices in Bangladesh. Supports Bangla and English fuzzy search.
-              </p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5 sm:px-6 sm:pb-6 pt-2 border-t border-gray-100 flex items-center justify-between gap-3">
-            <button onclick="openToolLightbox('assets/tools/postal_code.png', 'Bangladesh Postal Code Finder', 'https://kawshik.dev/tools/bangladesh-postal-code/')" class="text-xs font-semibold text-gray-500 hover:text-black flex items-center gap-1.5 transition-colors">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              <span>Inspect View</span>
-            </button>
-            <a href="https://kawshik.dev/tools/bangladesh-postal-code/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm">
-              <span>Launch Tool</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Tool 8: Bangladesh EIIN Number Finder -->
-        <div class="tool-card browser-mockup flex flex-col justify-between" data-category="civic edtech" data-title="bangladesh eiin number finder school college madrasa institution board search">
-          <div>
-            <div class="browser-header">
-              <div class="browser-dots">
-                <span class="browser-dot bg-red-400"></span>
-                <span class="browser-dot bg-amber-400"></span>
-                <span class="browser-dot bg-emerald-400"></span>
-              </div>
-              <div class="browser-url">https://kawshik.dev/tools/bangladesh-eiin-number-finder/</div>
-              <span class="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-100/80 px-2 py-0.5 rounded-full">● LIVE 200</span>
-            </div>
-            
-            <div class="tool-shot-container group cursor-pointer" onclick="openToolLightbox('assets/tools/eiin_finder.png', 'Bangladesh EIIN Finder', 'https://kawshik.dev/tools/bangladesh-eiin-number-finder/')">
-              <img src="assets/tools/eiin_finder.png" alt="Bangladesh EIIN Finder Screenshot" class="tool-shot-img" loading="lazy" />
-              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-semibold">
-                <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                <span>Click for Full View</span>
-              </div>
-            </div>
-
-            <div class="p-5 sm:p-6 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-full border border-indigo-200/50">Education Civic Data</span>
-                <span class="text-xs text-gray-400 font-mono">08</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 tracking-tight">Bangladesh EIIN Finder</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">
-                Query school, college, madrasa, and educational institution EIIN numbers across Bangladesh by name, district, education board, or division.
-              </p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5 sm:px-6 sm:pb-6 pt-2 border-t border-gray-100 flex items-center justify-between gap-3">
-            <button onclick="openToolLightbox('assets/tools/eiin_finder.png', 'Bangladesh EIIN Finder', 'https://kawshik.dev/tools/bangladesh-eiin-number-finder/')" class="text-xs font-semibold text-gray-500 hover:text-black flex items-center gap-1.5 transition-colors">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              <span>Inspect View</span>
-            </button>
-            <a href="https://kawshik.dev/tools/bangladesh-eiin-number-finder/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm">
-              <span>Launch Tool</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Tool 9: IELTS 90-Day Roadmap -->
-        <div class="tool-card browser-mockup flex flex-col justify-between" data-category="edtech" data-title="ielts 90-day roadmap study planner tracker curriculum band score preparation">
-          <div>
-            <div class="browser-header">
-              <div class="browser-dots">
-                <span class="browser-dot bg-red-400"></span>
-                <span class="browser-dot bg-amber-400"></span>
-                <span class="browser-dot bg-emerald-400"></span>
-              </div>
-              <div class="browser-url">https://kawshik.dev/ielts-roadmap/</div>
-              <span class="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-100/80 px-2 py-0.5 rounded-full">● LIVE 200</span>
-            </div>
-            
-            <div class="tool-shot-container group cursor-pointer" onclick="openToolLightbox('assets/tools/ielts_roadmap.png', 'IELTS 90-Day Roadmap', 'https://kawshik.dev/ielts-roadmap/')">
-              <img src="assets/tools/ielts_roadmap.png" alt="IELTS Roadmap Screenshot" class="tool-shot-img" loading="lazy" />
-              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-semibold">
-                <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                <span>Click for Full View</span>
-              </div>
-            </div>
-
-            <div class="p-5 sm:p-6 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-rose-700 bg-rose-50 px-2.5 py-1 rounded-full border border-rose-200/50">Study Planner · EdTech</span>
-                <span class="text-xs text-gray-400 font-mono">09</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 tracking-tight">IELTS 90-Day Roadmap</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">
-                Structured bilingual IELTS study planner with daily tasks, skill progression curves, listening/reading drills, and local progress saving.
-              </p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5 sm:px-6 sm:pb-6 pt-2 border-t border-gray-100 flex items-center justify-between gap-3">
-            <button onclick="openToolLightbox('assets/tools/ielts_roadmap.png', 'IELTS 90-Day Roadmap', 'https://kawshik.dev/ielts-roadmap/')" class="text-xs font-semibold text-gray-500 hover:text-black flex items-center gap-1.5 transition-colors">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              <span>Inspect View</span>
-            </button>
-            <a href="https://kawshik.dev/ielts-roadmap/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm">
-              <span>Launch Tool</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Tool 10: Live Streamlit Port Scanner -->
-        <div class="tool-card browser-mockup flex flex-col justify-between" data-category="security" data-title="network port scanner recon security streamlit host socket vulnerability audit">
-          <div>
-            <div class="browser-header">
-              <div class="browser-dots">
-                <span class="browser-dot bg-red-400"></span>
-                <span class="browser-dot bg-amber-400"></span>
-                <span class="browser-dot bg-emerald-400"></span>
-              </div>
-              <div class="browser-url">https://port-scan.streamlit.app</div>
-              <span class="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-100/80 px-2 py-0.5 rounded-full">● LIVE 200</span>
-            </div>
-            
-            <div class="tool-shot-container group cursor-pointer" onclick="openToolLightbox('assets/tools/portscanner.png', 'Live Super-Fast Port Scanner', 'https://port-scan.streamlit.app/')">
-              <img src="assets/tools/portscanner.png" alt="Port Scanner Screenshot" class="tool-shot-img" loading="lazy" />
-              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-semibold">
-                <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                <span>Click for Full View</span>
-              </div>
-            </div>
-
-            <div class="p-5 sm:p-6 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200/50">Cybersecurity · Recon</span>
-                <span class="text-xs text-gray-400 font-mono">10</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 tracking-tight">Super-Fast Port Scanner</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">
-                Multi-threaded socket auditor and network reconnaissance utility deployed on Streamlit Cloud. Scans target ports, validates open services, and tests firewall filters.
-              </p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5 sm:px-6 sm:pb-6 pt-2 border-t border-gray-100 flex items-center justify-between gap-3">
-            <button onclick="openToolLightbox('assets/tools/portscanner.png', 'Live Super-Fast Port Scanner', 'https://port-scan.streamlit.app/')" class="text-xs font-semibold text-gray-500 hover:text-black flex items-center gap-1.5 transition-colors">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              <span>Inspect View</span>
-            </button>
-            <a href="https://port-scan.streamlit.app/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm">
-              <span>Launch Tool</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Tool 11: EUZAAR Multivendor Commerce Platform -->
-        <div class="tool-card browser-mockup flex flex-col justify-between" data-category="webmaster" data-title="euzaar multivendor commerce marketplace store php mysql payment shurjopay">
-          <div>
-            <div class="browser-header">
-              <div class="browser-dots">
-                <span class="browser-dot bg-red-400"></span>
-                <span class="browser-dot bg-amber-400"></span>
-                <span class="browser-dot bg-emerald-400"></span>
-              </div>
-              <div class="browser-url">https://kawshik.dev/euzaar/</div>
-              <span class="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-100/80 px-2 py-0.5 rounded-full">● LIVE 200</span>
-            </div>
-            
-            <div class="tool-shot-container group cursor-pointer" onclick="openToolLightbox('assets/tools/euzaar.png', 'EUZAAR Platform', 'https://kawshik.dev/euzaar/')">
-              <img src="assets/tools/euzaar.png" alt="EUZAAR Platform Screenshot" class="tool-shot-img" loading="lazy" />
-              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-semibold">
-                <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                <span>Click for Full View</span>
-              </div>
-            </div>
-
-            <div class="p-5 sm:p-6 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-purple-700 bg-purple-50 px-2.5 py-1 rounded-full border border-purple-200/50">E-Commerce Architecture</span>
-                <span class="text-xs text-gray-400 font-mono">11</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 tracking-tight">EUZAAR Commerce Platform</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">
-                Scalable multivendor marketplace connecting vendors and customers with vendor storefronts, local gateway integration, inventory sync, and real-time operations.
-              </p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5 sm:px-6 sm:pb-6 pt-2 border-t border-gray-100 flex items-center justify-between gap-3">
-            <button onclick="openToolLightbox('assets/tools/euzaar.png', 'EUZAAR Platform', 'https://kawshik.dev/euzaar/')" class="text-xs font-semibold text-gray-500 hover:text-black flex items-center gap-1.5 transition-colors">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              <span>Inspect View</span>
-            </button>
-            <a href="https://kawshik.dev/euzaar/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm">
-              <span>Launch Tool</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Tool 12: NewsGenAI Bangla NLP Summarizer -->
-        <div class="tool-card browser-mockup flex flex-col justify-between" data-category="edtech" data-title="newsgenai bangla nlp summarizer banglanews title generator transformer huggingface flask">
-          <div>
-            <div class="browser-header">
-              <div class="browser-dots">
-                <span class="browser-dot bg-red-400"></span>
-                <span class="browser-dot bg-amber-400"></span>
-                <span class="browser-dot bg-emerald-400"></span>
-              </div>
-              <div class="browser-url">https://kawshik.dev/BanglaNews-Tittle-and-Summarizer/</div>
-              <span class="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-100/80 px-2 py-0.5 rounded-full">● LIVE 200</span>
-            </div>
-            
-            <div class="tool-shot-container group cursor-pointer" onclick="openToolLightbox('assets/tools/banglanews.png', 'NewsGenAI Bangla NLP', 'https://kawshik.dev/BanglaNews-Tittle-and-Summarizer/')">
-              <img src="assets/tools/banglanews.png" alt="NewsGenAI Screenshot" class="tool-shot-img" loading="lazy" />
-              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-semibold">
-                <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                <span>Click for Full View</span>
-              </div>
-            </div>
-
-            <div class="p-5 sm:p-6 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-blue-700 bg-blue-50 px-2.5 py-1 rounded-full border border-blue-200/50">Bangla NLP · AI Model</span>
-                <span class="text-xs text-gray-400 font-mono">12</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 tracking-tight">NewsGenAI Summarizer</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">
-                Fine-tuned transformer application generating abstractive headlines and summaries from raw Bengali journalism and research text.
-              </p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5 sm:px-6 sm:pb-6 pt-2 border-t border-gray-100 flex items-center justify-between gap-3">
-            <button onclick="openToolLightbox('assets/tools/banglanews.png', 'NewsGenAI Bangla NLP', 'https://kawshik.dev/BanglaNews-Tittle-and-Summarizer/')" class="text-xs font-semibold text-gray-500 hover:text-black flex items-center gap-1.5 transition-colors">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              <span>Inspect View</span>
-            </button>
-            <a href="https://kawshik.dev/BanglaNews-Tittle-and-Summarizer/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm">
-              <span>Launch Tool</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Tool 13: EcoSense IoT Environmental Telemetry -->
-        <div class="tool-card browser-mockup flex flex-col justify-between" data-category="security" data-title="ecosense iot environmental telemetry esp32 mq7 thingspeak mqtt hardware sensors">
-          <div>
-            <div class="browser-header">
-              <div class="browser-dots">
-                <span class="browser-dot bg-red-400"></span>
-                <span class="browser-dot bg-amber-400"></span>
-                <span class="browser-dot bg-emerald-400"></span>
-              </div>
-              <div class="browser-url">https://kawshik.dev/IoT-Environmental-Monitoring-System/</div>
-              <span class="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-100/80 px-2 py-0.5 rounded-full">● LIVE 200</span>
-            </div>
-            
-            <div class="tool-shot-container group cursor-pointer" onclick="openToolLightbox('assets/tools/ecosense.png', 'EcoSense IoT Telemetry', 'https://kawshik.dev/IoT-Environmental-Monitoring-System/')">
-              <img src="assets/tools/ecosense.png" alt="EcoSense Screenshot" class="tool-shot-img" loading="lazy" />
-              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-semibold">
-                <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                <span>Click for Full View</span>
-              </div>
-            </div>
-
-            <div class="p-5 sm:p-6 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200/50">IoT Edge · Telemetry</span>
-                <span class="text-xs text-gray-400 font-mono">13</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 tracking-tight">EcoSense IoT Monitor</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">
-                Microcontroller telemetry station tracking soil moisture, toxic gas (MQ-7), water reserves, and weather metrics with live cloud alerting.
-              </p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5 sm:px-6 sm:pb-6 pt-2 border-t border-gray-100 flex items-center justify-between gap-3">
-            <button onclick="openToolLightbox('assets/tools/ecosense.png', 'EcoSense IoT Telemetry', 'https://kawshik.dev/IoT-Environmental-Monitoring-System/')" class="text-xs font-semibold text-gray-500 hover:text-black flex items-center gap-1.5 transition-colors">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              <span>Inspect View</span>
-            </button>
-            <a href="https://kawshik.dev/IoT-Environmental-Monitoring-System/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm">
-              <span>Launch Tool</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Tool 14: FocusGuard Pro — Chrome Extension & Website Blocker -->
-        <div class="tool-card browser-mockup flex flex-col justify-between" data-category="security vibe" data-title="focusguard pro website blocker chrome extension privacy focus productivity manifest v3 local offline">
-          <div>
-            <div class="browser-header">
-              <div class="browser-dots">
-                <span class="browser-dot bg-red-400"></span>
-                <span class="browser-dot bg-amber-400"></span>
-                <span class="browser-dot bg-emerald-400"></span>
-              </div>
-              <div class="browser-url">https://kawshik.dev/focusguard-pro/</div>
-              <span class="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-100/80 px-2 py-0.5 rounded-full">● LIVE 200</span>
-            </div>
-            
-            <div class="tool-shot-container group cursor-pointer" onclick="openToolLightbox('assets/tools/focusguard.png', 'FocusGuard Pro — Privacy-First Website Blocker', 'https://kawshik.dev/focusguard-pro/')">
-              <img src="assets/tools/focusguard.png" alt="FocusGuard Pro Screenshot" class="tool-shot-img" loading="lazy" />
-              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-semibold">
-                <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                <span>Click for Full View</span>
-              </div>
-            </div>
-
-            <div class="p-5 sm:p-6 space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-purple-700 bg-purple-50 px-2.5 py-1 rounded-full border border-purple-200/50">Privacy & Focus · Extension</span>
-                <span class="text-xs text-gray-400 font-mono">14</span>
-              </div>
-              <h3 class="text-lg font-bold text-gray-900 tracking-tight">FocusGuard Pro</h3>
-              <p class="text-xs text-gray-600 leading-relaxed">
-                Private, local-first Chrome website blocker engineered with Manifest V3. Blocks distracting domains, pauses access on demand, and operates with zero telemetry tracking.
-              </p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5 sm:px-6 sm:pb-6 pt-2 border-t border-gray-100 flex items-center justify-between gap-3">
-            <button onclick="openToolLightbox('assets/tools/focusguard.png', 'FocusGuard Pro — Privacy-First Website Blocker', 'https://kawshik.dev/focusguard-pro/')" class="text-xs font-semibold text-gray-500 hover:text-black flex items-center gap-1.5 transition-colors">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              <span>Inspect View</span>
-            </button>
-            <a href="https://kawshik.dev/focusguard-pro/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all shadow-sm">
-              <span>Launch Tool</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- No Results State -->
-      <div id="no-tools-found" class="hidden text-center py-20">
-        <div class="w-16 h-16 rounded-full bg-gray-100 text-gray-400 flex items-center justify-center mx-auto mb-4">
-          <i data-lucide="search-x" class="w-8 h-8"></i>
-        </div>
-        <h4 class="text-base font-bold text-gray-800">No matching tools found</h4>
-        <p class="text-xs text-gray-500 mt-1 max-w-sm mx-auto">Try searching for keywords like "image", "qr", "ielts", "postal", "port", or "commerce".</p>
-        <button onclick="resetFilters()" class="mt-4 px-4 py-2 rounded-full bg-gray-900 text-white text-xs font-semibold">Reset Filters</button>
-      </div>
-
-    </div>
-  </main>
-
-  <!-- Full Resolution Screenshot Lightbox Modal -->
-  <div id="tool-lightbox" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md items-center justify-center p-3 sm:p-6" onclick="closeToolLightbox()">
-    <div class="relative max-w-5xl w-full bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-6 shadow-2xl overflow-hidden" onclick="event.stopPropagation()">
-      <div class="flex items-center justify-between pb-3 sm:pb-4 border-b border-gray-100 mb-3 sm:mb-4">
-        <div class="flex items-center gap-2.5">
-          <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
-          <h3 id="lightbox-title" class="text-sm sm:text-base font-bold text-gray-900 truncate">Tool Screenshot View</h3>
-        </div>
-        <div class="flex items-center gap-3">
-          <a id="lightbox-launch" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-gray-900 hover:bg-black text-white text-xs font-semibold transition-all">
-            <span>Launch Live Tool</span>
-            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-          </a>
-          <button onclick="closeToolLightbox()" class="w-8 h-8 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-gray-700 transition-colors">
-            <i data-lucide="x" class="w-4 h-4"></i>
-          </button>
-        </div>
-      </div>
-      <div class="w-full max-h-[74vh] overflow-auto rounded-xl sm:rounded-2xl bg-[#0f172a] border border-gray-800 flex items-start justify-center p-2 sm:p-3">
-        <img id="lightbox-img" src="" alt="Full Tool Screenshot" class="w-full h-auto object-contain rounded-lg shadow-2xl" />
-      </div>
-      <div class="mt-3 flex items-center justify-between text-xs text-gray-500 pt-2 border-t border-gray-100 font-mono">
-        <span>Verified High-Definition Live Capture</span>
-        <button onclick="closeToolLightbox()" class="hover:text-black">Close (ESC)</button>
-      </div>
-    </div>
+  <!-- Mobile Menu Drawer -->
+  <div id="mobile-menu-drawer">
+    <nav class="flex flex-col gap-2">
+      <a href="index.html" onclick="toggleMobileMenu()" class="mobile-nav-link">
+        <span>HOME PORTFOLIO</span>
+        <span>↗</span>
+      </a>
+      <a href="index.html#work" onclick="toggleMobileMenu()" class="mobile-nav-link">
+        <span>SELECTED WORK</span>
+        <span>↗</span>
+      </a>
+      <a href="tools.html" onclick="toggleMobileMenu()" class="mobile-nav-link text-[var(--coral)]">
+        <span>VERIFIED TOOLS [14]</span>
+        <span>↗</span>
+      </a>
+      <a href="index.html#publications" onclick="toggleMobileMenu()" class="mobile-nav-link">
+        <span>RESEARCH PAPERS</span>
+        <span>↗</span>
+      </a>
+      <a href="https://cv.kawshik.dev/" target="_blank" rel="noopener noreferrer" class="mobile-nav-link text-[var(--coral-bright)]">
+        <span>CURRICULUM VITAE (CV.KAWSHIK.DEV)</span>
+        <span>↗</span>
+      </a>
+      <a href="index.html#contact" onclick="toggleMobileMenu()" class="mobile-nav-link">
+        <span>LET'S CONNECT</span>
+        <span>↗</span>
+      </a>
+    </nav>
   </div>
 
-  <!-- Footer -->
-  <footer class="py-12 px-4 sm:px-8 md:px-12 lg:px-20 border-t border-gray-100 bg-white text-center text-xs text-gray-400">
-    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div>© <span id="tools-year"></span> Kawshik Ahmed Ornob. All tools verified live and operational.</div>
-      <div class="flex items-center gap-6 font-medium text-gray-500">
-        <a href="index.html" class="hover:text-gray-900 transition-colors">Portfolio Home</a>
-        <a href="index.html#work" class="hover:text-gray-900 transition-colors">Work</a>
-        <a href="index.html#security" class="hover:text-gray-900 transition-colors">Security</a>
-        <a href="index.html#contact" class="hover:text-gray-900 transition-colors">Contact</a>
-        <a href="https://github.com/kawshik-ornob8" target="_blank" rel="noopener" class="hover:text-gray-900 transition-colors">GitHub</a>
-        <a href="https://www.linkedin.com/in/kawshik-ornob8/" target="_blank" rel="noopener" class="hover:text-gray-900 transition-colors">LinkedIn</a>
+  <!-- ==================== HERO SECTION (TOOLS ARCHIVE) ==================== -->
+  <section class="section-shell" style="padding-top: clamp(3rem, 6vw, 5rem);">
+    <div class="folio-chapter">
+      <span class="folio-chapter__index"><span class="folio-chapter__dot"></span> 001 / TOOLKIT ARCHIVE</span>
+      <span class="folio-chapter__rule"></span>
+      <span class="folio-chapter__edition">VERIFIED WEB UTILITIES <span class="folio-chapter__star">✳</span> 2026</span>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-12">
+      <div class="lg:col-span-8">
+        <h1 class="section-headline">
+          LIVE TOOLS<br/>
+          <em>&amp;</em> UTILITIES<span class="text-[var(--coral)]">.</span>
+        </h1>
+        <p class="section-subhead mb-0">
+          Fourteen standalone web utilities, asynchronous port reconnaissance engines, zero-tracking privacy shields, and in-browser WASM tools engineered with strict client-side data protection and zero server telemetry retention.
+        </p>
+      </div>
+
+      <div class="lg:col-span-4 flex flex-col gap-3">
+        <!-- Quick stats -->
+        <div class="grid grid-cols-3 gap-2">
+          <div class="card-glass p-3 text-center">
+            <div class="font-display text-2xl font-bold text-[var(--cream)]">14</div>
+            <div class="font-mono text-[9px] text-[var(--taupe)] tracking-widest uppercase">ACTIVE TOOLS</div>
+          </div>
+          <div class="card-glass p-3 text-center">
+            <div class="font-display text-2xl font-bold text-[var(--coral)]">100%</div>
+            <div class="font-mono text-[9px] text-[var(--taupe)] tracking-widest uppercase">CLIENT-SIDE</div>
+          </div>
+          <div class="card-glass p-3 text-center">
+            <div class="font-display text-2xl font-bold text-[var(--cream)]">0</div>
+            <div class="font-mono text-[9px] text-[var(--taupe)] tracking-widest uppercase">SERVER LOGS</div>
+          </div>
+        </div>
+
+        <a href="https://cv.kawshik.dev/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--cv text-center justify-center">
+          <span>VERIFIED CV ON CV.KAWSHIK.DEV ↗</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Filter Pills -->
+    <div id="tool-filter-bar" class="filter-bar">
+      <button onclick="filterTools('all', this)" class="filter-btn active">ALL UTILITIES [14]</button>
+      <button onclick="filterTools('media', this)" class="filter-btn">MEDIA &amp; IMAGES</button>
+      <button onclick="filterTools('security', this)" class="filter-btn">SECURITY &amp; RECON</button>
+      <button onclick="filterTools('civic', this)" class="filter-btn">CIVIC ENGINES</button>
+      <button onclick="filterTools('edtech', this)" class="filter-btn">EDTECH &amp; AI</button>
+      <button onclick="filterTools('webmaster', this)" class="filter-btn">DEV &amp; WEB</button>
+    </div>
+
+    <!-- Tools Grid -->
+    <div id="tools-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- 01: K-Img Converter -->
+      <article class="browser-mockup tool-item" data-tool-category="vibe media">
+        <div class="browser-header">
+          <div class="flex items-center gap-1.5">
+            <span class="browser-dot bg-[#ef4444]"></span>
+            <span class="browser-dot bg-[#eab308]"></span>
+            <span class="browser-dot bg-[#22c55e]"></span>
+          </div>
+          <div class="font-mono text-[11px] text-[var(--taupe)]">kimg.kawshik.dev</div>
+          <span class="tag-pill text-[9px]">WASM</span>
+        </div>
+        <div class="aspect-video bg-[#0c0608] overflow-hidden border-b border-[var(--fine-rule)]">
+          <img src="assets/tools/kimg.png" alt="K-Img Converter" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+        </div>
+        <div class="p-6">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-wider mb-1">01 / MEDIA UTILITY</div>
+          <h3 class="font-display text-2xl font-bold text-[var(--cream)] uppercase mb-2">K-IMG CONVERTER</h3>
+          <p class="text-sm text-[var(--sand)] leading-relaxed mb-4">
+            Zero-upload client-side image transcoder and compressor supporting WebP, AVIF, PNG, JPEG with instant quality diffing.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mb-6">
+            <span class="tag-pill">WebAssembly</span>
+            <span class="tag-pill">Canvas API</span>
+            <span class="tag-pill">Zero Server Storage</span>
+          </div>
+          <a href="https://kimg.kawshik.dev/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary w-full justify-center">
+            <span>LAUNCH UTILITY ↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 02: SpellStrike -->
+      <article class="browser-mockup tool-item" data-tool-category="vibe edtech">
+        <div class="browser-header">
+          <div class="flex items-center gap-1.5">
+            <span class="browser-dot bg-[#ef4444]"></span>
+            <span class="browser-dot bg-[#eab308]"></span>
+            <span class="browser-dot bg-[#22c55e]"></span>
+          </div>
+          <div class="font-mono text-[11px] text-[var(--taupe)]">spellstrike.kawshik.dev</div>
+          <span class="tag-pill text-[9px]">AUDIO</span>
+        </div>
+        <div class="aspect-video bg-[#0c0608] overflow-hidden border-b border-[var(--fine-rule)]">
+          <img src="assets/tools/spellstrike.png" alt="SpellStrike Game" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+        </div>
+        <div class="p-6">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-wider mb-1">02 / EDTECH GAMIFICATION</div>
+          <h3 class="font-display text-2xl font-bold text-[var(--cream)] uppercase mb-2">SPELLSTRIKE</h3>
+          <p class="text-sm text-[var(--sand)] leading-relaxed mb-4">
+            Competitive phonetic spelling audio game using Web Speech API synthesis, streak multiplier algorithms, and IELTS drills.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mb-6">
+            <span class="tag-pill">Web Speech API</span>
+            <span class="tag-pill">IELTS Training</span>
+            <span class="tag-pill">Audio Engine</span>
+          </div>
+          <a href="https://spellstrike.kawshik.dev/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary w-full justify-center">
+            <span>LAUNCH GAME ↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 03: SPELLDAO -->
+      <article class="browser-mockup tool-item" data-tool-category="vibe edtech">
+        <div class="browser-header">
+          <div class="flex items-center gap-1.5">
+            <span class="browser-dot bg-[#ef4444]"></span>
+            <span class="browser-dot bg-[#eab308]"></span>
+            <span class="browser-dot bg-[#22c55e]"></span>
+          </div>
+          <div class="font-mono text-[11px] text-[var(--taupe)]">spelldao.kawshik.dev</div>
+          <span class="tag-pill text-[9px]">WEB3 UI</span>
+        </div>
+        <div class="aspect-video bg-[#0c0608] overflow-hidden border-b border-[var(--fine-rule)]">
+          <img src="assets/tools/spelldao.png" alt="SPELLDAO" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+        </div>
+        <div class="p-6">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-wider mb-1">03 / VOCABULARY ENGINE</div>
+          <h3 class="font-display text-2xl font-bold text-[var(--cream)] uppercase mb-2">SPELLDAO</h3>
+          <p class="text-sm text-[var(--sand)] leading-relaxed mb-4">
+            Web3-styled English spelling and vocabulary mastery platform featuring cryptographic challenges and global ranking.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mb-6">
+            <span class="tag-pill">Gamified Vocab</span>
+            <span class="tag-pill">Web3 Aesthetic</span>
+            <span class="tag-pill">Responsive UI</span>
+          </div>
+          <a href="https://spelldao.kawshik.dev/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary w-full justify-center">
+            <span>LAUNCH PLATFORM ↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 04: Vector QR Studio -->
+      <article class="browser-mockup tool-item" data-tool-category="vibe media">
+        <div class="browser-header">
+          <div class="flex items-center gap-1.5">
+            <span class="browser-dot bg-[#ef4444]"></span>
+            <span class="browser-dot bg-[#eab308]"></span>
+            <span class="browser-dot bg-[#22c55e]"></span>
+          </div>
+          <div class="font-mono text-[11px] text-[var(--taupe)]">qr.aio.bd</div>
+          <span class="tag-pill text-[9px]">SVG</span>
+        </div>
+        <div class="aspect-video bg-[#0c0608] overflow-hidden border-b border-[var(--fine-rule)]">
+          <img src="assets/tools/aioqr.png" alt="Vector QR Studio" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+        </div>
+        <div class="p-6">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-wider mb-1">04 / VECTOR UTILITY</div>
+          <h3 class="font-display text-2xl font-bold text-[var(--cream)] uppercase mb-2">VECTOR QR STUDIO</h3>
+          <p class="text-sm text-[var(--sand)] leading-relaxed mb-4">
+            Zero-tracking offline QR code generator supporting customizable error correction, brand logo embedding, and infinite-scale SVG exports.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mb-6">
+            <span class="tag-pill">Vector SVG</span>
+            <span class="tag-pill">Zero Server Storage</span>
+            <span class="tag-pill">Brand Embedding</span>
+          </div>
+          <a href="https://qr.aio.bd/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary w-full justify-center">
+            <span>LAUNCH STUDIO ↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 05: AIO.BD Platform -->
+      <article class="browser-mockup tool-item" data-tool-category="vibe webmaster">
+        <div class="browser-header">
+          <div class="flex items-center gap-1.5">
+            <span class="browser-dot bg-[#ef4444]"></span>
+            <span class="browser-dot bg-[#eab308]"></span>
+            <span class="browser-dot bg-[#22c55e]"></span>
+          </div>
+          <div class="font-mono text-[11px] text-[var(--taupe)]">aio.bd</div>
+          <span class="tag-pill text-[9px]">FLAGSHIP</span>
+        </div>
+        <div class="aspect-video bg-[#0c0608] overflow-hidden border-b border-[var(--fine-rule)]">
+          <img src="assets/tools/aio.png" alt="AIO.BD Hub" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+        </div>
+        <div class="p-6">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-wider mb-1">05 / FLAGSHIP UTILITIES</div>
+          <h3 class="font-display text-2xl font-bold text-[var(--cream)] uppercase mb-2">AIO.BD PLATFORM</h3>
+          <p class="text-sm text-[var(--sand)] leading-relaxed mb-4">
+            Comprehensive developer platform featuring Python compiler, JSON/SQL formatters, technical SEO analyzers, and resume tools.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mb-6">
+            <span class="tag-pill">In-Browser WASM</span>
+            <span class="tag-pill">SEO Utilities</span>
+            <span class="tag-pill">Code Compilers</span>
+          </div>
+          <a href="https://aio.bd" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary w-full justify-center">
+            <span>LAUNCH HUB ↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 06: KLink -->
+      <article class="browser-mockup tool-item" data-tool-category="webmaster">
+        <div class="browser-header">
+          <div class="flex items-center gap-1.5">
+            <span class="browser-dot bg-[#ef4444]"></span>
+            <span class="browser-dot bg-[#eab308]"></span>
+            <span class="browser-dot bg-[#22c55e]"></span>
+          </div>
+          <div class="font-mono text-[11px] text-[var(--taupe)]">klink.kawshik.dev</div>
+          <span class="tag-pill text-[9px]">ANALYTICS</span>
+        </div>
+        <div class="aspect-video bg-[#0c0608] overflow-hidden border-b border-[var(--fine-rule)]">
+          <img src="assets/tools/klink.png" alt="KLink URL Shortener" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+        </div>
+        <div class="p-6">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-wider mb-1">06 / LINK MANAGEMENT</div>
+          <h3 class="font-display text-2xl font-bold text-[var(--cream)] uppercase mb-2">KLINK SHORTENER</h3>
+          <p class="text-sm text-[var(--sand)] leading-relaxed mb-4">
+            Privacy-first URL shortening engine with real-time analytics, automated malicious domain filtering, and zero third-party trackers.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mb-6">
+            <span class="tag-pill">Next.js &amp; Redis</span>
+            <span class="tag-pill">Phishing Guard</span>
+            <span class="tag-pill">Privacy Analytics</span>
+          </div>
+          <a href="https://klink.kawshik.dev/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary w-full justify-center">
+            <span>LAUNCH KLINK ↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 07: Bangladesh Postal Code Finder -->
+      <article class="browser-mockup tool-item" data-tool-category="civic">
+        <div class="browser-header">
+          <div class="flex items-center gap-1.5">
+            <span class="browser-dot bg-[#ef4444]"></span>
+            <span class="browser-dot bg-[#eab308]"></span>
+            <span class="browser-dot bg-[#22c55e]"></span>
+          </div>
+          <div class="font-mono text-[11px] text-[var(--taupe)]">postal-code.kawshik.dev</div>
+          <span class="tag-pill text-[9px]">CIVIC</span>
+        </div>
+        <div class="aspect-video bg-[#0c0608] overflow-hidden border-b border-[var(--fine-rule)]">
+          <img src="assets/tools/postal_code.png" alt="Postal Code Finder" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+        </div>
+        <div class="p-6">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-wider mb-1">07 / CIVIC SEARCH</div>
+          <h3 class="font-display text-2xl font-bold text-[var(--cream)] uppercase mb-2">POSTAL CODE FINDER</h3>
+          <p class="text-sm text-[var(--sand)] leading-relaxed mb-4">
+            Instant indexed postal code registry covering all divisions, districts, and thanas across Bangladesh with offline search capabilities.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mb-6">
+            <span class="tag-pill">Indexed Search</span>
+            <span class="tag-pill">Offline Capable</span>
+            <span class="tag-pill">Civic Data</span>
+          </div>
+          <a href="https://kawshik.dev/tools/bangladesh-postal-code/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary w-full justify-center">
+            <span>SEARCH CODES ↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 08: Bangladesh EIIN Finder -->
+      <article class="browser-mockup tool-item" data-tool-category="civic edtech">
+        <div class="browser-header">
+          <div class="flex items-center gap-1.5">
+            <span class="browser-dot bg-[#ef4444]"></span>
+            <span class="browser-dot bg-[#eab308]"></span>
+            <span class="browser-dot bg-[#22c55e]"></span>
+          </div>
+          <div class="font-mono text-[11px] text-[var(--taupe)]">eiin.kawshik.dev</div>
+          <span class="tag-pill text-[9px]">EDUCATION</span>
+        </div>
+        <div class="aspect-video bg-[#0c0608] overflow-hidden border-b border-[var(--fine-rule)]">
+          <img src="assets/tools/eiin_finder.png" alt="EIIN Finder" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+        </div>
+        <div class="p-6">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-wider mb-1">08 / EDUCATIONAL REGISTRY</div>
+          <h3 class="font-display text-2xl font-bold text-[var(--cream)] uppercase mb-2">BANGLADESH EIIN FINDER</h3>
+          <p class="text-sm text-[var(--sand)] leading-relaxed mb-4">
+            Comprehensive directory of Educational Institute Identification Numbers (EIIN) for schools, colleges, and madrasahs across Bangladesh.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mb-6">
+            <span class="tag-pill">National Registry</span>
+            <span class="tag-pill">Fast Filtering</span>
+            <span class="tag-pill">Instant Verification</span>
+          </div>
+          <a href="https://kawshik.dev/tools/bangladesh-eiin-number-finder/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary w-full justify-center">
+            <span>FIND EIIN ↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 09: IELTS 90-Day Roadmap -->
+      <article class="browser-mockup tool-item" data-tool-category="edtech">
+        <div class="browser-header">
+          <div class="flex items-center gap-1.5">
+            <span class="browser-dot bg-[#ef4444]"></span>
+            <span class="browser-dot bg-[#eab308]"></span>
+            <span class="browser-dot bg-[#22c55e]"></span>
+          </div>
+          <div class="font-mono text-[11px] text-[var(--taupe)]">ielts.kawshik.dev</div>
+          <span class="tag-pill text-[9px]">PLANNER</span>
+        </div>
+        <div class="aspect-video bg-[#0c0608] overflow-hidden border-b border-[var(--fine-rule)]">
+          <img src="assets/tools/ielts_roadmap.png" alt="IELTS Roadmap" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+        </div>
+        <div class="p-6">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-wider mb-1">09 / STUDY ARCHITECTURE</div>
+          <h3 class="font-display text-2xl font-bold text-[var(--cream)] uppercase mb-2">IELTS 90-DAY ROADMAP</h3>
+          <p class="text-sm text-[var(--sand)] leading-relaxed mb-4">
+            Structured day-by-day curriculum tracker covering Listening, Reading, Writing, and Speaking modules with local storage persistence.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mb-6">
+            <span class="tag-pill">Local Persistence</span>
+            <span class="tag-pill">Progress Tracking</span>
+            <span class="tag-pill">Band 8.0 Plan</span>
+          </div>
+          <a href="https://kawshik.dev/ielts-roadmap/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary w-full justify-center">
+            <span>START ROADMAP ↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 10: Port Scanner -->
+      <article class="browser-mockup tool-item" data-tool-category="security">
+        <div class="browser-header">
+          <div class="flex items-center gap-1.5">
+            <span class="browser-dot bg-[#ef4444]"></span>
+            <span class="browser-dot bg-[#eab308]"></span>
+            <span class="browser-dot bg-[#22c55e]"></span>
+          </div>
+          <div class="font-mono text-[11px] text-[var(--taupe)]">port-scan.streamlit.app</div>
+          <span class="tag-pill text-[9px]">RECON</span>
+        </div>
+        <div class="aspect-video bg-[#0c0608] overflow-hidden border-b border-[var(--fine-rule)]">
+          <img src="assets/tools/portscanner.png" alt="Port Scanner" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+        </div>
+        <div class="p-6">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-wider mb-1">10 / SECURITY TOOL</div>
+          <h3 class="font-display text-2xl font-bold text-[var(--cream)] uppercase mb-2">SUPER-FAST PORT SCANNER</h3>
+          <p class="text-sm text-[var(--sand)] leading-relaxed mb-4">
+            Asynchronous multi-threaded port scanner and service banner grabber identifying exposed network entry points in seconds.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mb-6">
+            <span class="tag-pill">Async Sockets</span>
+            <span class="tag-pill">Banner Grabbing</span>
+            <span class="tag-pill">Streamlit Python</span>
+          </div>
+          <a href="https://port-scan.streamlit.app/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary w-full justify-center">
+            <span>RUN SCANNER ↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 11: EUZAAR -->
+      <article class="browser-mockup tool-item" data-tool-category="webmaster">
+        <div class="browser-header">
+          <div class="flex items-center gap-1.5">
+            <span class="browser-dot bg-[#ef4444]"></span>
+            <span class="browser-dot bg-[#eab308]"></span>
+            <span class="browser-dot bg-[#22c55e]"></span>
+          </div>
+          <div class="font-mono text-[11px] text-[var(--taupe)]">euzaar.kawshik.dev</div>
+          <span class="tag-pill text-[9px]">COMMERCE</span>
+        </div>
+        <div class="aspect-video bg-[#0c0608] overflow-hidden border-b border-[var(--fine-rule)]">
+          <img src="assets/tools/euzaar.png" alt="EUZAAR Platform" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+        </div>
+        <div class="p-6">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-wider mb-1">11 / MARKETPLACE ENGINE</div>
+          <h3 class="font-display text-2xl font-bold text-[var(--cream)] uppercase mb-2">EUZAAR COMMERCE</h3>
+          <p class="text-sm text-[var(--sand)] leading-relaxed mb-4">
+            Industrial hardware multi-vendor marketplace engine supporting granular inventory taxonomies and vendor administration.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mb-6">
+            <span class="tag-pill">Full-Stack Commerce</span>
+            <span class="tag-pill">Multi-Vendor</span>
+            <span class="tag-pill">Product Taxonomies</span>
+          </div>
+          <a href="https://kawshik.dev/euzaar/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary w-full justify-center">
+            <span>VIEW PLATFORM ↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 12: NewsGenAI -->
+      <article class="browser-mockup tool-item" data-tool-category="edtech">
+        <div class="browser-header">
+          <div class="flex items-center gap-1.5">
+            <span class="browser-dot bg-[#ef4444]"></span>
+            <span class="browser-dot bg-[#eab308]"></span>
+            <span class="browser-dot bg-[#22c55e]"></span>
+          </div>
+          <div class="font-mono text-[11px] text-[var(--taupe)]">newsgenai.kawshik.dev</div>
+          <span class="tag-pill text-[9px]">BANGLA NLP</span>
+        </div>
+        <div class="aspect-video bg-[#0c0608] overflow-hidden border-b border-[var(--fine-rule)]">
+          <img src="assets/tools/banglanews.png" alt="NewsGenAI" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+        </div>
+        <div class="p-6">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-wider mb-1">12 / NATURAL LANGUAGE AI</div>
+          <h3 class="font-display text-2xl font-bold text-[var(--cream)] uppercase mb-2">NEWSGENAI SUMMARIZER</h3>
+          <p class="text-sm text-[var(--sand)] leading-relaxed mb-4">
+            T5 sequence-to-sequence neural model fine-tuned on Bengali news articles to generate crisp, accurate summaries and titles.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mb-6">
+            <span class="tag-pill">T5 Transformer</span>
+            <span class="tag-pill">Bengali NLP</span>
+            <span class="tag-pill">HuggingFace Checkpoints</span>
+          </div>
+          <a href="https://kawshik.dev/BanglaNews-Tittle-and-Summarizer/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary w-full justify-center">
+            <span>RUN SUMMARIZER ↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 13: EcoSense IoT Monitor -->
+      <article class="browser-mockup tool-item" data-tool-category="security">
+        <div class="browser-header">
+          <div class="flex items-center gap-1.5">
+            <span class="browser-dot bg-[#ef4444]"></span>
+            <span class="browser-dot bg-[#eab308]"></span>
+            <span class="browser-dot bg-[#22c55e]"></span>
+          </div>
+          <div class="font-mono text-[11px] text-[var(--taupe)]">ecosense.kawshik.dev</div>
+          <span class="tag-pill text-[9px]">IOT</span>
+        </div>
+        <div class="aspect-video bg-[#0c0608] overflow-hidden border-b border-[var(--fine-rule)]">
+          <img src="assets/tools/ecosense.png" alt="EcoSense Monitor" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+        </div>
+        <div class="p-6">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-wider mb-1">13 / ENVIRONMENTAL TELEMETRY</div>
+          <h3 class="font-display text-2xl font-bold text-[var(--cream)] uppercase mb-2">ECOSENSE IOT MONITOR</h3>
+          <p class="text-sm text-[var(--sand)] leading-relaxed mb-4">
+            Live telemetry dashboard streaming air quality indices, hazardous gas parts-per-million, and temperature metrics via IoT sensors.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mb-6">
+            <span class="tag-pill">IoT Hardware</span>
+            <span class="tag-pill">Real-Time Streams</span>
+            <span class="tag-pill">Environmental Data</span>
+          </div>
+          <a href="https://kawshik.dev/IoT-Environmental-Monitoring-System/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary w-full justify-center">
+            <span>VIEW TELEMETRY ↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 14: FocusGuard Pro -->
+      <article class="browser-mockup tool-item" data-tool-category="security vibe">
+        <div class="browser-header">
+          <div class="flex items-center gap-1.5">
+            <span class="browser-dot bg-[#ef4444]"></span>
+            <span class="browser-dot bg-[#eab308]"></span>
+            <span class="browser-dot bg-[#22c55e]"></span>
+          </div>
+          <div class="font-mono text-[11px] text-[var(--taupe)]">focusguard.kawshik.dev</div>
+          <span class="tag-pill text-[9px]">PRIVACY</span>
+        </div>
+        <div class="aspect-video bg-[#0c0608] overflow-hidden border-b border-[var(--fine-rule)]">
+          <img src="assets/tools/focusguard.png" alt="FocusGuard Pro" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+        </div>
+        <div class="p-6">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-wider mb-1">14 / PRIVACY SHIELD</div>
+          <h3 class="font-display text-2xl font-bold text-[var(--cream)] uppercase mb-2">FOCUSGUARD PRO</h3>
+          <p class="text-sm text-[var(--sand)] leading-relaxed mb-4">
+            Zero-tracking browser workspace shield blocking invasive telemetry, distraction loops, and unverified third-party scripts.
+          </p>
+          <div class="flex flex-wrap gap-1.5 mb-6">
+            <span class="tag-pill">Privacy Engine</span>
+            <span class="tag-pill">Zero Server Storage</span>
+            <span class="tag-pill">Local Storage Sandbox</span>
+          </div>
+          <a href="https://kawshik.dev/focusguard-pro/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary w-full justify-center">
+            <span>ACTIVATE SHIELD ↗</span>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ==================== CLOSING CONTACT & COLOPHON ==================== -->
+  <footer class="closing-contact" style="margin-top: 5rem;">
+    <div class="max-w-[1400px] mx-auto">
+      <div class="folio-chapter">
+        <span class="folio-chapter__index"><span class="folio-chapter__dot"></span> 002 / CLOSING CHAPTER</span>
+        <span class="folio-chapter__rule"></span>
+        <span class="folio-chapter__edition">EXPLORE MORE <span class="folio-chapter__star">✳</span> 2026</span>
+      </div>
+
+      <h2 class="contact-headline">
+        LET’S<br/>
+        <em>make it</em> REAL<span class="text-[var(--coral)]">.</span>
+      </h2>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-widest uppercase mb-2">DIRECT COMMUNICATION</div>
+          <h3 class="font-display text-3xl font-bold text-[var(--cream)] mb-2">ENCRYPTED INBOX</h3>
+          <p class="text-sm text-[var(--sand)] mb-6">
+            Building a web utility or require penetration testing / ML research? Reach out directly.
+          </p>
+          <div class="p-3 bg-[#0a0608] border border-[var(--fine-rule)] rounded-lg font-mono text-sm text-[var(--cream-bright)] break-all mb-4 select-all flex flex-col gap-2">
+            <div><span class="text-[var(--sand)] text-xs block text-opacity-80">PRIMARY / SECURITY:</span> contact@kawshik.dev</div>
+            <div><span class="text-[var(--sand)] text-xs block text-opacity-80">ECOSYSTEM / PLATFORM:</span> kawshik@aio.bd</div>
+          </div>
+          <div class="flex gap-2 flex-wrap">
+            <button onclick="copyEmail('contact@kawshik.dev')" class="hero__btn hero__btn--primary">
+              <span>COPY CONTACT@KAWSHIK.DEV ✦</span>
+            </button>
+            <button onclick="copyEmail('kawshik@aio.bd')" class="hero__btn hero__btn--primary" style="background: rgba(226, 92, 73, 0.14); border-color: rgba(226, 92, 73, 0.45);">
+              <span>COPY KAWSHIK@AIO.BD ✦</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="contact-card contact-card--cv">
+          <div class="font-mono text-xs text-[var(--coral)] tracking-widest uppercase mb-2">VERIFIED DOSSIER</div>
+          <h3 class="font-display text-3xl font-bold text-[var(--cream-bright)] mb-2">CV.KAWSHIK.DEV</h3>
+          <p class="text-sm text-[var(--sand)] mb-6">
+            Review verified academic transcripts, professional certifications, and complete curriculum vitae.
+          </p>
+          <div class="p-3 bg-[#0a0608] border border-[var(--fine-rule-coral)] rounded-lg font-mono text-sm text-[var(--coral-bright)] break-all mb-4">
+            https://cv.kawshik.dev/
+          </div>
+          <a href="https://cv.kawshik.dev/" target="_blank" rel="noopener noreferrer" class="hero__btn hero__btn--primary inline-flex">
+            <span>EXPLORE CV.KAWSHIK.DEV ↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="colophon">
+        <div>
+          © 2026 KAWSHIK AHMED ORNOB. ALL RIGHTS RESERVED.
+        </div>
+        <div id="footer-dhaka-clock">
+          DHAKA, BD · UTC+6 (23.8103° N, 90.4125° E)
+        </div>
+        <div class="flex items-center gap-4 flex-wrap">
+          <a href="https://cv.kawshik.dev/" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--coral)]">CV.KAWSHIK.DEV ↗</a>
+          <a href="https://www.linkedin.com/in/kawshik-ornob8/" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--coral)]">LINKEDIN ↗</a>
+          <a href="https://www.facebook.com/kawshik.ornob8/" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--coral)]">FACEBOOK ↗</a>
+          <a href="index.html" class="hover:text-[var(--coral)]">BACK TO PORTFOLIO ↑</a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <!-- Tools Controller Script -->
+  <!-- Toast Notification -->
+  <div id="toast-notification"></div>
+
+  <!-- Tools Filter JS -->
   <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      if (window.lucide) {
-        lucide.createIcons();
-      }
-      const y = document.getElementById("tools-year");
-      if (y) y.textContent = new Date().getFullYear();
-    });
+    function filterTools(category, btnElement) {
+      const buttons = document.querySelectorAll("#tool-filter-bar .filter-btn");
+      buttons.forEach(b => b.classList.remove("active"));
+      if (btnElement) btnElement.classList.add("active");
 
-    let currentCategory = 'all';
-    let searchQuery = '';
-
-    function filterCategory(cat, btn) {
-      currentCategory = cat;
-      const allBtns = document.querySelectorAll("#category-pills button");
-      allBtns.forEach(b => {
-        b.classList.remove("active", "bg-gray-900", "text-white", "border-gray-900");
-        b.classList.add("bg-white", "text-gray-600", "border-gray-200");
-      });
-      if (btn) {
-        btn.classList.add("active", "bg-gray-900", "text-white", "border-gray-900");
-        btn.classList.remove("bg-white", "text-gray-600", "border-gray-200");
-      }
-      applyFilters();
-    }
-
-    function handleToolSearch(val) {
-      searchQuery = val.trim().toLowerCase();
-      applyFilters();
-    }
-
-    function applyFilters() {
-      const cards = document.querySelectorAll("#tools-grid .tool-card");
-      let visibleCount = 0;
-
-      cards.forEach(card => {
-        const categories = (card.getAttribute("data-category") || "").toLowerCase();
-        const searchPayload = (card.getAttribute("data-title") || "").toLowerCase();
-
-        const matchesCat = currentCategory === 'all' || categories.includes(currentCategory);
-        const matchesSearch = !searchQuery || searchPayload.includes(searchQuery);
-
-        if (matchesCat && matchesSearch) {
-          card.style.display = "flex";
-          visibleCount++;
+      const items = document.querySelectorAll(".tool-item");
+      items.forEach(item => {
+        const cat = item.getAttribute("data-tool-category") || "";
+        if (category === "all" || cat.includes(category)) {
+          item.style.display = "block";
+          item.style.opacity = "1";
         } else {
-          card.style.display = "none";
+          item.style.display = "none";
+          item.style.opacity = "0";
         }
       });
+    }
 
-      const noFound = document.getElementById("no-tools-found");
-      if (noFound) {
-        if (visibleCount === 0) {
-          noFound.classList.remove("hidden");
-        } else {
-          noFound.classList.add("hidden");
-        }
+    function toggleMobileMenu() {
+      const drawer = document.getElementById("mobile-menu-drawer");
+      if (!drawer) return;
+      drawer.classList.toggle("open");
+    }
+
+    function copyEmail(email) {
+      const target = email || 'contact@kawshik.dev';
+      navigator.clipboard.writeText(target).then(() => {
+        showToast("COPIED TO CLIPBOARD ✦");
+      }).catch(() => {
+        showToast("EMAIL: " + target);
+      });
+    }
+
+    function showToast(message) {
+      let toast = document.getElementById("toast-notification");
+      if (!toast) {
+        toast = document.createElement("div");
+        toast.id = "toast-notification";
+        document.body.appendChild(toast);
       }
+      toast.textContent = message;
+      toast.classList.add("show");
+      setTimeout(() => {
+        toast.classList.remove("show");
+      }, 2600);
     }
 
-    function resetFilters() {
-      const input = document.getElementById("tools-search-input");
-      if (input) input.value = '';
-      searchQuery = '';
-      const firstBtn = document.querySelector("#category-pills button");
-      filterCategory('all', firstBtn);
+    // Scroll Progress
+    window.addEventListener("scroll", () => {
+      const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+      const bar = document.getElementById("scroll-progress-bar");
+      if (bar) bar.style.width = scrolled + "%";
+    }, { passive: true });
+
+    // Live clock
+    function updateClock() {
+      const el = document.getElementById("footer-dhaka-clock");
+      if (!el) return;
+      const now = new Date();
+      const utc = now.getTime() + (now.getTimezoneOffset() * 60000);
+      const dhaka = new Date(utc + (3600000 * 6));
+      let h = dhaka.getHours();
+      const m = String(dhaka.getMinutes()).padStart(2, '0');
+      const s = String(dhaka.getSeconds()).padStart(2, '0');
+      const ampm = h >= 12 ? 'PM' : 'AM';
+      h = h % 12 || 12;
+      el.textContent = `DHAKA, BD ${String(h).padStart(2, '0')}:${m}:${s} ${ampm} BST · UTC+6 (23.8103° N, 90.4125° E)`;
     }
-
-    function openToolLightbox(imgSrc, title, launchUrl) {
-      const modal = document.getElementById("tool-lightbox");
-      const img = document.getElementById("lightbox-img");
-      const titleEl = document.getElementById("lightbox-title");
-      const launchBtn = document.getElementById("lightbox-launch");
-
-      if (!modal || !img) return;
-
-      img.src = imgSrc;
-      if (titleEl) titleEl.textContent = title;
-      if (launchBtn) launchBtn.href = launchUrl;
-
-      modal.classList.remove("hidden");
-      modal.classList.add("flex");
-      document.body.style.overflow = "hidden";
-      if (window.lucide) lucide.createIcons();
-    }
-
-    function closeToolLightbox() {
-      const modal = document.getElementById("tool-lightbox");
-      if (!modal) return;
-      modal.classList.add("hidden");
-      modal.classList.remove("flex");
-      document.body.style.overflow = "auto";
-    }
-
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") {
-        closeToolLightbox();
-      }
-    });
-
-    function toggleToolsMobileMenu() {
-      const menu = document.getElementById("tools-mobile-menu");
-      const iconBars = document.getElementById("tools-menu-icon-bars");
-      const iconClose = document.getElementById("tools-menu-icon-close");
-      if (!menu) return;
-      const isHidden = menu.classList.contains("hidden");
-      if (isHidden) {
-        menu.classList.remove("hidden");
-        if (iconBars) iconBars.classList.add("hidden");
-        if (iconClose) iconClose.classList.remove("hidden");
-      } else {
-        menu.classList.add("hidden");
-        if (iconBars) iconBars.classList.remove("hidden");
-        if (iconClose) iconClose.classList.add("hidden");
-      }
-      if (window.lucide) lucide.createIcons();
-    }
+    updateClock();
+    setInterval(updateClock, 1000);
   </script>
+  </div>
 </body>
 </html>

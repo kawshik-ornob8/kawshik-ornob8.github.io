@@ -8,6 +8,8 @@ Allow: /
 # Allow crawling of CSS, JS, and Assets for rendering
 Allow: /style.css
 Allow: /script.js
+Allow: /portfolio_bundle.js
+Allow: /styles/
 Allow: /assets/
 Allow: /favicon.webp
 

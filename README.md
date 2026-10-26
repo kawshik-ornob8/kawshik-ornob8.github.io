@@ -6,6 +6,7 @@ Official personal portfolio, cybersecurity research lab, verified credentials, a
 - 🛠️ **Live Tools Suite**: [https://kawshik-ornob8.github.io/tools.html](https://kawshik-ornob8.github.io/tools.html)
 - 🔗 **Personal Domain**: [https://kawshik.dev](https://kawshik.dev)
 - 💼 **LinkedIn**: [Kawshik Ahmed Ornob](https://www.linkedin.com/in/kawshik-ornob8/)
+- 🌐 **Facebook**: [Kawshik Ahmed Ornob](https://www.facebook.com/kawshik.ornob8/)
 - 🔬 **ResearchGate**: [Kawshik Ahmed Ornob Profile](https://www.researchgate.net/profile/Kawshik-Ahmed-Ornob)
 - ✉️ **Contact**: `kawshik@aio.bd` / `contact@kawshik.dev`
 
