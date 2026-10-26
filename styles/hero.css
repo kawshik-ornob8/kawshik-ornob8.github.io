@@ -299,3 +299,9 @@ a:focus-visible,summary:focus-visible { outline: 2px solid var(--cream); outline
  .hero__nameplate {transform:translateX(-50%);}
  .hero__scroll-motif {animation:none;}
 }
+
+
+/* iOS / Safari Emoji Presentation Fix */
+.micro-star, .accent-star, b, i, span, a {
+  font-variant-emoji: text;
+}

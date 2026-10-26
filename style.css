@@ -1321,3 +1321,9 @@ h1 em, h2 em, h3 em, .display-headline em {
   border-radius: 50%;
   display: inline-block;
 }
+
+
+/* iOS / Safari Emoji Presentation Fix */
+.micro-star, .accent-star, b, i, span, a {
+  font-variant-emoji: text;
+}
