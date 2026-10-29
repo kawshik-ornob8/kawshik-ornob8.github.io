@@ -1,146 +1,542 @@
 [
   {
     "id": "kimg",
+    "num": "01",
     "name": "K-Img Converter",
-    "url": "https://kimg.kawshik.dev/",
+    "title": "K-IMG CONVERTER",
+    "subhead": "01 / MEDIA UTILITY",
     "category": "Media & Image",
+    "filterCat": "media webmaster",
+    "domain": "kimg.kawshik.dev",
+    "badge": "WASM",
+    "url": "https://kimg.kawshik.dev/",
     "isLive": true,
-    "screenshot": "assets/tools/kimg.png"
+    "screenshot": "assets/tools/kimg.png",
+    "description": "Zero-upload client-side image transcoder and compressor supporting WebP, AVIF, PNG, JPEG with instant quality diffing.",
+    "tags": [
+      "WebAssembly",
+      "Canvas API",
+      "Zero Server Storage"
+    ]
   },
   {
     "id": "spellstrike",
+    "num": "02",
     "name": "SpellStrike",
-    "url": "https://spellstrike.kawshik.dev/",
+    "title": "SPELLSTRIKE",
+    "subhead": "02 / EDTECH GAMIFICATION",
     "category": "EdTech & Game",
+    "filterCat": "edtech",
+    "domain": "spellstrike.kawshik.dev",
+    "badge": "AUDIO ENGINE",
+    "url": "https://spellstrike.kawshik.dev/",
     "isLive": true,
-    "screenshot": "assets/tools/spellstrike.png"
+    "screenshot": "assets/tools/spellstrike.png",
+    "description": "Competitive phonetic spelling audio game using Web Speech API synthesis, streak combos, and interactive IELTS vocabulary drills.",
+    "tags": [
+      "Web Speech API",
+      "IELTS Training",
+      "Audio Engine"
+    ]
   },
   {
     "id": "spelldao",
+    "num": "03",
     "name": "SPELLDAO",
-    "url": "https://spelldao.kawshik.dev/",
+    "title": "SPELLDAO",
+    "subhead": "03 / VOCABULARY ENGINE",
     "category": "Web3 & Drill",
+    "filterCat": "edtech",
+    "domain": "spelldao.kawshik.dev",
+    "badge": "WEB3 VIBE",
+    "url": "https://spelldao.kawshik.dev/",
     "isLive": true,
-    "screenshot": "assets/tools/spelldao.png"
+    "screenshot": "assets/tools/spelldao.png",
+    "description": "Web3-styled English spelling and vocabulary mastery platform featuring cryptographic badges, streak trackers, and high-precision drills.",
+    "tags": [
+      "Gamified Vocab",
+      "Web3 Aesthetic",
+      "Responsive UI"
+    ]
+  },
+  {
+    "id": "vrun",
+    "num": "04",
+    "name": "VRUN Virtual Marathon",
+    "title": "VRUN VIRTUAL MARATHON",
+    "subhead": "04 / ATHLETIC RACING",
+    "category": "Athletic & Civic",
+    "filterCat": "civic webmaster",
+    "domain": "vrun.aio.bd",
+    "badge": "TELEMETRY",
+    "url": "https://vrun.aio.bd/",
+    "isLive": true,
+    "screenshot": "assets/tools/vrun.png",
+    "description": "Virtual marathon racing and athletic timing platform featuring verified race registrations, distance telemetry, and dynamic runner leaderboards.",
+    "tags": [
+      "Race Tracking",
+      "Virtual Marathon",
+      "Athletic Telemetry"
+    ]
   },
   {
     "id": "aioqr",
+    "num": "05",
     "name": "Premium Vector QR Studio",
-    "url": "https://qr.aio.bd/",
+    "title": "VECTOR QR STUDIO",
+    "subhead": "05 / VECTOR UTILITY",
     "category": "Utility & Branding",
+    "filterCat": "media webmaster",
+    "domain": "qr.aio.bd",
+    "badge": "OFFLINE",
+    "url": "https://qr.aio.bd/",
     "isLive": true,
-    "screenshot": "assets/tools/aioqr.png"
+    "screenshot": "assets/tools/aioqr.png",
+    "description": "Zero-tracking offline QR code generator supporting customizable error correction levels, high-res SVG export, and embedded brand insignias.",
+    "tags": [
+      "Vector SVG",
+      "Zero Server Storage",
+      "Brand Embedding"
+    ]
   },
   {
     "id": "aio",
+    "num": "06",
     "name": "AIO.BD Ecosystem",
-    "url": "https://aio.bd",
+    "title": "AIO.BD PLATFORM",
+    "subhead": "06 / FLAGSHIP UTILITIES",
     "category": "Flagship Platform",
+    "filterCat": "webmaster",
+    "domain": "aio.bd",
+    "badge": "COMPILER",
+    "url": "https://aio.bd",
     "isLive": true,
-    "screenshot": "assets/tools/aio.png"
+    "screenshot": "assets/tools/aio.png",
+    "description": "Comprehensive developer platform featuring Python compiler, JSON/SQL formatters, Base64 engines, and WebAssembly utilities.",
+    "tags": [
+      "In-Browser WASM",
+      "SEO Utilities",
+      "Code Compilers"
+    ]
+  },
+  {
+    "id": "blogaio",
+    "num": "07",
+    "name": "BLOG.AIO.BD Knowledge Hub",
+    "title": "BLOG.AIO.BD KNOWLEDGE HUB",
+    "subhead": "07 / DEVELOPER FORUM",
+    "category": "Developer Knowledge",
+    "filterCat": "edtech webmaster",
+    "domain": "blog.aio.bd",
+    "badge": "TECH FORUM",
+    "url": "https://blog.aio.bd",
+    "isLive": true,
+    "screenshot": "assets/tools/blogaio.png",
+    "description": "Developer knowledge exchange platform and engineering forum delivering in-depth full-stack tutorials, architecture deep-dives, and technical writeups.",
+    "tags": [
+      "Engineering Blog",
+      "Technical Guides",
+      "Full-Stack Architecture"
+    ]
   },
   {
     "id": "klink",
+    "num": "08",
     "name": "KLink URL Shortener",
-    "url": "https://klink.kawshik.dev/",
+    "title": "KLINK SHORTENER",
+    "subhead": "08 / LINK MANAGEMENT",
     "category": "Link Management",
+    "filterCat": "webmaster security",
+    "domain": "klink.kawshik.dev",
+    "badge": "ANALYTICS",
+    "url": "https://klink.kawshik.dev/",
     "isLive": true,
-    "screenshot": "assets/tools/klink.png"
-  },
-  {
-    "id": "portscanner",
-    "name": "Network Port Scanner",
-    "url": "https://kawshik.dev/tools/network-port-scanner.html",
-    "category": "Cybersecurity",
-    "isLive": false,
-    "screenshot": null
+    "screenshot": "assets/tools/klink.png",
+    "description": "Privacy-first URL shortening engine with real-time analytics, automated malicious link screening, and zero third-party telemetry.",
+    "tags": [
+      "Next.js & Redis",
+      "Phishing Guard",
+      "Privacy Analytics"
+    ]
   },
   {
     "id": "postal_code",
+    "num": "09",
     "name": "Bangladesh Postal Code Finder",
-    "url": "https://kawshik.dev/tools/bangladesh-postal-code/",
+    "title": "POSTAL CODE FINDER",
+    "subhead": "09 / CIVIC SEARCH",
     "category": "Civic Data",
+    "filterCat": "civic",
+    "domain": "postal-code.kawshik.dev",
+    "badge": "INDEXED",
+    "url": "https://kawshik.dev/tools/bangladesh-postal-code/",
     "isLive": true,
-    "screenshot": "assets/tools/postal_code.png"
+    "screenshot": "assets/tools/postal_code.png",
+    "description": "Instant indexed postal code registry covering all divisions, districts, and thanas across Bangladesh with fuzzy autocomplete search.",
+    "tags": [
+      "Indexed Search",
+      "Offline Capable",
+      "Civic Data"
+    ]
   },
   {
     "id": "eiin_finder",
+    "num": "10",
     "name": "Bangladesh EIIN Finder",
-    "url": "https://kawshik.dev/tools/bangladesh-eiin-number-finder/",
+    "title": "BANGLADESH EIIN FINDER",
+    "subhead": "10 / EDUCATIONAL REGISTRY",
     "category": "Education Data",
+    "filterCat": "civic edtech",
+    "domain": "eiin.kawshik.dev",
+    "badge": "GOVT REGISTRY",
+    "url": "https://kawshik.dev/tools/bangladesh-eiin-number-finder/",
     "isLive": true,
-    "screenshot": "assets/tools/eiin_finder.png"
+    "screenshot": "assets/tools/eiin_finder.png",
+    "description": "Comprehensive directory of Educational Institute Identification Numbers (EIIN) for thousands of colleges, schools, and madrasahs across Bangladesh.",
+    "tags": [
+      "National Registry",
+      "Fast Filtering",
+      "Instant Verification"
+    ]
   },
   {
     "id": "photo_resizer",
+    "num": "11",
     "name": "BD Job Photo & Signature Resizer",
-    "url": "https://kawshik.dev/tools/bd-job-photo-resizer/",
+    "title": "BD JOB PHOTO RESIZER",
+    "subhead": "11 / MEDIA & CIVIC UTILITY",
     "category": "Media Utility",
+    "filterCat": "media civic",
+    "domain": "photo-resizer.kawshik.dev",
+    "badge": "CANVAS API",
+    "url": "https://kawshik.dev/tools/bd-job-photo-resizer/",
     "isLive": true,
-    "screenshot": "assets/tools/photo_resizer.png"
+    "screenshot": "assets/tools/photo_resizer.png",
+    "description": "Instant client-side 300x300 photo and 300x80 signature resizer & strict byte-size compressor engineered for Bangladesh government job applications.",
+    "tags": [
+      "Canvas Transcoding",
+      "Govt Job Specs",
+      "Zero Upload"
+    ]
   },
   {
     "id": "webcraft",
+    "num": "12",
     "name": "WebCraft Tools Suite",
-    "url": "https://kawshik.dev/webcraft/",
+    "title": "WEBCRAFT TOOLS SUITE",
+    "subhead": "12 / DEV & LEGAL UTILITY",
     "category": "Legal & SEO",
+    "filterCat": "webmaster",
+    "domain": "webcraft.kawshik.dev",
+    "badge": "SUITE",
+    "url": "https://kawshik.dev/webcraft/",
     "isLive": true,
-    "screenshot": "assets/tools/webcraft.png"
+    "screenshot": "assets/tools/webcraft.png",
+    "description": "All-in-one developer & webmaster utility suite featuring GDPR Privacy Policy generators, Terms & Conditions builders, Robots.txt, and Sitemap synthesizers.",
+    "tags": [
+      "Compliance Gen",
+      "Robots.txt Builder",
+      "Sitemap Utility"
+    ]
   },
   {
     "id": "chronocalc",
+    "num": "13",
     "name": "ChronoCalc Date Math",
-    "url": "https://kawshik.dev/tools/ChronoCalc/",
+    "title": "CHRONOCALC DATE MATH",
+    "subhead": "13 / TEMPORAL MATHEMATICS",
     "category": "Productivity",
+    "filterCat": "civic webmaster",
+    "domain": "chronocalc.kawshik.dev",
+    "badge": "CALCULATOR",
+    "url": "https://kawshik.dev/tools/ChronoCalc/",
     "isLive": true,
-    "screenshot": "assets/tools/chronocalc.png"
+    "screenshot": "assets/tools/chronocalc.png",
+    "description": "High-precision temporal calculator computing exact age down to seconds, leap year offsets, elapsed business days, and future milestone deadlines.",
+    "tags": [
+      "Date Calculus",
+      "Microsecond Precision",
+      "Milestone Planning"
+    ]
   },
   {
     "id": "invoicecraft",
+    "num": "14",
     "name": "InvoiceCraft PDF Generator",
-    "url": "https://kawshik.dev/tools/invoicecraft/",
+    "title": "INVOICECRAFT PDF GENERATOR",
+    "subhead": "14 / BUSINESS & FINANCE",
     "category": "Business & Finance",
+    "filterCat": "webmaster",
+    "domain": "invoicecraft.kawshik.dev",
+    "badge": "VECTOR PDF",
+    "url": "https://kawshik.dev/tools/invoicecraft/",
     "isLive": true,
-    "screenshot": "assets/tools/invoicecraft.png"
+    "screenshot": "assets/tools/invoicecraft.png",
+    "description": "Client-side professional invoice generator with live tabular tax math, currency localization, and print-ready vector PDF rendering.",
+    "tags": [
+      "Client-Side PDF",
+      "Tax Computation",
+      "Currency Locale"
+    ]
   },
   {
     "id": "gpa_calc",
+    "num": "15",
     "name": "K-GPA Calculator",
-    "url": "https://kawshik.dev/tools/K-GPA-Calc/",
+    "title": "K-GPA CALCULATOR",
+    "subhead": "15 / ACADEMIC METRICS",
     "category": "Education",
+    "filterCat": "edtech civic",
+    "domain": "gpa.kawshik.dev",
+    "badge": "ACADEMIC",
+    "url": "https://kawshik.dev/tools/K-GPA-Calc/",
     "isLive": true,
-    "screenshot": "assets/tools/gpa_calc.png"
+    "screenshot": "assets/tools/gpa_calc.png",
+    "description": "Dynamic GPA & CGPA credit-weighted grade calculator tailored for Bangladesh university academic grading standards and semester forecasting.",
+    "tags": [
+      "Credit Weighting",
+      "Grade Prediction",
+      "Instant Computation"
+    ]
   },
   {
     "id": "seo_meta",
+    "num": "16",
     "name": "K-SEO Meta Tag Generator",
-    "url": "https://kawshik.dev/tools/K-SEO-Meta-Tag-Generator/",
+    "title": "K-SEO META GENERATOR",
+    "subhead": "16 / SEARCH OPTIMIZATION",
     "category": "SEO Utility",
+    "filterCat": "webmaster",
+    "domain": "seo-meta.kawshik.dev",
+    "badge": "SEO ENGINE",
+    "url": "https://kawshik.dev/tools/K-SEO-Meta-Tag-Generator/",
     "isLive": true,
-    "screenshot": "assets/tools/seo_meta.png"
+    "screenshot": "assets/tools/seo_meta.png",
+    "description": "Interactive Open Graph, Twitter Cards, Schema.org JSON-LD, and Dublin Core metadata builder with instant live Google snippet preview.",
+    "tags": [
+      "Open Graph (OG)",
+      "JSON-LD Schema",
+      "SERP Simulator"
+    ]
   },
   {
     "id": "shuddho",
+    "num": "17",
     "name": "Shuddho Unicode Repair",
-    "url": "https://kawshik.dev/tools/Shuddho/",
+    "title": "SHUDDHO UNICODE REPAIR",
+    "subhead": "17 / BANGLA NLP UTILITY",
     "category": "Bangla NLP",
+    "filterCat": "edtech civic",
+    "domain": "shuddho.kawshik.dev",
+    "badge": "NLP REPAIR",
+    "url": "https://kawshik.dev/tools/Shuddho/",
     "isLive": true,
-    "screenshot": "assets/tools/shuddho.png"
+    "screenshot": "assets/tools/shuddho.png",
+    "description": "Intelligent Bengali script encoding repair tool resolving Bijoy-to-Unicode corruptions, yuktakshara ligature deformities, and typographic broken glyphs.",
+    "tags": [
+      "Unicode Normalization",
+      "Bijoy Repair",
+      "Bengali Typography"
+    ]
   },
   {
     "id": "qr_scanner",
+    "num": "18",
     "name": "QR Code Scanner & Generator",
-    "url": "https://kawshik.dev/qr-code/",
+    "title": "QR SCANNER & GENERATOR",
+    "subhead": "18 / VISION & BARCODE",
     "category": "Utility",
+    "filterCat": "media webmaster",
+    "domain": "qr-scanner.kawshik.dev",
+    "badge": "WEBCAM API",
+    "url": "https://kawshik.dev/qr-code/",
     "isLive": true,
-    "screenshot": "assets/tools/qr_scanner.png"
+    "screenshot": "assets/tools/qr_scanner.png",
+    "description": "Webcam & image-driven barcode reader with instant matrix decoding alongside rapid custom WiFi, vCard, and cryptographic QR creation.",
+    "tags": [
+      "Real-Time Webcam",
+      "Matrix Decoder",
+      "vCard / WiFi QR"
+    ]
   },
   {
     "id": "ielts_roadmap",
+    "num": "19",
     "name": "IELTS 90-Day Roadmap",
-    "url": "https://kawshik.dev/ielts-roadmap/",
+    "title": "IELTS 90-DAY ROADMAP",
+    "subhead": "19 / STUDY ARCHITECTURE",
     "category": "Study Tracker",
+    "filterCat": "edtech",
+    "domain": "ielts.kawshik.dev",
+    "badge": "STUDY PLAN",
+    "url": "https://kawshik.dev/ielts-roadmap/",
     "isLive": true,
-    "screenshot": "assets/tools/ielts_roadmap.png"
+    "screenshot": "assets/tools/ielts_roadmap.png",
+    "description": "Structured day-by-day curriculum tracker covering Listening, Reading, Writing, and Speaking modules with local browser persistence.",
+    "tags": [
+      "Local Persistence",
+      "Progress Tracking",
+      "Band 8.0 Plan"
+    ]
+  },
+  {
+    "id": "portscanner",
+    "num": "20",
+    "name": "Network Port Scanner",
+    "title": "SUPER-FAST PORT SCANNER",
+    "subhead": "20 / SECURITY TOOL",
+    "category": "Cybersecurity",
+    "filterCat": "security",
+    "domain": "port-scan.streamlit.app",
+    "badge": "ASYNC SOCKETS",
+    "url": "https://port-scan.streamlit.app/",
+    "isLive": true,
+    "screenshot": "assets/tools/portscanner.png",
+    "description": "Asynchronous multi-threaded port scanner and service banner grabber identifying vulnerable open TCP sockets across arbitrary IP ranges.",
+    "tags": [
+      "Async Sockets",
+      "Banner Grabbing",
+      "Streamlit Python"
+    ]
+  },
+  {
+    "id": "hellodr",
+    "num": "21",
+    "name": "HelloDr Telemedicine",
+    "title": "HELLODR TELEMEDICINE",
+    "subhead": "21 / HEALTHCARE PLATFORM",
+    "category": "Healthcare Telemedicine",
+    "filterCat": "civic webmaster",
+    "domain": "hellodr.kawshik.dev",
+    "badge": "TELEMEDICINE",
+    "url": "https://kawshik-ornob8.github.io/Hello-Dr/",
+    "isLive": true,
+    "screenshot": "assets/tools/hellodr.png",
+    "description": "Responsive virtual healthcare portal connecting patients with certified medical specialists, featuring emergency triage and appointment scheduling.",
+    "tags": [
+      "Doctor Teleconsult",
+      "Prescription Vault",
+      "Emergency Triage"
+    ]
+  },
+  {
+    "id": "deadhead",
+    "num": "22",
+    "name": "DeadHead Apparel Store",
+    "title": "DEADHEAD APPAREL",
+    "subhead": "22 / FULL-STACK STORE",
+    "category": "E-Commerce",
+    "filterCat": "webmaster",
+    "domain": "deadhead.kawshik.dev",
+    "badge": "DJANGO & SQLITE",
+    "url": "https://github.com/kawshik-ornob8/DeadHead-s-Ecommerce-Website",
+    "isLive": true,
+    "screenshot": "assets/tools/deadhead-ecommerce.png",
+    "description": "Full-stack fashion and lifestyle e-commerce web platform engineered with Python, Django, SQLite, session cart handling, and secure checkout.",
+    "tags": [
+      "Django & Python",
+      "Session Cart",
+      "SQLite Database"
+    ]
+  },
+  {
+    "id": "kmcash",
+    "num": "23",
+    "name": "KMCash Wallet Concept",
+    "title": "KMCASH WALLET",
+    "subhead": "23 / FINTECH WALLET",
+    "category": "Fintech & Mobile",
+    "filterCat": "webmaster",
+    "domain": "kmcash.kawshik.dev",
+    "badge": "FINTECH UX",
+    "url": "https://xd.adobe.com/view/704c264d-87e8-4fcc-975d-05479ea881e9-251f/",
+    "isLive": true,
+    "screenshot": "assets/tools/kmcash.png",
+    "description": "Fintech digital wallet experience prototype engineered with frictionless P2P transactions, QR contact transfers, and multi-currency ledger balances.",
+    "tags": [
+      "Fintech Architecture",
+      "P2P Transfer Flow",
+      "Interactive Prototype"
+    ]
+  },
+  {
+    "id": "euzaar",
+    "num": "24",
+    "name": "EUZAAR Marketplace",
+    "title": "EUZAAR COMMERCE",
+    "subhead": "24 / MARKETPLACE ENGINE",
+    "category": "E-Commerce Multi-Vendor",
+    "filterCat": "webmaster",
+    "domain": "euzaar.kawshik.dev",
+    "badge": "MARKETPLACE",
+    "url": "https://kawshik.dev/euzaar/",
+    "isLive": true,
+    "screenshot": "assets/tools/euzaar.png",
+    "description": "Industrial hardware multi-vendor marketplace engine supporting granular inventory SKU classification, merchant storefronts, and order dispatch.",
+    "tags": [
+      "Full-Stack Commerce",
+      "Multi-Vendor",
+      "Product Taxonomies"
+    ]
+  },
+  {
+    "id": "newsgenai",
+    "num": "25",
+    "name": "NewsGenAI Bangla Summarizer",
+    "title": "NEWSGENAI SUMMARIZER",
+    "subhead": "25 / NATURAL LANGUAGE AI",
+    "category": "Natural Language AI",
+    "filterCat": "edtech",
+    "domain": "newsgenai.kawshik.dev",
+    "badge": "TRANSFORMER",
+    "url": "https://kawshik.dev/BanglaNews-Tittle-and-Summarizer/",
+    "isLive": true,
+    "screenshot": "assets/tools/banglanews.png",
+    "description": "T5 sequence-to-sequence neural model fine-tuned on Bengali news articles to generate high-fidelity headlines and concise objective abstracts.",
+    "tags": [
+      "T5 Transformer",
+      "Bengali NLP",
+      "HuggingFace Checkpoints"
+    ]
+  },
+  {
+    "id": "ecosense",
+    "num": "26",
+    "name": "EcoSense IoT Environmental Hub",
+    "title": "ECOSENSE IOT MONITOR",
+    "subhead": "26 / ENVIRONMENTAL TELEMETRY",
+    "category": "IoT & Telemetry",
+    "filterCat": "security",
+    "domain": "ecosense.kawshik.dev",
+    "badge": "IOT SENSORS",
+    "url": "https://kawshik.dev/IoT-Environmental-Monitoring-System/",
+    "isLive": true,
+    "screenshot": "assets/tools/ecosense.png",
+    "description": "Live telemetry dashboard streaming air quality indices, hazardous gas parts-per-million, ambient temperature, and humidity from field microcontrollers.",
+    "tags": [
+      "IoT Hardware",
+      "Real-Time Streams",
+      "Environmental Data"
+    ]
+  },
+  {
+    "id": "focusguard",
+    "num": "27",
+    "name": "FocusGuard Pro Shield",
+    "title": "FOCUSGUARD PRO",
+    "subhead": "27 / PRIVACY SHIELD",
+    "category": "Security & Privacy",
+    "filterCat": "security",
+    "domain": "focusguard.kawshik.dev",
+    "badge": "SANDBOX",
+    "url": "https://kawshik.dev/focusguard-pro/",
+    "isLive": true,
+    "screenshot": "assets/tools/focusguard.png",
+    "description": "Zero-tracking browser workspace shield blocking invasive telemetry, distraction domains, and session hijackers inside an isolated local sandbox.",
+    "tags": [
+      "Privacy Engine",
+      "Zero Server Storage",
+      "Local Storage Sandbox"
+    ]
   }
 ]
