@@ -187,8 +187,8 @@
   .rc__directory { padding:19px 16px; }
   .rc__directory-head { font-size:9px; letter-spacing:.13em; }
   .rc__directory-title { padding:28px 0 23px; }
-  .rc__directory-title h3 { font-size:50px; }
-  .rc__directory-title h3 em { font-size:43px; }
+  .rc__directory-title h3 { font-size:clamp(32px, 9vw, 44px) !important; word-break: break-word !important; }
+  .rc__directory-title h3 em { font-size:clamp(28px, 8vw, 38px) !important; }
   .rc__email-card { padding:18px 12px; align-items:flex-end; }
   .rc__email-link { align-items:flex-start; }
   .rc__email-link strong { font-size:clamp(14px,3.5vw,18px); }

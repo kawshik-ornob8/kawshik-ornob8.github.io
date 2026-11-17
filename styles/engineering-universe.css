@@ -136,6 +136,9 @@
 }
 @media (max-width:760px){
   .eu__wrap{width:calc(100% - 34px)}
+  .eu__category-header { display: flex !important; flex-direction: column !important; gap: 12px !important; align-items: flex-start !important; }
+  .eu__categories { display: flex !important; flex-wrap: wrap !important; gap: 6px !important; width: 100% !important; }
+  .eu__category { font-size: 8px !important; padding: 6px 9px !important; }
   .eu__folio{height:60px;min-height:60px;gap:10px;font-size:8px;letter-spacing:.08em}
   .eu__folio>span:last-child{font-size:7px}
   .eu__folio >span:last-child i{display:none}

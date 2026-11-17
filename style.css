@@ -238,6 +238,12 @@ h1 em, h2 em, h3 em, .display-headline em {
   font-size: 0.68rem;
 }
 
+@media (max-width: 640px) {
+  .folio-chapter__edition {
+    display: none;
+  }
+}
+
 .folio-chapter__star {
   color: var(--coral);
   margin: 0 0.35rem;
@@ -268,17 +274,25 @@ h1 em, h2 em, h3 em, .display-headline em {
 
 .site-header__inner {
   max-width: 1400px;
+  width: 100%;
+  box-sizing: border-box;
   margin: 0 auto;
-  padding: 1rem 1.5rem;
+  padding: 0.85rem 1.25rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1.5rem;
+  gap: clamp(0.75rem, 1.2vw, 1.5rem);
 }
 
 @media (min-width: 768px) {
   .site-header__inner {
-    padding: 1.2rem 2.5rem;
+    padding: 1rem 1.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .site-header__inner {
+    padding: 1.1rem 2rem;
   }
 }
 
@@ -331,7 +345,7 @@ h1 em, h2 em, h3 em, .display-headline em {
   font-weight: 500;
 }
 
-/* Folio Tag (Desktop) */
+/* Folio Tag (Extra-Wide Desktop Only) */
 .site-header__folio {
   display: none;
   font-family: var(--font-mono);
@@ -341,7 +355,7 @@ h1 em, h2 em, h3 em, .display-headline em {
   text-transform: uppercase;
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1500px) {
   .site-header__folio {
     display: flex;
     align-items: center;
@@ -356,9 +370,11 @@ h1 em, h2 em, h3 em, .display-headline em {
   gap: 1.4rem;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 1120px) {
   .site-nav {
     display: flex;
+    align-items: center;
+    gap: clamp(0.7rem, 1.1vw, 1.3rem);
   }
 }
 
@@ -470,7 +486,7 @@ h1 em, h2 em, h3 em, .display-headline em {
   cursor: pointer;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 1120px) {
   .mobile-menu-btn {
     display: none;
   }
@@ -1327,3 +1343,26 @@ h1 em, h2 em, h3 em, .display-headline em {
 .micro-star, .accent-star, b, i, span, a {
   font-variant-emoji: text;
 }
+
+/* ==================== GLOBAL RESPONSIVE REFINEMENTS ==================== */
+html, body, .portfolio-shell {
+  overflow-x: clip;
+}
+
+@media (max-width: 480px) {
+  .filter-btn {
+    padding: 0.4rem 0.75rem;
+    font-size: 0.68rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .card-glass {
+    padding: 0.5rem 0.25rem !important;
+  }
+  .card-glass .font-mono {
+    font-size: 7.5px !important;
+    letter-spacing: 0.05em !important;
+  }
+}
+

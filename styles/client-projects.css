@@ -224,6 +224,8 @@ html.cp-dialog-open{overflow:hidden!important}
   .cp__dialog-bottom {flex-direction:column;align-items:start;font-size:8px}
 }
 @media(max-width:390px) {
+  .cp__heading { font-size: clamp(36px, 11vw, 50px) !important; line-height: 0.9 !important; word-break: break-word !important; }
+  .cp__heading em { font-size: clamp(30px, 9vw, 40px) !important; white-space: normal !important; }
   .cp__client-name {font-size:clamp(81px,23vw,105px)}
   .cp__story-meta strong {font-size:10px}
   .cp__story-meta span {font-size:8px}
